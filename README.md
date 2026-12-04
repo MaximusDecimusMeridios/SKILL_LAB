@@ -65,8 +65,29 @@ All models must be evaluated on **identical unseen test sequences** using identi
 | **Reasenberg–Jones (RJ)** | Operational USGS | $\lambda(t, M) = 10^{a + b(M_m - M)} (t + c)^{-p}$ | Operational standard (combines Omori + GR) |
 | **ETAS** | Self-Exciting Point Process | $\lambda(t, x, y) = \mu + \sum_{t_i < t} g(t - t_i, x - x_i, y - y_i, M_i)$ | Strongest statistical seismology baseline |
 | **Random Forest / XGBoost** | Tabular ML | Tree ensembles on engineered sequence features | Pure ML baselines (no physics prior) |
-| **Hybrid Physics + ML (primary)** | **Proposed Model** | $\hat{\lambda}_{\text{hybrid}} = f_{\text{XGB}}\big(x,\ \hat{\lambda}_{\text{Omori}},\ \hat{\lambda}_{\text{ETAS}},\ \hat{\lambda}_{\text{RJ-89}}\big)$ with Poisson loss | **Our target model** (CPU-friendly) |
-| **Multiplicative hybrid (ablation)** | Physics + ML | $\hat{\lambda}_{\text{hybrid}} = \hat{\lambda}_{\text{physics}} \cdot \exp(f_{\text{XGB}}(x))$ | Ablation that isolates the value of the residual correction |
+| **Hybrid Physics + ML (primary)** | **Proposed Model** | `lambda_hat_hybrid = XGBoost(x, lambda_hat_Omori, lambda_hat_ETAS, lambda_hat_RJ)`; Poisson loss | **Our target model** (CPU-friendly) |
+| **Multiplicative hybrid (ablation)** | Physics + ML | `lambda_hat_hybrid = lambda_hat_physics * exp(ML(x))` | Ablation that isolates the value of the residual correction |
+
+The table uses plain-text notation for reliable GitHub rendering. The corresponding mathematical definitions are:
+
+**Primary stacked Poisson hybrid**
+$$
+\\hat{\\lambda}_{\\text{hybrid}}(x) =
+f_{\\text{XGB}}\\left(
+x, \\hat{\\lambda}_{\\text{Omori}}(x),
+\\hat{\\lambda}_{\\text{ETAS}}(x),
+\\hat{\\lambda}_{\\text{RJ-89}}(x),
+\\hat{\\lambda}_{\\text{Poisson}}(x)
+\\right)
+$$
+
+**Multiplicative hybrid ablation**
+$$
+\\hat{\\lambda}_{\\text{hybrid}}(x) =
+\\hat{\\lambda}_{\\text{physics}}(x) \\cdot
+\\exp\\left(f_{\\text{XGB}}(x)\\right)
+$$
+
 
 ### 3.1 Reasenberg–Jones (RJ) & ETAS Explained
 
