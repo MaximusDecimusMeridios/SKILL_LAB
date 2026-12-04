@@ -189,7 +189,7 @@ When dividing work across the team (matching the 5 roles in `README.md`), assign
 
 ### 6.1 Script Execution Order (`01` → `07`)
 
-Always run from inside `pipeline/` in strict numerical order when running end to end:
+Always run from inside `pipeline/` in strict numerical order when running end to end (after installing `pip install -r requirements.txt`):
 
 ```bash
 cd pipeline
@@ -202,19 +202,34 @@ python 06_folium_maps.py
 python 07_validation_report.py
 ```
 
-### 6.2 Notebook Execution Order (`colab_pipeline.ipynb`)
+> **Do NOT run `utils.py` directly:** `utils.py` is a shared library module with no `main()` entry point. Just keep it inside `pipeline/` alongside `01`–`07`, and scripts `02`, `03`, `04`, `05`, and `07` import it automatically.
 
-`pipeline/colab_pipeline.ipynb` orchestrates the exact same `01` → `07` sequence top-to-bottom. Run its cells in order:
+### 6.2 Running in Google Colab (`colab_pipeline.ipynb`)
 
-1. **Section 0 (`Locate the project`):** Detects `pipeline/`, runs `%pip install -q -r requirements.txt`, and defines the `run()` helper.
-2. **Section 1 (`Download the catalog`):** Runs `01_download_usgs.py` (`RUN_FULL = True` for `2000–2024`, or `False` for `2018–2024`) and previews `data/california_catalog.csv`.
-3. **Section 2 (`Mc, declustering, and the chronological split`):** Runs `02_identify_sequences.py` and inspects `data/catalog_metadata.json` and `data/sequence_summary.csv`.
-4. **Section 3 (`Fit baselines, ETAS, and the Hybrid model`):** Runs `03_baselines_and_hybrid.py` and prints `data/model_params.json`.
-5. **Section 4 (`Evaluate on the held-out test sequences`):** Runs `04_evaluate_csep.py` and displays `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_spatial.csv`, and `evaluation_magnitude.csv`.
-6. **Section 5 (`Diagnostic figures`):** Runs `05_plot_results.py` and displays `outputs/plots/*.png`.
-7. **Section 6 (`Interactive Folium maps`):** Runs `06_folium_maps.py` and displays `overview.html` and the largest test sequence map.
-8. **Section 7 (`Validation report`):** Runs `07_validation_report.py` and displays `VALIDATION_REPORT.md`.
-9. **Sections 8–9 (`Download outputs` & `What to check`):** Optionally zips compact outputs (Colab only) and reviews checklist findings.
+1. **Package your local `pipeline/` folder first** (needed because local edits such as `utils.py` are not pushed to GitHub):
+   ```powershell
+   # Run from repository root (Windows PowerShell)
+   Compress-Archive -Path pipeline -DestinationPath pipeline.zip -Force
+   ```
+2. **Open the notebook properly (do NOT paste raw `.ipynb` text into a cell):**
+   - In Google Colab, choose **File → Upload notebook** and select `pipeline/colab_pipeline.ipynb`. Pasting `.ipynb` JSON into a Python cell causes `NameError: name 'null' is not defined`.
+   - Upload `pipeline.zip` into `/content/` via Colab's left **Files** panel.
+3. **Unpack into `/content/pipeline/` in a top setup cell:**
+   ```python
+   !rm -f /content/utils.py
+   !unzip -q -o /content/pipeline.zip -d /content
+   ```
+   > Removing any stray `/content/utils.py` prevents shadowing `pipeline/utils.py` (which would cause a circular `ImportError`). If you hit a failed import earlier in the session, run **Runtime → Restart session** after unpacking.
+4. **Execute `colab_pipeline.ipynb` cells top-to-bottom (`01` → `07`):**
+   - **Section 0 (`Locate the project`):** Automatically detects `/content/pipeline/01_download_usgs.py`, switches into `pipeline/`, runs `%pip install -q -r requirements.txt`, and defines `run()`.
+   - **Section 1 (`Download the catalog`):** Runs `01_download_usgs.py` (`RUN_FULL = True` for `2000–2024`, or `False` for `2018–2024`) and previews `data/california_catalog.csv`.
+   - **Section 2 (`Mc, declustering, and the chronological split`):** Runs `02_identify_sequences.py` and inspects `data/catalog_metadata.json` and `data/sequence_summary.csv`.
+   - **Section 3 (`Fit baselines, ETAS, and the Hybrid model`):** Runs `03_baselines_and_hybrid.py` and prints `data/model_params.json`.
+   - **Section 4 (`Evaluate on the held-out test sequences`):** Runs `04_evaluate_csep.py` and displays `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_spatial.csv`, and `evaluation_magnitude.csv`.
+   - **Section 5 (`Diagnostic figures`):** Runs `05_plot_results.py` and displays `outputs/plots/*.png`.
+   - **Section 6 (`Interactive Folium maps`):** Runs `06_folium_maps.py` and displays `overview.html` and the largest test sequence map.
+   - **Section 7 (`Validation report`):** Runs `07_validation_report.py` and displays `VALIDATION_REPORT.md`.
+   - **Sections 8–9 (`Download outputs` & `What to check`):** Optionally zips compact outputs (Colab only) and reviews checklist findings.
 
 ### 6.3 Practical Local Shortcuts & Guardrails
 
