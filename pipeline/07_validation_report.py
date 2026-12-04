@@ -28,7 +28,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from eval_utils import csep_l_test
+from utils import csep_l_test
 
 
 def read_json(path: Path) -> dict:

@@ -24,7 +24,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from seismo_utils import (
+from utils import (
     estimate_b_value,
     estimate_mc_maxc,
     estimate_mc_maxc_ci,

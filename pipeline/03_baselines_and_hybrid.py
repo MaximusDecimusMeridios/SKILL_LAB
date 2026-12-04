@@ -45,7 +45,7 @@ except Exception:  # pragma: no cover - Colab installs xgboost
     XGBRegressor = None
     HAS_XGB = False
 
-from model_utils import (
+from utils import (
     build_magnitude_forecasts,
     build_sequence_windows,
     build_spatial_forecasts,
@@ -54,8 +54,8 @@ from model_utils import (
     fit_gr,
     fit_rj_params,
     gr_p_ge,
+    rj_expected_count,
 )
-from seismo_utils import rj_expected_count
 
 warnings.filterwarnings("ignore", category=FutureWarning)
 

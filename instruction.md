@@ -66,11 +66,9 @@ SKILL_LAB/                              # Repository root
 │   └── 06_information_gain_comparison.png
 └── pipeline/                           # @pipeline: executable code, utils, data, outputs & validation report
     ├── requirements.txt                # Python dependencies
-    ├── colab_pipeline.ipynb            # End-to-end Google Colab runner (ephemeral /content)
+    ├── colab_pipeline.ipynb            # End-to-end Colab notebook (ordered Sections 0–9 matching steps 01–07)
     ├── VALIDATION_REPORT.md            # Auto-generated validation audit & acceptance checklist (step 07)
-    ├── seismo_utils.py                 # Seismology, completeness (Mc), b-value, RJ, ETAS & spatial grid helpers
-    ├── model_utils.py                  # Feature engineering, classical/ML model fitting, spatial & GR generators
-    ├── eval_utils.py                   # Metrics, CSEP N/L/CL/S/M tests, Molchan, cluster bootstrap IGPE
+    ├── utils.py                        # Merged shared library (seismology/physics, model builders, CSEP/eval metrics)
     ├── 01_download_usgs.py             # Step 1: Download & quality-filter USGS California catalog (2000–2024)
     ├── 02_identify_sequences.py        # Step 2: Estimate Mc, decluster sequences (Gardner-Knopoff), 70/15/15 split
     ├── 03_baselines_and_hybrid.py      # Step 3: Train baselines, RF, XGBoost, stacked Hybrid & ablation; spatial/GR
@@ -113,9 +111,9 @@ SKILL_LAB/                              # Repository root
 ## 3. Role of `@pipeline` vs. `@data`
 
 - **`@pipeline` (`pipeline/`)** holds everything needed for **data handling, model training, evaluation, plotting, mapping, and validation**:
-  - Numbered pipeline scripts (`01_` through `07_`)
-  - Shared utility modules (`seismo_utils.py`, `model_utils.py`, `eval_utils.py`)
-  - Notebook & dependency specs (`colab_pipeline.ipynb`, `requirements.txt`)
+  - Numbered pipeline scripts (`01_` through `07_`) and the ordered notebook (`colab_pipeline.ipynb`)
+  - Single merged shared utility module (`utils.py`)
+  - Dependency specification (`requirements.txt`)
   - Generated audit report (`VALIDATION_REPORT.md`)
 
 - **`@data` (`pipeline/data/`)** holds **all data artifacts produced and consumed between pipeline stages**:
@@ -140,9 +138,7 @@ SKILL_LAB/                              # Repository root
 | `05_plot_results.py` | Generates 10 diagnostic PNG figures | `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_spatial.csv`, `magnitude_predictions.csv`, `test_predictions.csv`, `sequences.csv`, `mc_t.csv`, `mc_candidates.csv`, `model_params.json` | `outputs/plots/01_*.png` … `10_*.png` |
 | `06_folium_maps.py` | Builds interactive California overview map, sequence index, and per-sequence forecast maps (default: `test` split at 7-day horizon) | `sequences.csv`, `sequence_summary.csv`, `spatial_predictions.csv`, `model_predictions.csv`, `model_params.json` | `outputs/maps/overview.html`, `outputs/maps/index.html`, `outputs/maps/sequences/seq_<id>.html` |
 | `07_validation_report.py` | Audits splits/embargo, leakage, metrics, CSEP pass rates & 16 acceptance checks directly from output files | `download_metadata.json`, `catalog_metadata.json`, `model_params.json`, `evaluation_*.csv`, `sequence_summary.csv`, `test_predictions.csv`, `model_predictions.csv` | `pipeline/VALIDATION_REPORT.md` |
-| `seismo_utils.py` | Shared math/seismology library: `haversine_km`, `gk_distance_km`, `gk_time_days`, `estimate_mc_maxc*`, `estimate_mc_mle_gof`, `estimate_b_value*`, `omori_integral`, `rj_expected_count`, `etas_*`, `local_grid`, `kde_grid`, `powerlaw_grid`, `uniform_grid` | Imported by `02`, `03`, `05`, `model_utils.py` | — |
-| `model_utils.py` | Window & feature builder (`build_sequence_windows`), model fitters (`fit_rj_params`, `fit_etas_sequences`, `etas_predict_windows`, `fit_gr`), spatial/magnitude grid builders (`build_spatial_forecasts`, `build_magnitude_forecasts`) | Imported by `03_baselines_and_hybrid.py` | — |
-| `eval_utils.py` | Evaluation library: `estimate_nb_dispersion`, `evaluate_counts`, `evaluate_occurrence`, `molchan_curve`, `hit_rate_topk`, `evaluate_spatial`, `evaluate_magnitude`, `csep_n_test`, `csep_l_test`, `csep_cl_test`, `csep_s_test`, `csep_m_test`, `cluster_bootstrap_igpe`, `calibration_table`, `csep_pass_flags` | Imported by `04`, `05`, `07` | — |
+| `utils.py` | Single merged utility module with 3 sections:<br>**Part 1 (Seismology & Grids):** `haversine_km`, `gk_distance_km`, `gk_time_days`, `estimate_mc_maxc*`, `estimate_mc_mle_gof`, `estimate_b_value*`, `omori_integral`, `rj_expected_count`, `etas_*`, `local_grid`, `kde_grid`, `powerlaw_grid`, `uniform_grid`<br>**Part 2 (Modeling & Builders):** `build_sequence_windows`, `fit_rj_params`, `fit_etas_sequences`, `etas_predict_windows`, `fit_gr`, `gr_probabilities`, `gr_p_ge`, `build_spatial_forecasts`, `build_magnitude_forecasts`<br>**Part 3 (Evaluation & CSEP):** `estimate_nb_dispersion`, `evaluate_counts`, `evaluate_occurrence`, `molchan_curve`, `hit_rate_topk`, `evaluate_spatial`, `evaluate_magnitude`, `csep_n_test`, `csep_l_test`, `csep_cl_test`, `csep_s_test`, `csep_m_test`, `cluster_bootstrap_igpe`, `calibration_table`, `csep_pass_flags` | Imported by `02`, `03`, `04`, `05`, `07` | — |
 
 ### 4.2 Data Files in `@data` (`pipeline/data/`)
 
@@ -181,17 +177,19 @@ When dividing work across the team (matching the 5 roles in `README.md`), assign
 
 | Team Role | Tasks Owned | Pick from `@pipeline` (`pipeline/`) | Pick from `@data` (`pipeline/data/`) |
 | :--- | :--- | :--- | :--- |
-| **1. Data & Completeness Lead** | USGS download, quality filters, $M_c$ (`MAXC+0.2` & MLE/GOF), $M_c(t)$, Gardner–Knopoff declustering, chronological split & 7-day embargo | `01_download_usgs.py`<br>`02_identify_sequences.py`<br>`seismo_utils.py` (geometry, GK, $M_c$, $b$-value) | **Inputs:** `raw/catalog_*.csv`, `california_catalog.csv`<br>**Outputs:** `download_metadata.json`, `sequences.csv`, `sequence_summary.csv`, `catalog_metadata.json`, `mc_candidates.csv`, `mc_t.csv`, `log02.txt` |
-| **2. Classical Baselines Lead** | Poisson baseline, Gutenberg–Richter ($b$-value), RJ-89, Omori/RJ MLE, temporal ETAS MLE, spatial KDE/power-law grids | `03_baselines_and_hybrid.py` (baseline & spatial/mag parts)<br>`model_utils.py`<br>`seismo_utils.py` (Omori/RJ, ETAS, grids) | **Inputs:** `sequences.csv`, `california_catalog.csv`, `catalog_metadata.json`<br>**Outputs:** `model_predictions.csv` (`pred_poisson`, `pred_rj_generic`, `pred_omori`, `pred_etas`), `spatial_predictions.csv`, `magnitude_predictions.csv`, `model_params.json` |
-| **3. Hybrid Physics + ML Lead** | Causal feature engineering, Random Forest, XGBoost, 5-fold grouped OOF physics priors, stacked Poisson Hybrid (primary) & multiplicative ablation | `03_baselines_and_hybrid.py` (ML & hybrid sections)<br>`model_utils.py` (`build_sequence_windows`) | **Inputs:** `sequences.csv`, `california_catalog.csv`, `catalog_metadata.json`<br>**Outputs:** `model_predictions.csv` (`pred_rf`, `pred_xgb`, `pred_hybrid`, `pred_hybrid_mult`), `model_params.json` (`hybrid*`, `feature_importance`), `log_oof_stack.txt`, `log03_stack.txt` |
-| **4. Evaluation & Validation Lead** | Count/occurrence/spatial/magnitude metrics, NB dispersion, CSEP N/L/CL/S/M tests, Molchan, cluster-bootstrap IGPE, `VALIDATION_REPORT.md` audit | `04_evaluate_csep.py`<br>`07_validation_report.py`<br>`eval_utils.py`<br>`VALIDATION_REPORT.md` | **Inputs:** `model_predictions.csv`, `spatial_predictions.csv`, `magnitude_predictions.csv`, `model_params.json`, `catalog_metadata.json`, `sequence_summary.csv`<br>**Outputs:** `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_igpe.csv`, `evaluation_occurrence_calibration.csv`, `evaluation_spatial.csv`, `evaluation_spatial_pooled.csv`, `evaluation_magnitude.csv`, `test_predictions.csv`, `log04_stack.txt`, `log07_stack.txt` |
+| **1. Data & Completeness Lead** | USGS download, quality filters, $M_c$ (`MAXC+0.2` & MLE/GOF), $M_c(t)$, Gardner–Knopoff declustering, chronological split & 7-day embargo | `01_download_usgs.py`<br>`02_identify_sequences.py`<br>`utils.py` (Part 1: geometry, GK, $M_c$, $b$-value) | **Inputs:** `raw/catalog_*.csv`, `california_catalog.csv`<br>**Outputs:** `download_metadata.json`, `sequences.csv`, `sequence_summary.csv`, `catalog_metadata.json`, `mc_candidates.csv`, `mc_t.csv`, `log02.txt` |
+| **2. Classical Baselines Lead** | Poisson baseline, Gutenberg–Richter ($b$-value), RJ-89, Omori/RJ MLE, temporal ETAS MLE, spatial KDE/power-law grids | `03_baselines_and_hybrid.py` (baseline & spatial/mag parts)<br>`utils.py` (Part 1 Omori/RJ/ETAS/grids & Part 2 fitters/builders) | **Inputs:** `sequences.csv`, `california_catalog.csv`, `catalog_metadata.json`<br>**Outputs:** `model_predictions.csv` (`pred_poisson`, `pred_rj_generic`, `pred_omori`, `pred_etas`), `spatial_predictions.csv`, `magnitude_predictions.csv`, `model_params.json` |
+| **3. Hybrid Physics + ML Lead** | Causal feature engineering, Random Forest, XGBoost, 5-fold grouped OOF physics priors, stacked Poisson Hybrid (primary) & multiplicative ablation | `03_baselines_and_hybrid.py` (ML & hybrid sections)<br>`utils.py` (Part 2: `build_sequence_windows`) | **Inputs:** `sequences.csv`, `california_catalog.csv`, `catalog_metadata.json`<br>**Outputs:** `model_predictions.csv` (`pred_rf`, `pred_xgb`, `pred_hybrid`, `pred_hybrid_mult`), `model_params.json` (`hybrid*`, `feature_importance`), `log_oof_stack.txt`, `log03_stack.txt` |
+| **4. Evaluation & Validation Lead** | Count/occurrence/spatial/magnitude metrics, NB dispersion, CSEP N/L/CL/S/M tests, Molchan, cluster-bootstrap IGPE, `VALIDATION_REPORT.md` audit | `04_evaluate_csep.py`<br>`07_validation_report.py`<br>`utils.py` (Part 3: metrics, CSEP tests, bootstrap)<br>`VALIDATION_REPORT.md` | **Inputs:** `model_predictions.csv`, `spatial_predictions.csv`, `magnitude_predictions.csv`, `model_params.json`, `catalog_metadata.json`, `sequence_summary.csv`<br>**Outputs:** `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_igpe.csv`, `evaluation_occurrence_calibration.csv`, `evaluation_spatial.csv`, `evaluation_spatial_pooled.csv`, `evaluation_magnitude.csv`, `test_predictions.csv`, `log04_stack.txt`, `log07_stack.txt` |
 | **5. Plotting, Maps & Docs Lead** | 10 diagnostic PNGs, Folium overview & sequence HTML maps, Colab notebook, project docs & presentation | `05_plot_results.py`<br>`06_folium_maps.py`<br>`colab_pipeline.ipynb`<br>`../README.md` | **For plotting (`05`):** `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_spatial.csv`, `magnitude_predictions.csv`, `test_predictions.csv`, `sequences.csv`, `mc_t.csv`, `mc_candidates.csv`, `model_params.json`<br>**For maps (`06`):** `sequences.csv`, `sequence_summary.csv`, `spatial_predictions.csv`, `model_predictions.csv`, `model_params.json` |
 
 ---
 
-## 6. Running the Pipeline Locally
+## 6. Running the Pipeline Locally (Exact Order)
 
-Always run from inside `pipeline/`:
+### 6.1 Script Execution Order (`01` → `07`)
+
+Always run from inside `pipeline/` in strict numerical order when running end to end:
 
 ```bash
 cd pipeline
@@ -204,11 +202,25 @@ python 06_folium_maps.py
 python 07_validation_report.py
 ```
 
-### Practical Local Shortcuts & Guardrails
+### 6.2 Notebook Execution Order (`colab_pipeline.ipynb`)
+
+`pipeline/colab_pipeline.ipynb` orchestrates the exact same `01` → `07` sequence top-to-bottom. Run its cells in order:
+
+1. **Section 0 (`Locate the project`):** Detects `pipeline/`, runs `%pip install -q -r requirements.txt`, and defines the `run()` helper.
+2. **Section 1 (`Download the catalog`):** Runs `01_download_usgs.py` (`RUN_FULL = True` for `2000–2024`, or `False` for `2018–2024`) and previews `data/california_catalog.csv`.
+3. **Section 2 (`Mc, declustering, and the chronological split`):** Runs `02_identify_sequences.py` and inspects `data/catalog_metadata.json` and `data/sequence_summary.csv`.
+4. **Section 3 (`Fit baselines, ETAS, and the Hybrid model`):** Runs `03_baselines_and_hybrid.py` and prints `data/model_params.json`.
+5. **Section 4 (`Evaluate on the held-out test sequences`):** Runs `04_evaluate_csep.py` and displays `evaluation_summary.csv`, `evaluation_csep.csv`, `evaluation_spatial.csv`, and `evaluation_magnitude.csv`.
+6. **Section 5 (`Diagnostic figures`):** Runs `05_plot_results.py` and displays `outputs/plots/*.png`.
+7. **Section 6 (`Interactive Folium maps`):** Runs `06_folium_maps.py` and displays `overview.html` and the largest test sequence map.
+8. **Section 7 (`Validation report`):** Runs `07_validation_report.py` and displays `VALIDATION_REPORT.md`.
+9. **Sections 8–9 (`Download outputs` & `What to check`):** Optionally zips compact outputs (Colab only) and reviews checklist findings.
+
+### 6.3 Practical Local Shortcuts & Guardrails
 
 - **Skip upstream steps when unnecessary:** Existing outputs are already committed in `pipeline/data/`.
   - If you only edit plotting (`05_plot_results.py`) or maps (`06_folium_maps.py`), just run `python 05_plot_results.py` or `python 06_folium_maps.py` directly against `data/`.
-  - If you only edit evaluation metrics (`04_evaluate_csep.py` / `eval_utils.py`), run `04_evaluate_csep.py`, then `05_plot_results.py` and `07_validation_report.py`.
+  - If you only edit evaluation metrics (`04_evaluate_csep.py` / `utils.py` Part 3), run `04_evaluate_csep.py`, then `05_plot_results.py` and `07_validation_report.py`.
   - If you are iterating quickly on features or ML hyperparameters in `03_baselines_and_hybrid.py`, pass `--no-oof` for a fast smoke test (uses in-sample physics features), then run without `--no-oof` for honest out-of-fold results.
   - Because `data/raw/` already caches all 300 monthly CSVs (`2000_01`–`2024_12`), `01_download_usgs.py` will reuse the local cache unless you pass `--force`.
 - **Zero-leakage rules:**

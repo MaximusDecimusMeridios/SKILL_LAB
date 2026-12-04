@@ -36,8 +36,12 @@ from matplotlib.patches import Patch
 from scipy.stats import poisson
 from sklearn.metrics import precision_recall_curve
 
-from eval_utils import calibration_table
-from seismo_utils import etas_expected_count, haversine_km, rj_expected_count
+from utils import (
+    calibration_table,
+    etas_expected_count,
+    haversine_km,
+    rj_expected_count,
+)
 
 plt.rcParams.update(
     {

@@ -28,7 +28,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import poisson
 
-from eval_utils import (
+from utils import (
     calibration_table,
     csep_cl_test,
     csep_l_test,
