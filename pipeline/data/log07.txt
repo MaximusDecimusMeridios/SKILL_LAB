@@ -1,0 +1,2 @@
+Wrote C:\Users\shrih\Documents\aftershock_forecasting_guide\aftershock_project_guide\pipeline\VALIDATION_REPORT.md
+Acceptance checks: 10/14 pass

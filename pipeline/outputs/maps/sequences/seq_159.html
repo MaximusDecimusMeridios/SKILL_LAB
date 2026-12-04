@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8674cb4603893376aeee1303fdcab933 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+            
+        
+</head>
+<body>
+    
+    <div style="position:fixed;top:18px;right:18px;z-index:9999;background:rgba(255,255,255,0.94);padding:10px 12px;border:1px solid #ccc;border-radius:6px;font-size:12px;line-height:1.4;box-shadow:0 1px 4px rgba(0,0,0,.2);max-width:280px;"><b>Sequence 159</b><br>M4.50, 2023-07-19<br>Split: test<br>Early (0-1 d): 2 events<br>Hybrid forecast (1-7 d): 1.6 events<br>P(>=1 event): 0.79<br>Observed (1-7 d): 0 events</div>
+    <div style="position:fixed;bottom:24px;left:24px;z-index:9999;background:rgba(255,255,255,0.92);padding:10px 12px;border:1px solid #ccc;border-radius:6px;font-size:12px;line-height:1.35;box-shadow:0 1px 4px rgba(0,0,0,.2);"><b>Map layers</b><br><div style="display:flex;align-items:center;margin:2px 0;"><span style="display:inline-block;width:12px;height:12px;background:#d62728;border-radius:2px;margin-right:6px;"></span><span>Mainshock</span></div><div style="display:flex;align-items:center;margin:2px 0;"><span style="display:inline-block;width:12px;height:12px;background:#ff9f1c;border-radius:2px;margin-right:6px;"></span><span>Early aftershocks</span></div><div style="display:flex;align-items:center;margin:2px 0;"><span style="display:inline-block;width:12px;height:12px;background:#2171b5;border-radius:2px;margin-right:6px;"></span><span>Target aftershocks</span></div><div style="display:flex;align-items:center;margin:2px 0;"><span style="display:inline-block;width:12px;height:12px;background:#f03b20;border-radius:2px;margin-right:6px;"></span><span>KDE forecast cells</span></div></div>
+    
+            <div class="folium-map" id="map_8674cb4603893376aeee1303fdcab933" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8674cb4603893376aeee1303fdcab933 = L.map(
+                "map_8674cb4603893376aeee1303fdcab933",
+                {
+                    center: [39.5107, -116.5364],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_8674cb4603893376aeee1303fdcab933);
+
+            
+
+        
+    
+            var tile_layer_bab7342a48a69053e50464c7274877cd = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bab7342a48a69053e50464c7274877cd.addTo(map_8674cb4603893376aeee1303fdcab933);
+        
+    
+            var feature_group_148b56a4b67fd525f1152f5cfdc7cc2a = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_3217d79163effa5462da0434d39b2900 = L.circle(
+                [39.46070000000002, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f0000ff", "fillOpacity": 0.6100000000000001, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_ab04cb056c33a03f6e9255f9a0fd0030 = L.circle(
+                [39.56070000000001, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f0000ff", "fillOpacity": 0.6099999999999222, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_70dea78a8100e4ff466dcdf419207a8a = L.circle(
+                [39.46070000000002, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f0000ff", "fillOpacity": 0.6099999999996879, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_8cb1538cae004dcc2a71553d823889da = L.circle(
+                [39.56070000000001, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f0000ff", "fillOpacity": 0.60999999999961, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_f88bcd76a578047ab23620368e86016e = L.circle(
+                [39.46070000000002, -116.38640000000008],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.2627023659701113, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_da118def3ade60f4754db4437d4b39c2 = L.circle(
+                [39.56070000000001, -116.38640000000008],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.26270236597008273, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_1afc0ef33f66ba1b61a98dfd13cb0e57 = L.circle(
+                [39.36070000000001, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.26270236596998203, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_b9570afc508ace7e4566a9a6e7a46a3a = L.circle(
+                [39.66070000000002, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.26270236596989605, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_65f37b59e219338fb29bbba384971f13 = L.circle(
+                [39.36070000000001, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.26270236596986724, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_ab8606593b91687ab886308ddbe2d7fe = L.circle(
+                [39.66070000000002, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.262702365969781, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_5f5036172e4dc83e629a04d00cff5f15 = L.circle(
+                [39.46070000000002, -116.68640000000003],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.2627023659697668, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_7148c02016031639ab7fc96ce42eacb4 = L.circle(
+                [39.56070000000001, -116.68640000000003],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb64aff", "fillOpacity": 0.26270236596973795, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_035c15b24d421bcd0a2a8785b6ccc816 = L.circle(
+                [39.36070000000001, -116.38640000000008],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe390ff", "fillOpacity": 0.13493870644289707, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_9be8dd2f639fe0737e2b2205aec02299 = L.circle(
+                [39.66070000000002, -116.38640000000008],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe390ff", "fillOpacity": 0.13493870644286549, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_9465ff72bbd9e36e59f7ad7fe3e869e6 = L.circle(
+                [39.36070000000001, -116.68640000000003],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe390ff", "fillOpacity": 0.13493870644277023, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_a8b6587c20bef6075699f37607cfcac0 = L.circle(
+                [39.66070000000002, -116.68640000000003],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ffe390ff", "fillOpacity": 0.13493870644273864, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_401b15ba36be9d491c0d5477803f9840 = L.circle(
+                [39.46070000000002, -116.28640000000009],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277402458, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_5dc6cadc329a359f03f4f04d16246e3b = L.circle(
+                [39.56070000000001, -116.28640000000009],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277402068, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_58ff832160a412e62c1de6fe0d6f8187 = L.circle(
+                [39.260700000000014, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277399151, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_2eb56bda794e5ac280d0fa20481d5ddb = L.circle(
+                [39.260700000000014, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277397588, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_d7c5d85799c82fff2945bf26d9f00385 = L.circle(
+                [39.760700000000014, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277397197, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_aefb3ca13d855ec7813e498d31d8deaa = L.circle(
+                [39.760700000000014, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277395634, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_0b46d90f543678a5bfd276b43721dd2d = L.circle(
+                [39.46070000000002, -116.78640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277394673, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            var circle_64e3a0aa05068996103a58d4943e25b4 = L.circle(
+                [39.56070000000001, -116.78640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fff0acff", "fillOpacity": 0.08793708277394283, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_148b56a4b67fd525f1152f5cfdc7cc2a);
+        
+    
+            feature_group_148b56a4b67fd525f1152f5cfdc7cc2a.addTo(map_8674cb4603893376aeee1303fdcab933);
+        
+    
+            var feature_group_8318520700e683982e93a32c9d3577e8 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_896cbbcc991169a1c94e1216b69c7216 = L.circle(
+                [39.56070000000001, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_4683cbb764543d5a9e2f15300adcb79c = L.circle(
+                [39.56070000000001, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.4999999999984945, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_ad86ddea014e5c5dd1ae27bcb4c64447 = L.circle(
+                [39.46070000000002, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.49964511598674854, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_83c924aaa8061d5ed8c7e345f657c146 = L.circle(
+                [39.46070000000002, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.4996451159852423, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_0acf6aabe12ad9cb1420c7217d1cbeac = L.circle(
+                [39.56070000000001, -116.38640000000008],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.10818312245782875, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_2877d56d5333722a218eb1c23c725eda = L.circle(
+                [39.56070000000001, -116.68640000000003],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.10818312245768064, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_81e31844ee28fb894b43944020f99420 = L.circle(
+                [39.46070000000002, -116.38640000000008],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.10807852046220914, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_3d30451fe3777fa34b25356e59004c9f = L.circle(
+                [39.46070000000002, -116.68640000000003],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.10807852046206139, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_08c4e12ddca75dfa49bb9f66c6af6a4a = L.circle(
+                [39.66070000000002, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.08159166494753028, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_2dc3bed26fab552899189a64aed2a635 = L.circle(
+                [39.66070000000002, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.0815916649475128, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_d920a0e5eae6333c1d20ad60097fe244 = L.circle(
+                [39.36070000000001, -116.48640000000006],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.08157915468335841, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var circle_7bb844aaeaff7e42d4833f2bcf942fad = L.circle(
+                [39.36070000000001, -116.58640000000004],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3182bd", "fillOpacity": 0.08157915468334055, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5200, "stroke": false, "weight": 3}
+            ).addTo(feature_group_8318520700e683982e93a32c9d3577e8);
+        
+    
+            var feature_group_eb89b33aea5914edbc37308999db77d5 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_3f3a2da8d8f4ae5fa46a7a8cd9656fec = L.circleMarker(
+                [39.5391, -116.5791],
+                {"bubblingMouseEvents": true, "color": "#b35c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f1c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.46, "stroke": true, "weight": 0.6}
+            ).addTo(feature_group_eb89b33aea5914edbc37308999db77d5);
+        
+    
+            circle_marker_3f3a2da8d8f4ae5fa46a7a8cd9656fec.bindTooltip(
+                `<div>
+                     M3.4 | 0.18 d
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b299a58f8da5fe5842baa1e5536085a9 = L.circleMarker(
+                [39.5318, -116.6247],
+                {"bubblingMouseEvents": true, "color": "#b35c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff9f1c", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.319999999999999, "stroke": true, "weight": 0.6}
+            ).addTo(feature_group_eb89b33aea5914edbc37308999db77d5);
+        
+    
+            circle_marker_b299a58f8da5fe5842baa1e5536085a9.bindTooltip(
+                `<div>
+                     M3.3 | 0.20 d
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_eb89b33aea5914edbc37308999db77d5.addTo(map_8674cb4603893376aeee1303fdcab933);
+        
+    
+            var feature_group_0b169100c92984629adae1ee63b50e0e = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_0b169100c92984629adae1ee63b50e0e.addTo(map_8674cb4603893376aeee1303fdcab933);
+        
+    
+            var marker_92ff0c37d31ff193065b56eab2375a38 = L.marker(
+                [39.5107, -116.5364],
+                {
+}
+            ).addTo(map_8674cb4603893376aeee1303fdcab933);
+        
+    
+            var icon_bdae0803fba0c3a26de7611f5365bf0e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_da23b842e97bfd040aa47c2364218bd2 = L.popup({
+  "maxWidth": 240,
+});
+
+        
+            
+                var html_9de00f9928367ea1f2ff7ced6bd56a57 = $(`<div id="html_9de00f9928367ea1f2ff7ced6bd56a57" style="width: 100.0%; height: 100.0%;"><b>Mainshock M4.50</b><br>2023-07-19 07:34 UTC<br>Depth 3.7 km</div>`)[0];
+                popup_da23b842e97bfd040aa47c2364218bd2.setContent(html_9de00f9928367ea1f2ff7ced6bd56a57);
+            
+        
+
+        marker_92ff0c37d31ff193065b56eab2375a38.bindPopup(popup_da23b842e97bfd040aa47c2364218bd2)
+        ;
+
+        
+    
+    
+            marker_92ff0c37d31ff193065b56eab2375a38.bindTooltip(
+                `<div>
+                     Mainshock M4.50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_92ff0c37d31ff193065b56eab2375a38.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_92ff0c37d31ff193065b56eab2375a38.setIcon(icon_bdae0803fba0c3a26de7611f5365bf0e);
+            
+    
+            var layer_control_4e905194c0bc52fb59b9f21b194a248d_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_bab7342a48a69053e50464c7274877cd,
+                },
+                overlays :  {
+                    "KDE forecast (7 d)" : feature_group_148b56a4b67fd525f1152f5cfdc7cc2a,
+                    "Power-law kernel" : feature_group_8318520700e683982e93a32c9d3577e8,
+                    "Early aftershocks (0-1 d), n=2" : feature_group_eb89b33aea5914edbc37308999db77d5,
+                    "Target aftershocks (1-7 d), n=0" : feature_group_0b169100c92984629adae1ee63b50e0e,
+                },
+            };
+            let layer_control_4e905194c0bc52fb59b9f21b194a248d = L.control.layers(
+                layer_control_4e905194c0bc52fb59b9f21b194a248d_layers.base_layers,
+                layer_control_4e905194c0bc52fb59b9f21b194a248d_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_8674cb4603893376aeee1303fdcab933);
+
+        
+</script>
+</html>

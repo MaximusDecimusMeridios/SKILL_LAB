@@ -1,0 +1,722 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2014-11-01T02:06:52.090Z,40.2865,-124.465,20.701,2.13,md,20.0,256.0,0.1423,0.14,nc,nc72336361,2017-02-05T01:45:41.691Z,"36 km SSW of Ferndale, California",earthquake,0.76,0.28,0.291,22,reviewed,nc,nc
+2014-11-01T02:36:25.410Z,38.1623333,-122.465,9.18,2.22,md,59.0,42.0,0.03784,0.09,nc,nc72336371,2017-02-05T01:45:55.300Z,"6 km NE of Black Point-Green Point, California",earthquake,0.12,0.28,0.15,66,reviewed,nc,nc
+2014-11-01T03:15:53.792Z,41.8928,-119.6355,0.0,2.0,ml,3.0,319.07,0.497,0.0542,nn,nn00466181,2018-06-29T23:18:52.043Z,"42 km E of Fort Bidwell, California",earthquake,,4.5,0.4,3,reviewed,nn,nn
+2014-11-01T03:23:00.568Z,41.8879,-119.6389,0.0,2.4,ml,3.0,319.4,0.495,0.0152,nn,nn00465858,2018-06-29T23:18:52.198Z,"42 km E of Fort Bidwell, California",earthquake,,4.5,0.35,3,reviewed,nn,nn
+2014-11-01T05:16:50.070Z,35.436,-118.6141667,5.769,2.11,ml,42.0,53.0,0.1281,0.22,ci,ci37284320,2016-03-11T22:52:42.038Z,"20km SSW of Bodfish, CA",earthquake,0.24,0.92,0.149,36,reviewed,ci,ci
+2014-11-01T06:23:43.730Z,36.4383333,-119.1521667,8.683,2.39,md,18.0,307.0,0.9045,0.17,nc,nc72336441,2017-02-05T01:49:01.314Z,"5 km WNW of Woodlake, California",earthquake,2.15,5.25,0.135,17,reviewed,nc,nc
+2014-11-01T12:32:53.970Z,32.9416667,-115.5373333,14.202,2.32,ml,40.0,77.0,0.04465,0.36,ci,ci37284360,2022-07-27T06:26:21.899Z,"4km S of Brawley, CA",earthquake,0.38,0.62,0.175,55,reviewed,ci,ci
+2014-11-01T16:26:09.380Z,36.0036667,-119.8255,25.373,2.04,md,25.0,156.0,0.1766,0.18,nc,nc72336621,2017-02-05T01:52:13.019Z,"12 km E of Kettleman City, California",earthquake,0.98,0.8,0.088,15,reviewed,nc,nc
+2014-11-01T18:18:29.860Z,37.9701667,-122.3508333,5.859,2.43,md,83.0,19.0,0.02973,0.08,nc,nc72336646,2022-07-27T06:27:22.007Z,"1 km NNW of San Pablo, California",earthquake,0.1,0.2,0.17,82,reviewed,nc,nc
+2014-11-01T21:21:43.410Z,32.9513333,-115.5388333,13.002,3.35,ml,54.0,75.0,0.05302,0.25,ci,ci37284448,2022-08-07T03:20:44.653Z,"3km SSW of Brawley, CA",earthquake,0.25,0.57,0.148,158,reviewed,ci,ci
+2014-11-01T21:50:41.610Z,32.9541667,-115.5478333,12.622,2.24,ml,16.0,82.0,0.1316,0.26,ci,ci37284464,2016-03-11T17:06:19.607Z,"3km SSW of Brawley, CA",earthquake,0.52,1.54,0.183,11,reviewed,ci,ci
+2014-11-01T23:03:02.900Z,40.7036667,-124.2383333,10.447,2.37,md,31.0,161.0,0.1955,0.12,nc,nc72336776,2017-02-05T01:54:37.790Z,"1 km NNW of Indianola, California",earthquake,0.37,0.49,0.148,22,reviewed,nc,nc
+2014-11-02T01:54:54.370Z,38.8186667,-122.8081667,3.109,2.12,md,69.0,27.0,0.005405,0.04,nc,nc72336811,2017-02-05T01:55:17.430Z,"7 km W of Cobb, California",earthquake,0.11,0.18,0.187,46,reviewed,nc,nc
+2014-11-02T02:10:29.520Z,32.7315,-115.41,16.893,2.21,ml,25.0,109.0,0.07987,0.32,ci,ci37284496,2016-03-11T17:06:22.533Z,"9km SSW of Holtville, CA",earthquake,0.59,0.69,0.16,29,reviewed,ci,ci
+2014-11-02T02:39:58.510Z,40.8768333,-123.4635,22.976,2.12,md,23.0,54.0,0.2036,0.14,nc,nc72336831,2017-02-05T01:55:39.250Z,"5 km E of Trinity Village, California",earthquake,0.29,0.95,0.143,22,reviewed,nc,nc
+2014-11-02T11:58:21.382Z,41.88,-119.6182,1.0,3.0,ml,4.0,146.0,0.51,0.1387,nn,nn00465911,2022-06-17T22:14:52.137Z,"44 km E of Fort Bidwell, California",earthquake,,8.1,0.0,1,reviewed,nn,nn
+2014-11-02T11:58:39.810Z,32.0785,-116.8335,4.435,2.11,ml,14.0,192.0,0.2544,0.31,ci,ci37284608,2016-03-12T06:21:33.857Z,"18km SSE of Primo Tapia, B.C., MX",earthquake,0.99,3.05,0.171,38,reviewed,ci,ci
+2014-11-02T17:57:54.710Z,38.8371667,-122.8101667,1.759,2.1,md,56.0,30.0,0.01351,0.05,nc,nc72337106,2017-02-05T02:00:06.480Z,"7 km WNW of Cobb, California",earthquake,0.11,0.18,0.126,23,reviewed,nc,nc
+2014-11-02T18:16:00.660Z,38.8381667,-122.8071667,1.729,2.13,md,65.0,33.0,0.01351,0.04,nc,nc72337121,2017-02-05T02:00:33.710Z,"7 km WNW of Cobb, California",earthquake,0.09,0.16,0.213,42,reviewed,nc,nc
+2014-11-03T00:34:35.660Z,36.6678333,-121.289,2.62,2.63,md,66.0,40.0,0.01261,0.08,nc,nc72337441,2022-07-27T06:32:18.463Z,Central California,earthquake,0.11,0.26,0.158,101,reviewed,nc,nc
+2014-11-03T08:53:35.480Z,34.0175,-117.2323333,17.149,3.29,ml,141.0,14.0,0.08568,0.19,ci,ci37284704,2026-11-25T14:00:05.336Z,"4km SE of Loma Linda, CA",earthquake,0.13,0.28,0.169,239,reviewed,ci,ci
+2014-11-04T00:13:02.420Z,37.4735,-118.8301667,2.514,2.3,md,42.0,62.0,0.08739,0.04,nc,nc72334430,2018-06-29T23:18:57.608Z,"13 km SW of Aspen Springs, California",earthquake,0.28,0.7,0.239,45,reviewed,nc,nc
+2014-11-04T02:44:31.600Z,40.4078333,-124.8926667,10.993,3.39,ml,42.0,246.0,0.4288,0.23,nc,nc72334480,2022-08-07T01:34:55.273Z,"56 km WSW of Ferndale, California",earthquake,0.79,0.94,0.231,30,reviewed,nc,nc
+2014-11-04T05:03:48.430Z,40.367,-124.6143333,23.411,2.46,md,29.0,261.0,0.2378,0.13,nc,nc72334535,2017-02-05T02:12:41.188Z,"37 km SW of Ferndale, California",earthquake,0.61,0.55,0.258,34,reviewed,nc,nc
+2014-11-04T06:20:24.676Z,38.8913,-116.1623,0.0,3.8,ml,11.0,64.72,0.705,0.1056,nn,nn00466095,2022-06-18T15:28:59.145Z,"71 km SSW of Eureka, Nevada",earthquake,,0.0,0.44,6,reviewed,nn,nn
+2014-11-04T07:27:38.800Z,36.6576667,-121.2773333,2.86,2.28,md,63.0,40.0,0.009009,0.06,nc,nc72334610,2017-02-05T02:14:18.790Z,"15 km SSE of Tres Pinos, California",earthquake,0.1,0.24,0.199,82,reviewed,nc,nc
+2014-11-04T08:39:17.827Z,41.8996,-119.6173,0.0,2.2,ml,4.0,240.97,0.51,0.0856,nn,nn00466122,2018-06-29T23:18:57.996Z,"44 km E of Fort Bidwell, California",earthquake,,3.9,0.0,1,reviewed,nn,nn
+2014-11-04T10:33:05.882Z,41.8948,-119.6251,0.0,2.2,ml,4.0,241.43,0.505,0.085,nn,nn00466123,2018-06-29T23:18:58.076Z,"43 km E of Fort Bidwell, California",earthquake,,5.5,0.0,1,reviewed,nn,nn
+2014-11-04T10:36:44.031Z,41.8931,-119.624,0.0,2.1,ml,4.0,241.67,0.506,0.1024,nn,nn00466124,2018-06-29T23:18:58.156Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-04T10:47:58.153Z,41.8817,-119.613,0.0,4.0,ml,4.0,78.44,0.514,0.1148,nn,nn00466104,2022-08-07T03:26:39.122Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.32,4,reviewed,nn,nn
+2014-11-04T10:55:23.361Z,41.9013,-119.6255,0.1,2.1,ml,4.0,240.58,0.504,0.0472,nn,nn00468469,2018-06-29T23:19:01.818Z,"43 km E of Fort Bidwell, California",earthquake,,4.7,0.32,4,reviewed,nn,nn
+2014-11-04T10:59:52.730Z,41.896,-119.6204,0.1,2.3,ml,4.0,241.37,0.508,0.0255,nn,nn00466127,2018-06-29T23:18:58.237Z,"44 km E of Fort Bidwell, California",earthquake,,5.4,0.0,1,reviewed,nn,nn
+2014-11-04T11:17:08.489Z,41.9047,-119.6565,0.0,2.1,ml,4.0,239.45,0.481,0.1011,nn,nn00466128,2018-06-29T23:18:58.316Z,"41 km E of Fort Bidwell, California",earthquake,,5.9,0.0,1,reviewed,nn,nn
+2014-11-04T11:19:35.298Z,41.8988,-119.6236,0.3,2.5,ml,4.0,153.04,0.506,0.0212,nn,nn00466108,2018-06-29T23:18:58.399Z,"44 km E of Fort Bidwell, California",earthquake,,5.9,0.0,1,reviewed,nn,nn
+2014-11-04T11:27:46.893Z,41.8868,-119.637,2.2,2.9,ml,3.0,146.54,0.496,0.1005,nn,nn00466110,2018-06-29T23:18:58.492Z,"42 km E of Fort Bidwell, California",earthquake,,4.4,0.0,1,reviewed,nn,nn
+2014-11-04T11:29:26.943Z,41.8855,-119.617,0.0,2.2,ml,4.0,242.8,0.511,0.0439,nn,nn00468954,2018-06-29T23:19:04.807Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-04T11:49:53.888Z,41.8923,-119.6267,0.0,2.6,ml,4.0,241.72,0.504,0.0811,nn,nn00466129,2018-06-29T23:18:58.583Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-04T12:07:13.216Z,41.8943,-119.626,0.4,2.5,ml,3.0,241.47,0.504,0.0348,nn,nn00466130,2018-06-29T23:19:04.972Z,"43 km E of Fort Bidwell, California",earthquake,,7.5,0.08,2,reviewed,nn,nn
+2014-11-04T12:08:43.141Z,41.887,-119.6437,0.0,2.0,ml,3.0,319.38,0.491,0.0644,nn,nn00468960,2018-06-29T23:19:02.314Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.34,3,reviewed,nn,nn
+2014-11-04T12:48:58.931Z,41.8986,-119.6276,0.7,2.1,ml,4.0,240.88,0.503,0.0304,nn,nn00466131,2018-06-29T23:18:58.664Z,"43 km E of Fort Bidwell, California",earthquake,,5.8,0.0,1,reviewed,nn,nn
+2014-11-04T13:58:29.721Z,41.8913,-119.6224,0.3,2.8,ml,4.0,241.95,0.507,0.0411,nn,nn00466132,2018-06-29T23:18:58.748Z,"44 km E of Fort Bidwell, California",earthquake,,7.1,0.0,1,reviewed,nn,nn
+2014-11-04T14:25:52.023Z,41.9076,-119.6182,0.0,2.8,ml,4.0,149.97,0.51,0.1294,nn,nn00466119,2018-06-29T23:18:58.936Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-04T16:17:35.150Z,37.4776667,-118.7871667,4.423,2.98,md,41.0,72.0,0.1171,0.05,nc,nc72334880,2022-07-27T06:37:02.155Z,"10 km SW of Aspen Springs, California",earthquake,0.26,0.93,0.125,49,reviewed,nc,nc
+2014-11-04T16:20:25.400Z,37.4781667,-118.7866667,5.563,2.65,md,44.0,83.0,0.1171,0.06,nc,nc72334890,2018-06-29T23:18:59.400Z,"10 km SW of Aspen Springs, California",earthquake,0.23,1.16,0.195,42,reviewed,nc,nc
+2014-11-04T16:25:24.910Z,37.4778333,-118.787,4.478,2.19,md,43.0,72.0,0.1171,0.04,nc,nc72334900,2018-06-29T23:18:59.691Z,"10 km SW of Aspen Springs, California",earthquake,0.28,0.85,0.232,36,reviewed,nc,nc
+2014-11-04T17:43:59.665Z,41.8826,-119.6553,1.6,2.0,ml,3.0,319.53,0.483,0.1273,nn,nn00468982,2018-06-29T23:19:03.017Z,"41 km E of Fort Bidwell, California",earthquake,,5.4,0.29,3,reviewed,nn,nn
+2014-11-04T18:21:34.253Z,41.8894,-119.6201,0.0,2.0,ml,3.0,319.67,0.509,0.0658,nn,nn00468983,2018-06-29T23:19:03.101Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.32,3,reviewed,nn,nn
+2014-11-04T18:23:01.124Z,41.8821,-119.6613,2.6,2.0,ml,3.0,319.46,0.478,0.1282,nn,nn00468984,2018-06-29T23:19:03.183Z,"40 km E of Fort Bidwell, California",earthquake,,5.4,0.35,3,reviewed,nn,nn
+2014-11-04T19:53:34.950Z,38.8401667,-122.8288333,1.764,2.06,md,63.0,52.0,0.005405,0.04,nc,nc72334990,2017-02-05T02:20:26.530Z,"9 km WNW of Cobb, California",earthquake,0.12,0.17,0.245,39,reviewed,nc,nc
+2014-11-04T21:14:21.051Z,41.8791,-119.6127,0.6,2.5,ml,3.0,146.25,0.515,0.1001,nn,nn00466192,2018-06-29T23:18:59.816Z,"44 km E of Fort Bidwell, California",earthquake,,4.7,0.42,3,reviewed,nn,nn
+2014-11-04T21:16:07.082Z,41.8994,-119.6348,0.0,3.3,ml,3.0,138.82,0.497,0.0754,nn,nn00466210,2022-06-18T15:29:43.726Z,"43 km E of Fort Bidwell, California",earthquake,,5.5,0.35,3,reviewed,nn,nn
+2014-11-04T21:59:18.600Z,37.2003333,-119.797,21.82,2.1,md,19.0,121.0,0.1144,0.07,nc,nc72335055,2017-02-05T02:21:12.970Z,Central California,earthquake,0.5,0.45,0.177,23,reviewed,nc,nc
+2014-11-04T22:20:14.800Z,41.9061,-119.627,0.0,2.8,ml,3.0,78.28,0.503,0.0504,nn,nn00466211,2018-06-29T23:19:00.027Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.35,3,reviewed,nn,nn
+2014-11-04T22:39:22.656Z,41.8958,-119.6264,0.2,2.3,ml,3.0,319.03,0.504,0.0638,nn,nn00469006,2018-06-29T23:19:03.758Z,"43 km E of Fort Bidwell, California",earthquake,,4.6,0.36,3,reviewed,nn,nn
+2014-11-04T23:00:09.403Z,41.8946,-119.6633,3.1,2.0,ml,3.0,318.34,0.476,0.1342,nn,nn00468999,2018-06-29T23:19:04.641Z,"40 km E of Fort Bidwell, California",earthquake,,4.9,0.35,3,reviewed,nn,nn
+2014-11-04T23:40:14.421Z,41.9016,-119.6245,0.0,2.0,ml,3.0,318.61,0.505,0.0503,nn,nn00469003,2018-06-29T23:19:03.593Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.41,2,reviewed,nn,nn
+2014-11-04T23:45:24.330Z,37.2063333,-118.2306667,12.341,2.07,md,40.0,183.0,0.1523,0.06,nc,nc72335100,2018-06-29T23:19:00.548Z,"6 km NE of Big Pine, California",earthquake,0.41,0.71,0.186,38,reviewed,nc,nc
+2014-11-04T23:47:22.620Z,41.8972,-119.6325,1.0,2.3,ml,3.0,318.78,0.499,0.0904,nn,nn00469005,2018-06-29T23:19:03.675Z,"43 km E of Fort Bidwell, California",earthquake,,5.1,0.36,3,reviewed,nn,nn
+2014-11-05T00:32:23.474Z,41.8832,-119.6404,1.8,2.3,ml,4.0,242.67,0.494,0.0857,nn,nn00466617,2018-06-29T23:19:09.867Z,"42 km E of Fort Bidwell, California",earthquake,,5.6,0.08,2,reviewed,nn,nn
+2014-11-05T00:44:17.370Z,37.4813333,-118.7848333,4.833,2.77,md,42.0,76.0,0.1144,0.06,nc,nc72335115,2018-06-29T23:19:05.538Z,"10 km SW of Aspen Springs, California",earthquake,0.3,1.02,0.142,61,reviewed,nc,nc
+2014-11-05T01:32:46.697Z,41.8782,-119.598,0.0,2.3,ml,4.0,244.07,0.525,0.0995,nn,nn00466619,2018-06-29T23:19:09.951Z,"45 km E of Fort Bidwell, California",earthquake,,7.0,0.0,1,reviewed,nn,nn
+2014-11-05T01:50:38.826Z,38.9125,-116.1364,0.0,2.9,ml,12.0,84.8,0.709,0.2002,nn,nn00466232,2018-06-29T23:19:08.930Z,"68 km SSW of Eureka, Nevada",earthquake,,0.0,0.43,5,reviewed,nn,nn
+2014-11-05T04:45:30.621Z,41.8852,-119.6103,0.6,3.5,ml,4.0,136.15,0.516,0.1104,nn,nn00466240,2022-06-18T15:30:27.726Z,"44 km E of Fort Bidwell, California",earthquake,,4.4,0.52,4,reviewed,nn,nn
+2014-11-05T04:49:07.802Z,41.8725,-119.6297,2.6,2.1,ml,3.0,244.25,0.502,0.0878,nn,nn00467157,2018-06-29T23:19:11.544Z,"43 km E of Fort Bidwell, California",earthquake,,7.5,0.35,3,reviewed,nn,nn
+2014-11-05T05:16:19.760Z,32.054,-116.2461667,4.414,2.28,ml,15.0,143.0,0.258,0.28,ci,ci37285184,2016-03-11T04:25:16.612Z,"41km ENE of Ensenada, B.C., MX",earthquake,0.51,3.62,0.173,22,reviewed,ci,ci
+2014-11-05T05:29:35.867Z,41.901,-119.6206,0.4,2.5,ml,4.0,240.72,0.508,0.1033,nn,nn00466620,2018-06-29T23:19:10.038Z,"44 km E of Fort Bidwell, California",earthquake,,7.8,0.0,1,reviewed,nn,nn
+2014-11-05T07:14:46.165Z,41.8987,-119.6313,2.3,3.0,ml,4.0,149.63,0.5,0.0771,nn,nn00466247,2022-06-18T15:31:11.268Z,"43 km E of Fort Bidwell, California",earthquake,,7.6,0.53,4,reviewed,nn,nn
+2014-11-05T07:16:48.084Z,41.9049,-119.6326,0.6,2.1,ml,4.0,146.47,0.499,0.0107,nn,nn00467518,2018-06-29T23:19:12.131Z,"43 km E of Fort Bidwell, California",earthquake,,6.8,0.53,3,reviewed,nn,nn
+2014-11-05T07:23:04.418Z,41.9078,-119.6202,0.1,4.6,ml,6.0,78.37,0.508,0.1359,nn,nn00466248,2022-08-07T03:29:54.972Z,"44 km E of Fort Bidwell, California",earthquake,,6.9,0.16,3,reviewed,nn,nn
+2014-11-05T07:26:44.669Z,41.9034,-119.6284,0.0,3.2,ml,4.0,145.25,0.502,0.0793,nn,nn00467524,2022-09-27T17:33:10.613Z,"43 km E of Fort Bidwell, California",earthquake,,4.5,0.44,3,reviewed,nn,nn
+2014-11-05T07:30:25.522Z,41.9153,-119.6188,0.1,2.7,ml,3.0,146.94,0.509,0.0161,nn,nn00466254,2018-06-29T23:19:05.915Z,"44 km E of Fort Bidwell, California",earthquake,,9.8,0.44,3,reviewed,nn,nn
+2014-11-05T07:32:45.840Z,41.9044,-119.6385,0.0,2.0,ml,3.0,230.42,0.495,0.1373,nn,nn00467529,2018-06-29T23:19:12.312Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.42,3,reviewed,nn,nn
+2014-11-05T07:33:51.605Z,41.9062,-119.6256,0.1,2.4,ml,3.0,239.93,0.504,0.0035,nn,nn00467532,2018-06-29T23:19:12.393Z,"43 km E of Fort Bidwell, California",earthquake,,8.1,0.35,3,reviewed,nn,nn
+2014-11-05T07:35:02.868Z,41.9202,-119.6296,1.0,2.5,ml,3.0,152.36,0.502,0.0121,nn,nn00467541,2018-06-29T23:19:12.568Z,"43 km E of Fort Bidwell, California",earthquake,,8.3,0.46,3,reviewed,nn,nn
+2014-11-05T07:39:13.794Z,41.8782,-119.6464,0.0,2.3,ml,3.0,144.87,0.49,0.0475,nn,nn00467536,2018-06-29T23:19:12.477Z,"41 km E of Fort Bidwell, California",earthquake,,0.0,0.44,3,reviewed,nn,nn
+2014-11-05T07:42:08.082Z,41.893,-119.635,0.0,2.0,ml,3.0,319.06,0.497,0.0864,nn,nn00467544,2018-06-29T23:19:12.653Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.5,3,reviewed,nn,nn
+2014-11-05T07:45:47.902Z,41.8992,-119.6285,0.5,2.0,ml,4.0,240.78,0.502,0.0421,nn,nn00467552,2018-06-29T23:19:12.986Z,"43 km E of Fort Bidwell, California",earthquake,,6.8,0.49,4,reviewed,nn,nn
+2014-11-05T07:46:17.367Z,41.8889,-119.6371,0.6,2.2,ml,3.0,146.51,0.496,0.0955,nn,nn00467553,2018-06-29T23:19:13.065Z,"42 km E of Fort Bidwell, California",earthquake,,6.4,0.35,3,reviewed,nn,nn
+2014-11-05T07:48:29.331Z,41.8738,-119.6139,0.0,2.3,ml,4.0,244.35,0.514,0.1133,nn,nn00467563,2018-06-29T23:19:13.149Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.51,4,reviewed,nn,nn
+2014-11-05T07:50:21.744Z,41.8568,-119.5968,0.7,2.7,ml,3.0,164.2,0.528,0.1855,nn,nn00466251,2018-06-29T23:19:17.311Z,Nevada,earthquake,,9.5,0.41,3,reviewed,nn,nn
+2014-11-05T08:00:08.043Z,41.8974,-119.6228,1.0,3.0,ml,4.0,135.58,0.506,0.0483,nn,nn00466255,2022-06-18T15:31:49.819Z,"44 km E of Fort Bidwell, California",earthquake,,4.8,0.47,4,reviewed,nn,nn
+2014-11-05T08:04:05.343Z,41.8865,-119.6064,0.5,2.4,ml,3.0,223.69,0.519,0.1171,nn,nn00466256,2018-06-29T23:19:06.780Z,"45 km E of Fort Bidwell, California",earthquake,,6.9,0.3,3,reviewed,nn,nn
+2014-11-05T08:07:08.550Z,41.8863,-119.6445,0.0,2.0,ml,3.0,242.17,0.491,0.0946,nn,nn00468277,2018-06-29T23:19:13.470Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.47,3,reviewed,nn,nn
+2014-11-05T08:08:04.493Z,41.887,-119.6139,0.0,2.7,ml,4.0,146.08,0.513,0.0736,nn,nn00466257,2018-06-29T23:19:06.678Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.37,4,reviewed,nn,nn
+2014-11-05T08:09:40.101Z,41.9216,-119.6208,0.0,2.3,ml,3.0,238.04,0.508,0.0482,nn,nn00468279,2018-06-29T23:19:13.555Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.47,3,reviewed,nn,nn
+2014-11-05T08:16:21.672Z,41.8954,-119.6285,0.0,2.4,ml,3.0,241.29,0.502,0.104,nn,nn00468283,2018-06-29T23:19:13.643Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.36,3,reviewed,nn,nn
+2014-11-05T08:21:50.018Z,41.9195,-119.636,1.2,2.7,ml,3.0,144.69,0.497,0.0,nn,nn00466260,2018-06-29T23:19:06.132Z,"43 km E of Fort Bidwell, California",earthquake,,8.3,0.36,3,reviewed,nn,nn
+2014-11-05T08:24:38.297Z,41.904,-119.6245,0.0,2.9,ml,4.0,145.4,0.505,0.1202,nn,nn00466262,2018-06-29T23:19:06.240Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.41,4,reviewed,nn,nn
+2014-11-05T08:27:51.600Z,41.9311,-119.6581,1.0,3.0,ml,4.0,144.94,0.481,0.1104,nn,nn00466270,2022-06-18T15:32:32.297Z,"41 km E of Fort Bidwell, California",earthquake,,8.7,0.51,4,reviewed,nn,nn
+2014-11-05T08:31:17.146Z,41.8801,-119.6381,0.0,2.2,ml,3.0,320.06,0.496,0.0296,nn,nn00468286,2018-06-29T23:19:13.811Z,"42 km E of Fort Bidwell, California",earthquake,,6.5,0.39,3,reviewed,nn,nn
+2014-11-05T08:34:51.146Z,41.8649,-119.5959,1.3,2.5,ml,3.0,154.96,0.528,0.1908,nn,nn00466266,2018-06-29T23:19:06.577Z,"46 km E of Fort Bidwell, California",earthquake,,6.6,0.4,3,reviewed,nn,nn
+2014-11-05T08:36:17.473Z,41.8601,-119.6537,0.0,2.3,ml,3.0,245.53,0.485,0.14,nn,nn00468288,2018-06-29T23:19:13.891Z,"41 km E of Fort Bidwell, California",earthquake,,0.0,0.24,3,reviewed,nn,nn
+2014-11-05T08:37:09.647Z,41.9029,-119.6323,0.5,2.0,ml,3.0,240.22,0.499,0.0155,nn,nn00468290,2018-06-29T23:19:13.974Z,"43 km E of Fort Bidwell, California",earthquake,,6.3,0.54,3,reviewed,nn,nn
+2014-11-05T08:42:22.507Z,41.8817,-119.6434,0.7,2.4,ml,3.0,146.33,0.492,0.1151,nn,nn00466494,2018-06-29T23:19:09.467Z,"42 km E of Fort Bidwell, California",earthquake,,4.5,0.39,3,reviewed,nn,nn
+2014-11-05T08:46:40.536Z,41.847,-119.6078,0.8,2.2,ml,3.0,247.83,0.521,0.1404,nn,nn00468303,2018-06-29T23:19:14.314Z,Nevada,earthquake,,6.3,0.39,3,reviewed,nn,nn
+2014-11-05T08:54:56.154Z,41.8923,-119.6245,0.0,3.4,ml,4.0,136.78,0.505,0.0964,nn,nn00466272,2022-06-18T15:33:12.829Z,"43 km E of Fort Bidwell, California",earthquake,,4.8,0.36,4,reviewed,nn,nn
+2014-11-05T09:05:37.905Z,41.8886,-119.6139,0.0,3.5,ml,4.0,94.64,0.513,0.0645,nn,nn00466275,2022-06-18T15:33:54.303Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-05T09:07:47.816Z,41.9047,-119.6197,0.0,3.2,ml,4.0,145.58,0.509,0.0624,nn,nn00466276,2022-06-18T15:34:44.772Z,"44 km E of Fort Bidwell, California",earthquake,,6.2,0.0,1,reviewed,nn,nn
+2014-11-05T09:11:38.251Z,41.8963,-119.6231,0.5,2.9,ml,4.0,145.57,0.506,0.0675,nn,nn00466277,2018-06-29T23:19:07.315Z,"44 km E of Fort Bidwell, California",earthquake,,4.5,0.0,1,reviewed,nn,nn
+2014-11-05T09:25:54.610Z,41.8794,-119.6325,0.5,2.5,ml,4.0,243.31,0.5,0.0573,nn,nn00466294,2018-06-29T23:19:07.416Z,"43 km E of Fort Bidwell, California",earthquake,,8.2,0.0,1,reviewed,nn,nn
+2014-11-05T09:27:06.733Z,41.8642,-119.6642,0.0,2.0,ml,3.0,244.84,0.477,0.0908,nn,nn00468322,2018-06-29T23:19:14.731Z,"40 km E of Fort Bidwell, California",earthquake,,0.0,0.44,3,reviewed,nn,nn
+2014-11-05T09:46:41.275Z,41.8893,-119.6267,0.0,2.2,ml,3.0,242.12,0.504,0.0278,nn,nn00466381,2018-06-29T23:19:08.698Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-05T09:51:51.256Z,41.8901,-119.6214,0.1,3.4,ml,4.0,108.1,0.508,0.0858,nn,nn00466287,2022-06-18T15:35:22.830Z,"44 km E of Fort Bidwell, California",earthquake,,3.6,0.0,1,reviewed,nn,nn
+2014-11-05T09:56:53.912Z,41.8874,-119.6122,0.0,2.2,ml,4.0,147.66,0.515,0.0873,nn,nn00468344,2018-06-29T23:19:15.432Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.35,4,reviewed,nn,nn
+2014-11-05T09:59:49.949Z,41.8762,-119.6152,1.4,2.2,ml,4.0,147.69,0.513,0.0424,nn,nn00468345,2018-06-29T23:19:15.521Z,"44 km E of Fort Bidwell, California",earthquake,,5.4,0.37,4,reviewed,nn,nn
+2014-11-05T10:22:15.794Z,41.8616,-119.6678,2.7,2.4,ml,3.0,245.15,0.475,0.1233,nn,nn00468423,2018-06-29T23:19:18.346Z,"40 km E of Fort Bidwell, California",earthquake,,34.7,0.38,3,reviewed,nn,nn
+2014-11-05T10:23:05.780Z,41.8972,-119.5877,7.8,3.7,ml,4.0,95.29,0.533,0.2067,nn,nn00466291,2022-06-18T15:36:02.162Z,"46 km E of Fort Bidwell, California",earthquake,,17.4,0.35,4,reviewed,nn,nn
+2014-11-05T10:27:59.921Z,41.9105,-119.613,0.0,2.2,ml,3.0,153.31,0.514,0.0858,nn,nn00468425,2018-06-29T23:19:15.861Z,"45 km E of Fort Bidwell, California",earthquake,,5.6,0.41,3,reviewed,nn,nn
+2014-11-05T10:29:12.662Z,41.8957,-119.6312,0.0,2.8,ml,4.0,241.19,0.5,0.0678,nn,nn00466296,2018-06-29T23:19:07.623Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-05T10:33:26.021Z,41.8884,-119.6167,0.0,2.3,ml,4.0,147.44,0.511,0.0704,nn,nn00468427,2018-06-29T23:19:15.949Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.36,4,reviewed,nn,nn
+2014-11-05T10:53:35.757Z,41.896,-119.6168,1.6,2.9,ml,4.0,145.83,0.511,0.1222,nn,nn00466295,2018-06-29T23:19:07.712Z,"44 km E of Fort Bidwell, California",earthquake,,6.5,0.0,1,reviewed,nn,nn
+2014-11-05T11:02:13.245Z,41.8784,-119.6313,0.0,2.4,ml,3.0,243.46,0.501,0.0533,nn,nn00468429,2018-06-29T23:19:16.122Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.35,3,reviewed,nn,nn
+2014-11-05T11:07:55.163Z,41.9228,-119.6943,0.0,2.4,ml,4.0,142.26,0.454,0.2189,nn,nn00466297,2018-06-29T23:19:09.373Z,"38 km E of Fort Bidwell, California",earthquake,,0.0,0.35,4,reviewed,nn,nn
+2014-11-05T11:34:59.828Z,41.8963,-119.6084,0.0,2.9,ml,3.0,223.96,0.517,0.13,nn,nn00466299,2018-06-29T23:19:10.125Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.02,2,reviewed,nn,nn
+2014-11-05T11:59:08.672Z,41.8906,-119.6399,0.0,3.0,ml,4.0,77.75,0.494,0.0832,nn,nn00466303,2022-06-18T15:36:45.526Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.13,2,reviewed,nn,nn
+2014-11-05T12:12:50.354Z,41.8823,-119.6191,1.6,3.6,ml,4.0,78.29,0.51,0.1386,nn,nn00466305,2022-08-07T03:32:22.490Z,"44 km E of Fort Bidwell, California",earthquake,,6.4,0.16,2,reviewed,nn,nn
+2014-11-05T12:14:14.742Z,41.8744,-119.632,0.0,2.1,ml,3.0,320.64,0.5,0.0291,nn,nn00470234,2018-06-29T23:19:17.835Z,"43 km E of Fort Bidwell, California",earthquake,,5.1,0.44,2,reviewed,nn,nn
+2014-11-05T12:29:57.029Z,41.9081,-119.6222,0.0,3.2,ml,4.0,145.43,0.507,0.0261,nn,nn00466306,2022-06-18T15:37:25.929Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.37,4,reviewed,nn,nn
+2014-11-05T12:55:29.018Z,41.9286,-119.6569,0.0,2.1,ml,4.0,143.7,0.482,0.0814,nn,nn00466310,2018-06-29T23:19:08.435Z,"41 km E of Fort Bidwell, California",earthquake,,0.0,0.3,4,reviewed,nn,nn
+2014-11-05T13:19:41.500Z,41.8445,-119.6428,0.1,2.1,Md,,309.6,0.49407341,0.31,uw,uw60917481,2014-11-05T23:41:57.181Z,"42 km E of Fort Bidwell, California",earthquake,6.6,10.4,0.2,3,reviewed,uw,uw
+2014-11-05T13:23:49.797Z,41.8938,-119.6221,0.0,3.2,ml,3.0,78.19,0.507,0.0392,nn,nn00466349,2018-06-29T23:19:08.128Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.32,3,reviewed,nn,nn
+2014-11-05T13:51:39.000Z,41.8775,-119.7202,0.0,2.3,Md,,212.4,0.43119134,0.48,uw,uw60917536,2014-11-05T23:44:07.456Z,"35 km E of Fort Bidwell, California",earthquake,3.9,6.5,0.2,5,reviewed,uw,uw
+2014-11-05T14:40:40.700Z,41.8857,-119.669,1.6,2.4,ml,3.0,241.82,0.472,0.0119,nn,nn00485948,2018-06-29T23:19:18.906Z,"40 km E of Fort Bidwell, California",earthquake,,5.3,0.06,3,reviewed,nn,nn
+2014-11-05T15:18:26.782Z,41.886,-119.6155,0.7,4.1,ml,5.0,77.27,0.512,0.113,nn,nn00466315,2020-05-12T04:03:36.675Z,"44 km E of Fort Bidwell, California",earthquake,,9.8,0.26,4,reviewed,nn,nn
+2014-11-05T15:50:12.672Z,41.9121,-119.6804,0.0,2.8,ml,4.0,142.98,0.464,0.1482,nn,nn00466320,2018-06-29T23:19:08.025Z,"39 km E of Fort Bidwell, California",earthquake,,0.0,0.38,4,reviewed,nn,nn
+2014-11-05T16:01:43.495Z,41.8718,-119.6493,12.1,2.3,ml,4.0,221.35,0.488,0.1119,nn,nn00466322,2018-06-29T23:19:07.930Z,Nevada,earthquake,,24.0,0.23,3,reviewed,nn,nn
+2014-11-05T16:32:52.129Z,41.8773,-119.6853,0.0,2.1,ml,5.0,144.52,0.461,0.1026,nn,nn00485954,2018-06-29T23:19:19.170Z,"38 km E of Fort Bidwell, California",earthquake,,3.3,0.38,5,reviewed,nn,nn
+2014-11-05T17:18:40.009Z,41.894,-119.6197,1.4,3.4,ml,3.0,145.74,0.509,0.0547,nn,nn00466329,2018-06-29T23:19:10.490Z,Nevada,earthquake,,22.4,0.06,2,reviewed,nn,nn
+2014-11-05T17:41:15.618Z,41.8913,-119.6746,0.8,2.0,ml,3.0,240.93,0.468,0.0208,nn,nn00485956,2018-06-29T23:19:19.260Z,"39 km E of Fort Bidwell, California",earthquake,,3.4,0.1,3,reviewed,nn,nn
+2014-11-05T17:53:23.455Z,41.8589,-119.6295,1.7,3.5,ml,3.0,147.29,0.503,0.0287,nn,nn00466562,2018-06-29T23:19:10.611Z,"43 km E of Fort Bidwell, California",earthquake,,22.2,0.07,2,reviewed,nn,nn
+2014-11-05T18:51:24.132Z,41.8559,-119.6648,5.4,2.7,ml,5.0,144.43,0.478,0.1428,nn,nn00466342,2018-06-29T23:19:11.095Z,"40 km E of Fort Bidwell, California",earthquake,,3.5,0.27,4,reviewed,nn,nn
+2014-11-05T19:15:37.722Z,41.8306,-119.666,7.3,2.8,ml,3.0,144.71,0.48,0.0957,nn,nn00466564,2021-07-13T22:08:11.301Z,"40 km E of Fort Bidwell, California",earthquake,,21.9,0.37,3,reviewed,nn,nn
+2014-11-05T19:28:21.474Z,41.8894,-119.6643,1.1,2.3,ml,3.0,241.39,0.476,0.0456,nn,nn00485960,2018-06-29T23:19:19.343Z,"40 km E of Fort Bidwell, California",earthquake,,3.6,0.07,3,reviewed,nn,nn
+2014-11-05T19:39:53.600Z,41.858,-119.662,0.0,2.3,Md,,216.0,0.4761071,0.34,uw,uw60917931,2014-11-05T20:33:46.958Z,"40 km E of Fort Bidwell, California",earthquake,2.2,4.7,0.2,8,reviewed,uw,uw
+2014-11-05T19:55:34.200Z,41.8447,-119.6277,0.0,2.3,Md,,291.6,0.50305656,0.66,uw,uw60917936,2014-11-05T20:30:41.640Z,"43 km E of Fort Bidwell, California",earthquake,10.4,15.4,0.1,5,reviewed,uw,uw
+2014-11-05T20:06:13.641Z,41.8799,-119.6088,4.0,3.5,ml,4.0,134.75,0.517,0.1734,nn,nn00466353,2018-06-29T23:19:08.795Z,"45 km E of Fort Bidwell, California",earthquake,,5.6,0.29,2,reviewed,nn,nn
+2014-11-05T20:08:14.350Z,41.5708333,-124.156,10.062,2.25,md,16.0,190.0,0.1919,0.22,nc,nc72335630,2017-02-05T02:27:56.731Z,"10 km WNW of Klamath, California",earthquake,0.66,1.57,0.119,16,reviewed,nc,nc
+2014-11-05T21:10:24.890Z,40.4325,-124.6638333,23.319,2.29,md,28.0,236.0,0.2523,0.2,nc,nc72335660,2017-02-05T02:28:17.020Z,"37 km WSW of Ferndale, California",earthquake,1.73,1.27,0.317,24,reviewed,nc,nc
+2014-11-05T22:22:17.100Z,41.8417,-119.648,0.0,2.4,Md,,216.0,0.49407341,0.58,uw,uw60918126,2014-11-05T23:09:02.672Z,"41 km E of Fort Bidwell, California",earthquake,4.3,9.5,0.1,8,reviewed,uw,uw
+2014-11-05T22:23:50.953Z,41.8698,-119.6272,0.0,3.4,ml,3.0,127.83,0.504,0.0998,nn,nn00466387,2022-06-18T15:38:03.565Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.06,2,reviewed,nn,nn
+2014-11-05T22:25:40.011Z,41.8765,-119.6403,0.0,2.9,ml,3.0,145.14,0.494,0.0865,nn,nn00466388,2018-06-29T23:19:10.814Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.06,2,reviewed,nn,nn
+2014-11-05T23:01:11.308Z,41.8713,-119.61,1.1,3.5,ml,4.0,148.0,0.517,0.101,nn,nn00466391,2018-06-29T23:19:10.907Z,"44 km E of Fort Bidwell, California",earthquake,,6.5,0.49,3,reviewed,nn,nn
+2014-11-05T23:54:37.163Z,41.891,-119.6179,0.0,3.3,ml,3.0,145.86,0.51,0.0938,nn,nn00466393,2018-06-29T23:19:10.997Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.14,2,reviewed,nn,nn
+2014-11-06T00:38:15.160Z,36.5295,-121.1173333,6.474,2.88,ml,82.0,51.0,0.02162,0.08,nc,nc72335715,2022-07-27T06:40:11.923Z,"22 km ENE of Soledad, California",earthquake,0.11,0.31,0.202,30,reviewed,nc,nc
+2014-11-06T00:54:35.964Z,41.8784,-119.6251,3.5,2.3,ml,3.0,243.56,0.505,0.0918,nn,nn00466399,2018-06-29T23:19:21.454Z,"43 km E of Fort Bidwell, California",earthquake,,24.9,0.32,3,reviewed,nn,nn
+2014-11-06T01:17:10.961Z,41.8649,-119.6349,0.7,3.5,ml,5.0,76.19,0.499,0.0691,nn,nn00466400,2022-06-18T15:38:45.851Z,"42 km E of Fort Bidwell, California",earthquake,,8.0,0.4,3,reviewed,nn,nn
+2014-11-06T01:21:11.480Z,41.8799,-119.6304,0.0,3.7,ml,5.0,76.94,0.501,0.1226,nn,nn00466401,2022-06-18T15:39:26.273Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.41,3,reviewed,nn,nn
+2014-11-06T01:59:50.766Z,41.8853,-119.6235,0.0,2.5,ml,3.0,147.17,0.506,0.1923,nn,nn00466407,2018-06-29T23:19:21.779Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.02,2,reviewed,nn,nn
+2014-11-06T02:12:47.815Z,41.8748,-119.6381,0.1,3.4,ml,5.0,76.68,0.496,0.0961,nn,nn00466410,2022-06-18T15:40:08.855Z,"42 km E of Fort Bidwell, California",earthquake,,9.1,0.46,4,reviewed,nn,nn
+2014-11-06T02:16:01.065Z,41.8455,-119.6307,0.0,2.39,ml,3.0,247.75,0.504,0.0551,nn,nn00470501,2014-12-04T02:57:35.386Z,"43 km E of Fort Bidwell, California",earthquake,18.95,,0.26,3,reviewed,nn,nn
+2014-11-06T02:28:40.643Z,41.9032,-119.636,0.0,2.1,ml,3.0,240.1,0.497,0.0813,nn,nn00470503,2018-06-29T23:19:27.850Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.18,3,reviewed,nn,nn
+2014-11-06T02:58:35.546Z,41.8292,-119.6281,3.6,2.1,ml,3.0,249.85,0.508,0.0697,nn,nn00470505,2018-06-29T23:19:26.649Z,Nevada,earthquake,,12.2,0.13,3,reviewed,nn,nn
+2014-11-06T03:01:37.080Z,41.9005,-119.6111,0.0,2.3,ml,3.0,240.99,0.515,0.0553,nn,nn00466420,2018-06-29T23:19:20.403Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-06T03:11:12.547Z,41.8947,-119.5968,0.0,2.1,ml,3.0,242.03,0.526,0.1555,nn,nn00466416,2018-06-29T23:19:21.862Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.01,2,reviewed,nn,nn
+2014-11-06T03:15:09.162Z,41.8808,-119.6014,2.7,2.5,ml,4.0,146.69,0.523,0.1526,nn,nn00466417,2018-06-29T23:19:20.493Z,"45 km E of Fort Bidwell, California",earthquake,,7.8,0.26,3,reviewed,nn,nn
+2014-11-06T03:18:09.427Z,41.9246,-119.6511,0.0,2.0,ml,3.0,236.87,0.486,0.1669,nn,nn00470506,2018-06-29T23:19:26.728Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.14,3,reviewed,nn,nn
+2014-11-06T04:02:03.100Z,41.8375,-119.6533,0.0,2.3,Md,,284.4,0.48509025,0.51,uw,uw60918301,2014-12-09T04:18:16.688Z,"41 km E of Fort Bidwell, California",earthquake,8.4,13.7,0.2,7,reviewed,uw,uw
+2014-11-06T04:07:23.219Z,41.8757,-119.6171,1.5,2.6,ml,4.0,176.59,0.511,0.0165,nn,nn00466422,2018-06-29T23:19:21.941Z,"44 km E of Fort Bidwell, California",earthquake,,15.9,0.1,2,reviewed,nn,nn
+2014-11-06T04:19:37.733Z,41.973,-119.6767,0.0,2.1,ml,4.0,143.44,0.471,0.1576,nn,nn00466423,2018-06-29T23:19:24.359Z,"41 km ENE of Fort Bidwell, California",earthquake,,0.0,0.14,4,reviewed,nn,nn
+2014-11-06T05:15:57.546Z,41.8302,-119.6212,2.6,3.1,ml,4.0,146.57,0.513,0.0645,nn,nn00466426,2018-06-29T23:19:22.033Z,"44 km E of Fort Bidwell, California",earthquake,,6.4,0.33,3,reviewed,nn,nn
+2014-11-06T05:29:12.178Z,41.942,-119.6407,0.0,2.5,ml,3.0,224.3,0.495,0.2462,nn,nn00466428,2018-06-29T23:19:22.133Z,"43 km ENE of Fort Bidwell, California",earthquake,,0.0,0.1,3,reviewed,nn,nn
+2014-11-06T06:39:04.504Z,41.9333,-119.7055,0.9,2.0,ml,4.0,222.36,0.446,0.0094,nn,nn00466432,2018-06-29T23:19:24.265Z,"37 km ENE of Fort Bidwell, California",earthquake,,44.6,0.54,4,reviewed,nn,nn
+2014-11-06T06:53:02.599Z,41.8695,-119.6132,4.2,2.7,ml,3.0,146.36,0.515,0.13,nn,nn00466435,2018-06-29T23:19:22.236Z,"44 km E of Fort Bidwell, California",earthquake,,24.7,0.03,2,reviewed,nn,nn
+2014-11-06T07:12:01.940Z,41.8906,-119.6497,0.1,3.6,ml,5.0,77.49,0.487,0.2688,nn,nn00466436,2018-06-29T23:19:22.348Z,"41 km E of Fort Bidwell, California",earthquake,,7.2,0.38,4,reviewed,nn,nn
+2014-11-06T07:42:21.413Z,41.8507,-119.5952,0.0,2.7,ml,3.0,155.24,0.53,0.1708,nn,nn00466438,2018-06-29T23:19:22.473Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.01,2,reviewed,nn,nn
+2014-11-06T08:00:00.996Z,41.8884,-119.6313,4.4,3.7,ml,5.0,77.37,0.5,0.186,nn,nn00466439,2022-06-16T07:18:22.523Z,"43 km E of Fort Bidwell, California",earthquake,,7.3,0.53,4,reviewed,nn,nn
+2014-11-06T08:31:50.160Z,41.8746,-119.6197,3.5,2.9,ml,4.0,146.02,0.51,0.0822,nn,nn00466440,2018-06-29T23:19:22.577Z,"44 km E of Fort Bidwell, California",earthquake,,9.8,0.27,3,reviewed,nn,nn
+2014-11-06T08:34:46.519Z,41.9061,-119.6573,5.2,4.7,ml,7.0,78.33,0.481,0.1662,nn,nn00466441,2022-06-21T03:49:26.360Z,"41 km E of Fort Bidwell, California",earthquake,,6.7,0.19,6,reviewed,nn,nn
+2014-11-06T08:40:14.700Z,41.7336,-119.6744,12.389,2.5,md,,261.0,0.498,1.5,us,usc000sv44,2015-01-31T02:50:04.040Z,"42 km ESE of Fort Bidwell, California",earthquake,3.8,5.3,0.1,8,reviewed,nn,uw
+2014-11-06T08:42:35.100Z,41.797,-119.6142,0.0,2.4,Md,,219.6,0.52102286,0.72,uw,uw60918536,2014-12-09T04:25:53.065Z,"45 km E of Fort Bidwell, California",earthquake,5.0,9.1,0.1,8,reviewed,uw,uw
+2014-11-06T08:43:38.928Z,41.9232,-119.6111,0.0,2.2,ml,4.0,165.78,0.515,0.1013,nn,nn00470516,2018-06-29T23:19:27.931Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.1,2,reviewed,nn,nn
+2014-11-06T08:45:34.805Z,41.9057,-119.5919,0.0,2.0,ml,3.0,240.75,0.529,0.1669,nn,nn00470517,2018-06-29T23:19:26.969Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.21,3,reviewed,nn,nn
+2014-11-06T08:52:52.738Z,41.9314,-119.6407,0.0,2.9,ml,4.0,126.76,0.494,0.1495,nn,nn00466443,2018-06-29T23:19:22.694Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.2,3,reviewed,nn,nn
+2014-11-06T08:54:49.242Z,41.8878,-119.6493,15.8,2.6,ml,6.0,144.61,0.487,0.1981,nn,nn00466444,2018-06-29T23:19:28.226Z,Nevada,earthquake,,11.3,0.21,5,reviewed,nn,nn
+2014-11-06T09:08:09.000Z,41.8453,-119.6125,0.0,2.4,Md,,284.4,0.52102286,0.8,uw,uw60918551,2014-12-09T04:52:16.922Z,"44 km E of Fort Bidwell, California",earthquake,8.5,12.4,0.1,7,reviewed,uw,uw
+2014-11-06T09:18:30.776Z,41.9704,-119.6638,0.0,2.7,ml,5.0,142.76,0.48,0.1202,nn,nn00466447,2018-06-29T23:19:24.542Z,"42 km ENE of Fort Bidwell, California",earthquake,,0.0,0.17,5,reviewed,nn,nn
+2014-11-06T09:30:30.256Z,41.9127,-119.7018,5.8,2.5,ml,6.0,142.11,0.448,0.2747,nn,nn00466450,2018-06-29T23:19:24.653Z,"37 km E of Fort Bidwell, California",earthquake,,8.0,0.12,6,reviewed,nn,nn
+2014-11-06T09:54:57.500Z,38.8358333,-122.7613333,0.138,2.68,md,80.0,31.0,0.0009009,0.06,nc,nc72336075,2017-02-05T02:34:14.560Z,"3 km WNW of Cobb, California",earthquake,0.1,0.19,0.235,72,reviewed,nc,nc
+2014-11-06T10:02:22.924Z,41.9141,-119.656,3.0,2.8,ml,5.0,143.95,0.482,0.1031,nn,nn00466454,2018-06-29T23:19:24.851Z,"41 km E of Fort Bidwell, California",earthquake,,7.1,0.13,5,reviewed,nn,nn
+2014-11-06T10:17:41.001Z,41.929,-119.7623,8.4,2.2,ml,5.0,139.44,0.403,0.1224,nn,nn00466456,2018-06-29T23:19:24.976Z,"33 km ENE of Fort Bidwell, California",earthquake,,8.6,0.2,5,reviewed,nn,nn
+2014-11-06T10:18:40.760Z,38.7563333,-122.7251667,2.199,2.61,md,78.0,27.0,0.01532,0.07,nc,nc72336105,2017-02-05T02:34:36.930Z,"7 km S of Cobb, California",earthquake,0.12,0.21,0.185,74,reviewed,nc,nc
+2014-11-06T11:12:26.866Z,41.929,-119.7239,0.0,2.9,ml,5.0,123.95,0.432,0.2742,nn,nn00467510,2018-06-29T23:19:25.085Z,"36 km ENE of Fort Bidwell, California",earthquake,,0.0,0.1,5,reviewed,nn,nn
+2014-11-06T11:17:41.582Z,41.9052,-119.6147,0.0,2.4,ml,3.0,240.31,0.512,0.0361,nn,nn00470541,2018-06-29T23:19:27.127Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.12,3,reviewed,nn,nn
+2014-11-06T11:22:59.727Z,41.9739,-119.6707,0.0,2.3,ml,4.0,143.69,0.476,0.1502,nn,nn00467513,2018-06-29T23:19:25.200Z,"41 km ENE of Fort Bidwell, California",earthquake,,0.0,0.17,4,reviewed,nn,nn
+2014-11-06T11:57:49.626Z,41.8838,-119.6434,3.3,2.6,ml,4.0,149.43,0.491,0.0781,nn,nn00466461,2018-06-29T23:19:23.411Z,"42 km E of Fort Bidwell, California",earthquake,,6.2,0.24,3,reviewed,nn,nn
+2014-11-06T12:09:45.891Z,41.8572,-119.628,3.9,2.6,ml,4.0,153.59,0.505,0.096,nn,nn00466462,2018-06-29T23:19:23.505Z,"43 km E of Fort Bidwell, California",earthquake,,6.1,0.24,3,reviewed,nn,nn
+2014-11-06T12:13:26.671Z,41.9308,-119.6163,0.1,2.5,ml,4.0,145.32,0.512,0.0511,nn,nn00466463,2018-06-29T23:19:23.608Z,"45 km E of Fort Bidwell, California",earthquake,,10.4,0.27,3,reviewed,nn,nn
+2014-11-06T12:15:33.712Z,41.8624,-119.6942,0.0,3.7,ml,4.0,75.93,0.455,0.1412,nn,nn00466465,2022-06-18T15:40:54.556Z,"37 km E of Fort Bidwell, California",earthquake,,7.4,0.39,4,reviewed,nn,nn
+2014-11-06T12:19:46.870Z,41.8053,-119.5773,16.1,2.2,ml,4.0,156.9,0.549,0.3842,nn,nn00558691,2018-06-29T23:19:28.322Z,"48 km E of Fort Bidwell, California",earthquake,,18.0,0.32,2,reviewed,nn,nn
+2014-11-06T12:54:19.550Z,41.9137,-119.7179,5.0,2.6,ml,,91.0,0.436,1.45,us,usc000suyl,2015-01-31T02:50:04.040Z,"36 km E of Fort Bidwell, California",earthquake,3.9,2.0,0.097,52,reviewed,us,us
+2014-11-06T13:00:38.390Z,36.8405,-119.2985,22.27,2.57,ml,86.0,36.0,0.0964,0.25,nc,nc72336210,2022-07-27T06:42:05.447Z,"12 km NNW of Squaw Valley, California",earthquake,0.32,0.49,0.145,14,reviewed,nc,nc
+2014-11-06T13:01:07.068Z,41.8516,-119.6461,1.7,2.4,ml,4.0,152.84,0.492,0.0445,nn,nn00466853,2018-06-29T23:19:23.705Z,"41 km E of Fort Bidwell, California",earthquake,,6.4,0.14,3,reviewed,nn,nn
+2014-11-06T13:14:22.537Z,41.9002,-119.6283,0.0,2.6,ml,3.0,240.66,0.502,0.0846,nn,nn00466478,2018-06-29T23:19:20.721Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.14,2,reviewed,nn,nn
+2014-11-06T13:43:00.969Z,41.8495,-119.6366,0.0,3.1,ml,3.0,127.69,0.499,0.2356,nn,nn00466470,2018-06-29T23:19:23.794Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.03,2,reviewed,nn,nn
+2014-11-06T13:54:59.810Z,38.8116667,-122.7383333,1.749,2.11,md,69.0,51.0,0.008108,0.06,nc,nc72336240,2017-02-05T02:36:27.290Z,"1 km SW of Cobb, California",earthquake,0.13,0.22,0.177,46,reviewed,nc,nc
+2014-11-06T14:02:19.544Z,41.8482,-119.6556,3.0,2.7,ml,4.0,95.35,0.485,0.1212,nn,nn00466472,2018-06-29T23:19:23.895Z,"41 km E of Fort Bidwell, California",earthquake,,13.8,0.18,3,reviewed,nn,nn
+2014-11-06T14:07:46.923Z,41.8828,-119.6487,0.0,3.1,ml,4.0,144.7,0.488,0.1529,nn,nn00466473,2022-08-07T03:44:06.172Z,"41 km E of Fort Bidwell, California",earthquake,,0.0,0.35,3,reviewed,nn,nn
+2014-11-06T14:12:42.968Z,41.9068,-119.5919,0.0,2.2,ml,3.0,240.61,0.529,0.1285,nn,nn00470554,2018-06-29T23:19:27.367Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.06,3,reviewed,nn,nn
+2014-11-06T14:16:48.459Z,41.891,-119.6447,2.4,2.7,ml,4.0,120.28,0.49,0.2135,nn,nn00466474,2018-06-29T23:19:20.808Z,"42 km E of Fort Bidwell, California",earthquake,,8.7,0.15,3,reviewed,nn,nn
+2014-11-06T14:47:25.683Z,41.7819,-119.6183,9.6,2.0,ml,3.0,255.79,0.524,0.0122,nn,nn00466481,2018-06-29T23:19:20.897Z,"45 km ESE of Fort Bidwell, California",earthquake,,16.7,0.0,1,reviewed,nn,nn
+2014-11-06T15:11:56.348Z,41.8285,-119.633,6.3,2.7,ml,5.0,146.1,0.505,0.3021,nn,nn00466479,2018-06-29T23:19:20.985Z,"43 km E of Fort Bidwell, California",earthquake,,9.9,0.36,4,reviewed,nn,nn
+2014-11-06T15:21:42.537Z,41.906,-119.6177,0.0,2.6,ml,3.0,240.13,0.51,0.0799,nn,nn00470555,2018-06-29T23:19:27.448Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.21,3,reviewed,nn,nn
+2014-11-06T15:41:29.852Z,41.9215,-119.6581,0.0,3.5,ml,6.0,79.05,0.48,0.1812,nn,nn00466485,2022-06-18T15:41:39.451Z,Nevada,earthquake,,0.0,0.3,5,reviewed,nn,nn
+2014-11-06T15:58:01.418Z,41.9055,-119.625,0.6,4.2,ml,5.0,79.57,0.505,0.1208,nn,nn00466488,2020-05-12T01:04:16.984Z,"43 km E of Fort Bidwell, California",earthquake,,5.6,0.18,4,reviewed,nn,nn
+2014-11-06T16:14:38.603Z,41.8197,-119.6224,5.9,2.2,ml,3.0,251.11,0.514,0.0913,nn,nn00470558,2018-06-29T23:19:27.529Z,"44 km E of Fort Bidwell, California",earthquake,,13.2,0.17,3,reviewed,nn,nn
+2014-11-06T16:35:07.172Z,35.8913,-115.2926,8.7,2.7,ml,15.0,191.46,0.224,0.1194,nn,nn00466792,2021-07-13T22:09:54.470Z,"14 km ENE of Goodsprings, Nevada",earthquake,,1.4,0.22,6,reviewed,nn,nn
+2014-11-06T17:26:26.247Z,41.7945,-119.6322,8.5,2.2,ml,3.0,254.2,0.511,0.0579,nn,nn00470562,2018-06-29T23:19:27.607Z,"43 km E of Fort Bidwell, California",earthquake,,12.8,0.17,3,reviewed,nn,nn
+2014-11-06T17:37:19.444Z,41.7452,-119.6689,11.3,2.5,ml,3.0,260.4,0.498,0.0102,nn,nn00470563,2018-06-29T23:19:27.689Z,"42 km ESE of Fort Bidwell, California",earthquake,,7.8,0.17,3,reviewed,nn,nn
+2014-11-06T19:00:05.510Z,41.8361,-119.6575,3.9,2.5,ml,3.0,248.7,0.485,0.0275,nn,nn00470566,2018-06-29T23:19:27.772Z,"41 km E of Fort Bidwell, California",earthquake,,16.2,0.13,3,reviewed,nn,nn
+2014-11-06T19:39:56.000Z,32.658,-115.8238333,9.557,2.39,ml,36.0,95.0,0.08266,0.31,ci,ci37285576,2016-03-11T06:14:43.836Z,"18km ESE of Ocotillo, CA",earthquake,0.38,0.58,0.198,49,reviewed,ci,ci
+2014-11-06T20:46:18.720Z,39.7386667,-122.847,0.188,2.01,md,29.0,41.0,0.1315,0.1,nc,nc72336380,2017-02-05T02:38:20.330Z,"30 km WNW of Elk Creek, California",earthquake,0.16,1.52,0.148,31,reviewed,nc,nc
+2014-11-06T20:58:39.390Z,34.6095,-118.6408333,8.358,2.06,ml,43.0,52.0,0.06837,0.22,ci,ci37285600,2016-03-11T11:35:21.984Z,"14km N of Castaic, CA",earthquake,0.26,0.53,0.159,52,reviewed,ci,ci
+2014-11-06T21:42:52.802Z,41.9247,-119.6289,0.0,2.3,ml,3.0,146.34,0.502,0.0607,nn,nn00470568,2018-06-29T23:19:28.016Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.44,3,reviewed,nn,nn
+2014-11-06T22:05:30.280Z,38.8221667,-122.7616667,2.025,2.07,md,56.0,50.0,0.01081,0.07,nc,nc72336435,2017-02-05T02:38:59.220Z,"3 km W of Cobb, California",earthquake,0.14,0.2,0.259,25,reviewed,nc,nc
+2014-11-06T22:10:00.504Z,41.8438,-119.635,2.1,2.7,ml,3.0,247.91,0.501,0.0905,nn,nn00466861,2018-06-29T23:19:24.098Z,"42 km E of Fort Bidwell, California",earthquake,,30.2,0.18,2,reviewed,nn,nn
+2014-11-06T22:23:32.870Z,41.8749,-119.6304,3.2,2.6,ml,3.0,145.57,0.502,0.1019,nn,nn00466528,2018-06-29T23:19:22.887Z,"43 km E of Fort Bidwell, California",earthquake,,25.6,0.01,2,reviewed,nn,nn
+2014-11-06T23:04:14.809Z,41.8816,-119.6357,0.0,2.6,ml,3.0,146.68,0.497,0.0934,nn,nn00466531,2018-06-29T23:19:22.985Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-06T23:05:41.647Z,41.848,-119.6349,7.1,2.6,ml,3.0,145.76,0.501,0.0007,nn,nn00466532,2018-06-29T23:19:23.077Z,Nevada,earthquake,,34.1,0.06,2,reviewed,nn,nn
+2014-11-06T23:20:44.532Z,41.9334,-119.6433,0.5,2.8,ml,4.0,126.65,0.492,0.0529,nn,nn00466533,2018-06-29T23:19:23.178Z,"42 km E of Fort Bidwell, California",earthquake,,7.5,0.07,3,reviewed,nn,nn
+2014-11-06T23:36:04.332Z,41.9265,-119.6163,4.7,2.7,ml,5.0,145.4,0.512,0.3058,nn,nn00466536,2018-06-29T23:19:28.412Z,"45 km E of Fort Bidwell, California",earthquake,,9.5,0.36,4,reviewed,nn,nn
+2014-11-06T23:53:18.833Z,41.9316,-119.5816,0.0,3.1,ml,3.0,137.69,0.538,0.1029,nn,nn00466538,2018-06-29T23:19:23.297Z,"47 km E of Fort Bidwell, California",earthquake,,0.0,0.01,2,reviewed,nn,nn
+2014-11-07T00:11:14.415Z,41.8992,-119.6256,1.6,2.7,ml,4.0,146.88,0.504,0.0575,nn,nn00466541,2018-06-29T23:19:30.978Z,"43 km E of Fort Bidwell, California",earthquake,,8.5,0.09,2,reviewed,nn,nn
+2014-11-07T00:21:39.444Z,41.9047,-119.6804,1.1,2.6,ml,7.0,145.81,0.463,0.2312,nn,nn00466544,2018-06-29T23:19:46.024Z,"39 km E of Fort Bidwell, California",earthquake,,4.7,0.22,4,reviewed,nn,nn
+2014-11-07T01:05:09.450Z,33.2703333,-116.1175,1.013,2.25,ml,67.0,22.0,0.1107,0.25,ci,ci37285688,2016-03-11T21:03:49.053Z,"14km N of Ocotillo Wells, CA",earthquake,0.2,31.61,0.158,65,reviewed,ci,ci
+2014-11-07T01:11:39.644Z,41.9233,-119.6134,0.6,2.0,ml,3.0,238.01,0.514,0.0185,nn,nn00467865,2018-06-29T23:19:34.675Z,"45 km E of Fort Bidwell, California",earthquake,,5.2,0.26,3,reviewed,nn,nn
+2014-11-07T01:18:24.603Z,41.8817,-119.6373,0.2,2.3,ml,4.0,154.54,0.496,0.0508,nn,nn00466561,2018-06-29T23:19:33.130Z,"42 km E of Fort Bidwell, California",earthquake,,4.9,0.53,4,reviewed,nn,nn
+2014-11-07T01:31:30.406Z,41.9483,-119.6597,0.7,2.1,ml,4.0,233.4,0.481,0.1154,nn,nn00467870,2018-06-29T23:19:34.757Z,"41 km ENE of Fort Bidwell, California",earthquake,,8.8,0.38,4,reviewed,nn,nn
+2014-11-07T01:37:35.273Z,41.8757,-119.6227,0.0,2.3,ml,4.0,145.88,0.507,0.0703,nn,nn00466563,2018-06-29T23:19:33.227Z,"43 km E of Fort Bidwell, California",earthquake,,4.4,0.35,4,reviewed,nn,nn
+2014-11-07T01:44:27.115Z,41.9156,-119.6494,0.5,2.9,ml,4.0,134.43,0.487,0.1966,nn,nn00466565,2018-06-29T23:19:31.080Z,"42 km E of Fort Bidwell, California",earthquake,,10.8,0.13,2,reviewed,nn,nn
+2014-11-07T01:47:52.026Z,41.9314,-119.6226,1.4,2.5,ml,3.0,236.72,0.507,0.0774,nn,nn00467846,2018-06-29T23:19:34.188Z,"44 km E of Fort Bidwell, California",earthquake,,9.4,0.26,3,reviewed,nn,nn
+2014-11-07T01:51:11.561Z,41.9311,-119.6509,1.2,3.4,ml,4.0,79.56,0.486,0.1665,nn,nn00466569,2022-06-18T15:42:19.066Z,"42 km E of Fort Bidwell, California",earthquake,,7.1,0.04,2,reviewed,nn,nn
+2014-11-07T02:23:10.322Z,41.9135,-119.5973,0.2,2.0,ml,4.0,239.64,0.525,0.0689,nn,nn00467847,2018-06-29T23:19:34.270Z,"46 km E of Fort Bidwell, California",earthquake,,7.0,0.3,4,reviewed,nn,nn
+2014-11-07T02:25:50.685Z,41.8927,-119.6241,0.2,2.4,ml,4.0,241.73,0.506,0.0526,nn,nn00466601,2018-06-29T23:19:29.103Z,Nevada,earthquake,,6.3,0.15,2,reviewed,nn,nn
+2014-11-07T02:34:45.501Z,41.9145,-119.6445,0.0,2.1,ml,4.0,238.39,0.49,0.189,nn,nn00466602,2018-06-29T23:19:29.187Z,"42 km E of Fort Bidwell, California",earthquake,,5.9,0.0,1,reviewed,nn,nn
+2014-11-07T02:36:39.711Z,41.9194,-119.6156,0.0,2.1,ml,3.0,154.77,0.512,0.073,nn,nn00467848,2018-06-29T23:19:34.354Z,"44 km E of Fort Bidwell, California",earthquake,,5.4,0.37,3,reviewed,nn,nn
+2014-11-07T02:37:46.828Z,41.922,-119.6164,0.0,2.1,ml,3.0,238.09,0.511,0.1106,nn,nn00467851,2018-06-29T23:19:34.437Z,"44 km E of Fort Bidwell, California",earthquake,,6.4,0.44,3,reviewed,nn,nn
+2014-11-07T02:55:41.577Z,41.8855,-119.6131,2.4,2.5,ml,3.0,146.13,0.514,0.1194,nn,nn00466585,2018-06-29T23:19:29.274Z,Nevada,earthquake,,9.6,0.0,1,reviewed,nn,nn
+2014-11-07T02:56:52.866Z,41.9034,-119.6367,0.0,2.8,ml,3.0,318.19,0.496,0.2479,nn,nn00466603,2018-06-29T23:19:29.365Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.03,2,reviewed,nn,nn
+2014-11-07T04:02:34.980Z,41.9096,-119.6182,0.7,2.5,ml,4.0,154.84,0.51,0.0992,nn,nn00466591,2018-06-29T23:19:29.449Z,"44 km E of Fort Bidwell, California",earthquake,,10.9,0.09,2,reviewed,nn,nn
+2014-11-07T04:07:41.887Z,41.8504,-119.3795,0.0,2.22,ml,3.0,251.1,0.69,0.1489,nn,nn00468553,2014-12-30T20:35:45.872Z,"63 km WSW of Denio, Nevada",earthquake,9.9451,,0.18,3,reviewed,nn,nn
+2014-11-07T04:23:48.691Z,41.8843,-119.6528,1.2,2.0,ml,3.0,242.29,0.484,0.0,nn,nn00468581,2018-06-29T23:19:36.593Z,"41 km E of Fort Bidwell, California",earthquake,,8.0,0.36,3,reviewed,nn,nn
+2014-11-07T04:31:47.310Z,41.9014,-119.5796,0.0,2.7,ml,4.0,157.33,0.539,0.1811,nn,nn00466598,2018-06-29T23:19:29.546Z,"47 km E of Fort Bidwell, California",earthquake,,0.0,0.06,3,reviewed,nn,nn
+2014-11-07T05:45:24.984Z,41.9076,-119.5765,0.0,2.3,ml,4.0,79.36,0.541,0.2827,nn,nn00466621,2018-06-29T23:19:29.652Z,Nevada,earthquake,,9.8,0.04,2,reviewed,nn,nn
+2014-11-07T06:01:45.606Z,41.8998,-119.627,0.0,2.0,ml,3.0,240.74,0.503,0.1284,nn,nn00468628,2018-06-29T23:19:37.598Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.34,3,reviewed,nn,nn
+2014-11-07T06:06:07.681Z,41.8716,-119.6285,0.0,3.3,ml,4.0,127.77,0.503,0.0686,nn,nn00466622,2022-06-18T15:43:05.146Z,Nevada,earthquake,,9.9,0.07,2,reviewed,nn,nn
+2014-11-07T06:40:02.257Z,41.9159,-119.6502,1.9,2.8,ml,4.0,132.93,0.486,0.2127,nn,nn00466627,2018-06-29T23:19:29.869Z,"42 km E of Fort Bidwell, California",earthquake,,5.9,0.02,2,reviewed,nn,nn
+2014-11-07T06:57:13.579Z,41.8963,-119.6238,0.1,2.2,ml,4.0,241.27,0.506,0.0749,nn,nn00468878,2018-06-29T23:19:38.252Z,"43 km E of Fort Bidwell, California",earthquake,,6.0,0.47,4,reviewed,nn,nn
+2014-11-07T06:58:40.544Z,41.9137,-119.6021,0.0,4.1,ml,6.0,78.69,0.522,0.2174,nn,nn00466637,2020-05-12T01:04:58.187Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.23,4,reviewed,nn,nn
+2014-11-07T07:25:11.683Z,41.8878,-119.6093,0.0,2.7,ml,4.0,121.33,0.517,0.0732,nn,nn00466645,2018-06-29T23:19:31.187Z,"45 km E of Fort Bidwell, California",earthquake,,5.0,0.15,2,reviewed,nn,nn
+2014-11-07T07:58:28.442Z,41.8622,-119.4776,0.0,2.81,ml,3.0,324.05,0.616,0.1989,nn,nn00469358,2014-12-30T20:41:13.767Z,"55 km E of Fort Bidwell, California",earthquake,9.8498,,0.37,3,reviewed,nn,nn
+2014-11-07T08:05:54.864Z,41.8805,-119.6299,0.0,4.7,ml,6.0,76.98,0.502,0.1903,nn,nn00466648,2022-08-07T03:39:59.839Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.59,4,reviewed,nn,nn
+2014-11-07T08:11:39.713Z,41.8803,-119.6392,0.0,2.4,ml,4.0,243.07,0.495,0.0627,nn,nn00469364,2018-06-29T23:19:39.067Z,"42 km E of Fort Bidwell, California",earthquake,,5.3,0.51,3,reviewed,nn,nn
+2014-11-07T08:16:47.517Z,41.9363,-119.6366,0.6,2.1,ml,4.0,235.69,0.497,0.1203,nn,nn00466652,2018-06-29T23:19:31.280Z,"43 km E of Fort Bidwell, California",earthquake,,8.8,0.0,1,reviewed,nn,nn
+2014-11-07T08:18:33.895Z,41.8812,-119.6159,0.0,2.6,ml,3.0,243.37,0.512,0.1253,nn,nn00469479,2018-06-29T23:19:39.236Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.44,3,reviewed,nn,nn
+2014-11-07T08:24:58.713Z,41.8856,-119.6073,0.3,2.5,ml,3.0,242.96,0.518,0.0668,nn,nn00469484,2018-06-29T23:19:39.403Z,"45 km E of Fort Bidwell, California",earthquake,,6.2,0.41,3,reviewed,nn,nn
+2014-11-07T08:28:46.577Z,41.8718,-119.6127,0.7,2.5,ml,3.0,244.62,0.515,0.1165,nn,nn00469485,2018-06-29T23:19:39.487Z,"44 km E of Fort Bidwell, California",earthquake,,6.5,0.37,3,reviewed,nn,nn
+2014-11-07T08:32:10.125Z,41.8754,-119.5384,0.0,2.1,ml,3.0,322.21,0.57,0.1212,nn,nn00469488,2018-06-29T23:19:39.647Z,"50 km E of Fort Bidwell, California",earthquake,,0.0,0.44,3,reviewed,nn,nn
+2014-11-07T08:40:14.052Z,41.896,-119.6402,0.2,2.6,ml,4.0,144.86,0.493,0.167,nn,nn00466658,2018-06-29T23:19:30.337Z,"42 km E of Fort Bidwell, California",earthquake,,7.5,0.0,2,reviewed,nn,nn
+2014-11-07T09:08:05.030Z,41.8471,-119.6322,0.0,2.0,ml,3.0,322.85,0.503,0.1431,nn,nn00469505,2018-06-29T23:19:40.055Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.42,3,reviewed,nn,nn
+2014-11-07T09:12:39.338Z,41.8792,-119.6201,0.0,2.1,ml,3.0,243.55,0.509,0.1413,nn,nn00469509,2018-06-29T23:19:42.430Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.38,3,reviewed,nn,nn
+2014-11-07T09:42:42.433Z,41.9017,-119.6112,0.0,2.7,ml,4.0,145.98,0.515,0.0568,nn,nn00466680,2018-06-29T23:19:30.437Z,"45 km E of Fort Bidwell, California",earthquake,,9.5,0.11,2,reviewed,nn,nn
+2014-11-07T10:01:35.642Z,41.8924,-119.6306,0.0,2.1,ml,4.0,241.63,0.501,0.1025,nn,nn00469529,2018-06-29T23:19:41.120Z,"43 km E of Fort Bidwell, California",earthquake,,5.3,0.36,4,reviewed,nn,nn
+2014-11-07T10:03:24.396Z,41.8864,-119.6427,0.0,2.1,ml,4.0,242.19,0.492,0.0974,nn,nn00469530,2018-06-29T23:19:41.201Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.33,4,reviewed,nn,nn
+2014-11-07T10:07:50.846Z,41.8682,-119.6193,0.0,2.2,ml,3.0,321.36,0.51,0.1098,nn,nn00469536,2018-06-29T23:19:41.364Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.46,3,reviewed,nn,nn
+2014-11-07T10:39:04.626Z,41.9112,-119.6244,1.2,2.6,ml,4.0,239.31,0.505,0.0119,nn,nn00466689,2018-06-29T23:19:30.533Z,"44 km E of Fort Bidwell, California",earthquake,,6.8,0.19,2,reviewed,nn,nn
+2014-11-07T10:44:33.627Z,41.8817,-119.6349,0.0,2.5,ml,4.0,145.29,0.498,0.1395,nn,nn00466682,2018-06-29T23:19:30.621Z,"42 km E of Fort Bidwell, California",earthquake,,5.8,0.07,2,reviewed,nn,nn
+2014-11-07T10:49:50.090Z,41.8852,-119.6428,1.5,3.1,ml,6.0,127.15,0.492,0.136,nn,nn00466684,2022-06-18T15:43:50.138Z,"42 km E of Fort Bidwell, California",earthquake,,10.0,0.31,4,reviewed,nn,nn
+2014-11-07T11:07:23.466Z,41.8782,-119.6551,0.3,2.6,ml,5.0,126.8,0.483,0.1206,nn,nn00466686,2018-06-29T23:19:30.866Z,"41 km E of Fort Bidwell, California",earthquake,,4.2,0.09,3,reviewed,nn,nn
+2014-11-07T11:12:23.894Z,41.8908,-119.6681,6.4,2.0,ml,4.0,241.12,0.473,0.1177,nn,nn00469563,2018-06-29T23:19:42.344Z,"40 km E of Fort Bidwell, California",earthquake,,10.1,0.34,4,reviewed,nn,nn
+2014-11-07T11:13:35.870Z,41.8279,-119.6993,9.6202,2.96,ml,3.0,217.63,0.456,0.0336,nn,nn00466688,2015-01-31T02:50:07.040Z,"37 km E of Fort Bidwell, California",earthquake,38.3804,23.1035,0.15,2,reviewed,nn,nn
+2014-11-07T11:32:03.127Z,41.8979,-119.631,0.0,2.1,ml,4.0,240.9,0.5,0.0562,nn,nn00470128,2018-06-29T23:19:42.768Z,"43 km E of Fort Bidwell, California",earthquake,,5.4,0.3,3,reviewed,nn,nn
+2014-11-07T12:24:12.341Z,41.9121,-119.6231,0.5,2.6,ml,4.0,239.22,0.506,0.0382,nn,nn00466744,2018-06-29T23:19:31.521Z,"44 km E of Fort Bidwell, California",earthquake,,8.7,0.23,2,reviewed,nn,nn
+2014-11-07T12:37:20.733Z,41.8983,-119.6324,0.0,2.2,ml,5.0,145.15,0.499,0.0794,nn,nn00466693,2018-06-29T23:19:31.611Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.41,2,reviewed,nn,nn
+2014-11-07T12:51:00.727Z,41.933,-119.6387,0.6,2.0,ml,4.0,144.37,0.495,0.1084,nn,nn00466695,2018-06-29T23:19:31.796Z,"43 km E of Fort Bidwell, California",earthquake,,9.0,0.0,1,reviewed,nn,nn
+2014-11-07T12:55:29.599Z,41.9299,-119.6099,0.0,2.2,ml,4.0,145.61,0.517,0.0704,nn,nn00466696,2018-06-29T23:19:31.890Z,"45 km E of Fort Bidwell, California",earthquake,,15.4,0.0,1,reviewed,nn,nn
+2014-11-07T13:04:21.560Z,41.9067,-119.6099,0.0,2.0,ml,4.0,240.23,0.516,0.0811,nn,nn00470134,2018-06-29T23:19:43.021Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.3,4,reviewed,nn,nn
+2014-11-07T13:09:53.504Z,41.8962,-119.6089,2.0,2.0,ml,3.0,241.58,0.517,0.1214,nn,nn00470135,2018-06-29T23:19:42.937Z,"45 km E of Fort Bidwell, California",earthquake,,10.2,0.34,3,reviewed,nn,nn
+2014-11-07T13:24:39.379Z,41.8846,-119.6266,0.0,2.1,ml,4.0,242.73,0.504,0.0815,nn,nn00470137,2018-06-29T23:19:43.189Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.35,3,reviewed,nn,nn
+2014-11-07T14:24:31.450Z,41.842,-119.6313,0.0,3.1,ml,5.0,135.94,0.504,0.12,nn,nn00466699,2022-06-18T15:44:33.564Z,"43 km E of Fort Bidwell, California",earthquake,,6.5,0.3,3,reviewed,nn,nn
+2014-11-07T14:32:02.991Z,41.884,-119.6511,0.0,2.0,ml,3.0,242.36,0.486,0.0754,nn,nn00470140,2018-06-29T23:19:43.355Z,"41 km E of Fort Bidwell, California",earthquake,,0.0,0.37,3,reviewed,nn,nn
+2014-11-07T14:59:34.918Z,41.8766,-119.6118,2.3,2.0,ml,4.0,244.04,0.515,0.1054,nn,nn00470143,2018-06-29T23:19:43.522Z,"44 km E of Fort Bidwell, California",earthquake,,4.4,0.4,3,reviewed,nn,nn
+2014-11-07T16:18:59.810Z,41.8618,-119.6332,0.0,2.0,ml,4.0,245.59,0.5,0.0785,nn,nn00470165,2018-06-29T23:19:44.110Z,"43 km E of Fort Bidwell, California",earthquake,,5.2,0.41,3,reviewed,nn,nn
+2014-11-07T17:50:44.931Z,41.8626,-119.6317,0.8,2.1,ml,3.0,321.6,0.502,0.126,nn,nn00470173,2018-06-29T23:19:44.446Z,"43 km E of Fort Bidwell, California",earthquake,,7.2,0.42,3,reviewed,nn,nn
+2014-11-07T18:24:09.068Z,41.9036,-119.633,0.0,3.0,ml,6.0,78.14,0.499,0.1782,nn,nn00466754,2018-06-29T23:19:32.186Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.36,4,reviewed,nn,nn
+2014-11-07T18:39:20.342Z,41.8694,-119.6218,0.6,3.4,ml,5.0,134.35,0.508,0.143,nn,nn00466758,2018-06-29T23:19:32.295Z,"43 km E of Fort Bidwell, California",earthquake,,6.6,0.36,3,reviewed,nn,nn
+2014-11-07T19:19:55.362Z,41.8911,-119.6192,0.0,3.5,ml,5.0,108.15,0.509,0.132,nn,nn00466769,2022-06-16T07:20:29.866Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.36,3,reviewed,nn,nn
+2014-11-07T19:42:49.206Z,41.8856,-119.619,0.3,2.3,ml,4.0,242.74,0.51,0.0998,nn,nn00466777,2018-06-29T23:19:32.511Z,"44 km E of Fort Bidwell, California",earthquake,,5.1,0.0,1,reviewed,nn,nn
+2014-11-07T20:02:44.021Z,41.8628,-119.6452,0.0,2.5,ml,4.0,147.68,0.491,0.087,nn,nn00466778,2018-06-29T23:19:32.605Z,"42 km E of Fort Bidwell, California",earthquake,,5.6,0.02,2,reviewed,nn,nn
+2014-11-07T20:12:39.707Z,41.8574,-119.6086,1.5,2.4,ml,4.0,246.51,0.519,0.1351,nn,nn00466783,2018-06-29T23:19:32.709Z,"45 km E of Fort Bidwell, California",earthquake,,9.7,0.02,2,reviewed,nn,nn
+2014-11-07T20:37:53.840Z,41.8979,-119.6281,1.0,2.9,ml,4.0,240.96,0.502,0.1087,nn,nn00466795,2018-06-29T23:19:32.874Z,"43 km E of Fort Bidwell, California",earthquake,,5.7,0.13,2,reviewed,nn,nn
+2014-11-07T21:38:39.578Z,41.87,-119.632,1.5,2.3,ml,4.0,244.54,0.501,0.1674,nn,nn00466815,2018-06-29T23:19:32.959Z,"43 km E of Fort Bidwell, California",earthquake,,9.0,0.0,1,reviewed,nn,nn
+2014-11-07T21:59:25.286Z,41.8855,-119.6582,0.3,2.3,ml,3.0,319.22,0.48,0.1341,nn,nn00466816,2018-06-29T23:19:33.041Z,"41 km E of Fort Bidwell, California",earthquake,,9.5,0.0,1,reviewed,nn,nn
+2014-11-07T23:58:53.126Z,41.9034,-119.6266,0.0,2.4,ml,3.0,145.31,0.504,0.0944,nn,nn00466820,2018-06-29T23:19:33.964Z,"43 km E of Fort Bidwell, California",earthquake,,4.9,0.32,3,reviewed,nn,nn
+2014-11-08T01:21:36.485Z,41.8783,-119.6271,1.3,2.8,ml,4.0,153.98,0.504,0.1366,nn,nn00466829,2022-07-27T06:55:21.549Z,"43 km E of Fort Bidwell, California",earthquake,,9.2,0.01,2,reviewed,nn,nn
+2014-11-08T01:34:54.301Z,41.869,-119.6718,4.3,2.3,ml,4.0,143.96,0.471,0.2132,nn,nn00466841,2018-06-29T23:19:51.583Z,"39 km E of Fort Bidwell, California",earthquake,,9.6,0.41,4,reviewed,nn,nn
+2014-11-08T01:41:35.770Z,36.1203333,-117.3626667,-0.442,2.0,ml,32.0,81.0,0.1198,0.27,ci,ci37286040,2016-03-11T08:01:44.501Z,"39km N of Searles Valley, CA",earthquake,0.4,1.01,0.107,15,reviewed,ci,ci
+2014-11-08T01:47:43.482Z,41.8767,-119.6263,1.6,3.0,ml,5.0,145.72,0.505,0.1034,nn,nn00466832,2018-06-29T23:19:46.697Z,"43 km E of Fort Bidwell, California",earthquake,,6.2,0.47,3,reviewed,nn,nn
+2014-11-08T01:51:57.922Z,41.8703,-119.6369,1.4,2.9,ml,4.0,244.43,0.497,0.1071,nn,nn00474526,2018-06-29T23:19:53.863Z,"42 km E of Fort Bidwell, California",earthquake,,3.4,0.39,4,reviewed,nn,nn
+2014-11-08T01:52:21.421Z,41.8933,-119.6081,0.0,3.1,ml,4.0,241.97,0.517,0.0839,nn,nn00466842,2018-06-29T23:19:46.802Z,"45 km E of Fort Bidwell, California",earthquake,,10.2,0.05,2,reviewed,nn,nn
+2014-11-08T02:02:27.562Z,41.8621,-119.6368,0.0,2.4,ml,4.0,245.5,0.498,0.0824,nn,nn00466850,2018-06-29T23:19:47.331Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-08T02:08:18.403Z,41.8764,-119.6325,0.0,2.6,ml,5.0,149.96,0.5,0.0803,nn,nn00466836,2022-07-27T06:56:22.400Z,"43 km E of Fort Bidwell, California",earthquake,,10.7,0.11,3,reviewed,nn,nn
+2014-11-08T02:10:39.489Z,41.9123,-119.6541,3.0,2.0,ml,4.0,238.48,0.483,0.246,nn,nn00466845,2018-06-29T23:19:47.016Z,"41 km E of Fort Bidwell, California",earthquake,,11.8,0.0,1,reviewed,nn,nn
+2014-11-08T02:27:07.385Z,41.8812,-119.6267,0.4,2.1,ml,4.0,155.01,0.504,0.0844,nn,nn00466837,2018-06-29T23:19:47.117Z,"43 km E of Fort Bidwell, California",earthquake,,11.1,0.01,2,reviewed,nn,nn
+2014-11-08T03:35:57.970Z,34.0285,-117.2245,15.982,2.59,ml,100.0,14.0,0.09072,0.15,ci,ci37286056,2022-07-27T06:54:27.359Z,"4km ESE of Loma Linda, CA",earthquake,0.16,0.38,0.162,130,reviewed,ci,ci
+2014-11-08T04:23:15.182Z,41.8596,-119.6243,0.3,2.5,ml,4.0,139.57,0.507,0.1109,nn,nn00466846,2018-06-29T23:19:47.430Z,"43 km E of Fort Bidwell, California",earthquake,,7.2,0.15,2,reviewed,nn,nn
+2014-11-08T05:27:41.713Z,41.9079,-119.6385,0.0,3.3,ml,7.0,126.78,0.495,0.1391,nn,nn00466859,2022-09-24T00:31:37.474Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.1,5,reviewed,nn,nn
+2014-11-08T05:29:33.551Z,41.9135,-119.6466,0.0,3.3,ml,5.0,151.71,0.489,0.093,nn,nn00466864,2018-06-29T23:19:47.680Z,"42 km E of Fort Bidwell, California",earthquake,,8.1,0.1,3,reviewed,nn,nn
+2014-11-08T06:04:50.432Z,41.87,-119.6438,0.6,2.3,ml,4.0,145.09,0.492,0.2156,nn,nn00466867,2018-06-29T23:19:47.784Z,"42 km E of Fort Bidwell, California",earthquake,,4.9,0.04,2,reviewed,nn,nn
+2014-11-08T06:21:27.060Z,38.7868333,-122.7623333,1.533,3.21,ml,84.0,39.0,0.01441,0.05,nc,nc72337305,2022-08-07T03:43:19.385Z,"5 km SW of Cobb, California",earthquake,0.09,0.16,0.156,54,reviewed,nc,nc
+2014-11-08T06:46:36.952Z,41.8825,-119.6393,0.0,2.2,ml,4.0,242.78,0.495,0.1175,nn,nn00466903,2018-06-29T23:19:47.886Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-08T06:54:55.550Z,32.0193333,-117.3583333,8.529,2.52,ml,9.0,262.0,0.6089,0.19,ci,ci37286112,2016-03-11T22:53:10.509Z,"46km SW of Rosarito, B.C., MX",earthquake,2.15,8.99,0.117,48,reviewed,ci,ci
+2014-11-08T07:08:46.700Z,37.4756667,-118.7881667,3.945,2.16,md,40.0,91.0,0.05405,0.05,nc,nc72337335,2017-02-05T02:49:57.190Z,"10 km SW of Aspen Springs, California",earthquake,0.29,0.47,0.121,31,reviewed,nc,nc
+2014-11-08T08:52:00.216Z,41.8878,-119.6946,0.0,2.7,ml,4.0,142.76,0.453,0.1178,nn,nn00466879,2018-06-29T23:19:48.491Z,"38 km E of Fort Bidwell, California",earthquake,,9.2,0.09,2,reviewed,nn,nn
+2014-11-08T09:20:01.870Z,33.7585,-115.939,0.519,2.19,ml,54.0,43.0,0.09833,0.18,ci,ci37286136,2016-03-12T04:30:36.114Z,"23km NE of Thermal, CA",earthquake,0.2,31.61,0.166,66,reviewed,ci,ci
+2014-11-08T10:11:54.777Z,41.9304,-119.6423,0.0,2.7,ml,5.0,144.26,0.493,0.2134,nn,nn00466884,2018-06-29T23:19:48.623Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.16,3,reviewed,nn,nn
+2014-11-08T10:31:47.393Z,41.9367,-119.6491,0.2,2.2,ml,4.0,149.12,0.488,0.1243,nn,nn00466885,2018-06-29T23:19:48.741Z,"42 km ENE of Fort Bidwell, California",earthquake,,11.2,0.0,1,reviewed,nn,nn
+2014-11-08T10:47:32.431Z,41.9035,-119.6621,1.8,2.5,ml,5.0,143.85,0.477,0.2545,nn,nn00466887,2018-06-29T23:19:48.854Z,"40 km E of Fort Bidwell, California",earthquake,,6.0,0.08,3,reviewed,nn,nn
+2014-11-08T11:13:27.570Z,37.2951667,-122.0833333,9.883,2.84,md,95.0,47.0,0.04324,0.11,nc,nc72337440,2022-07-27T06:58:15.565Z,"5 km SW of Cupertino, California",earthquake,0.13,0.26,0.103,146,reviewed,nc,nc
+2014-11-08T11:27:29.941Z,41.8794,-119.6114,0.0,3.2,ml,4.0,150.69,0.515,0.0918,nn,nn00466889,2018-06-29T23:19:48.979Z,"44 km E of Fort Bidwell, California",earthquake,,6.1,0.16,2,reviewed,nn,nn
+2014-11-08T11:44:39.471Z,41.9127,-119.5809,0.2,2.3,ml,4.0,147.07,0.538,0.1264,nn,nn00466890,2018-06-29T23:19:49.099Z,"47 km E of Fort Bidwell, California",earthquake,,9.8,0.01,2,reviewed,nn,nn
+2014-11-08T11:46:49.116Z,41.928,-119.6014,0.0,2.1,ml,4.0,237.7,0.523,0.1088,nn,nn00466909,2018-06-29T23:19:49.203Z,"46 km E of Fort Bidwell, California",earthquake,,9.7,0.0,1,reviewed,nn,nn
+2014-11-08T12:10:17.791Z,41.9212,-119.6396,0.3,2.7,ml,4.0,144.51,0.494,0.1863,nn,nn00466892,2018-06-29T23:19:49.315Z,"43 km E of Fort Bidwell, California",earthquake,,8.1,0.01,2,reviewed,nn,nn
+2014-11-08T12:54:34.967Z,41.8826,-119.6283,0.3,2.2,ml,3.0,232.0,0.503,0.0616,nn,nn00466895,2018-06-29T23:19:49.416Z,"43 km E of Fort Bidwell, California",earthquake,,9.2,0.02,2,reviewed,nn,nn
+2014-11-08T12:58:48.580Z,41.9156,-119.6271,0.0,2.3,ml,3.0,317.44,0.503,0.1279,nn,nn00474597,2018-06-29T23:19:56.994Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.32,3,reviewed,nn,nn
+2014-11-08T13:25:48.261Z,41.9079,-119.6562,1.2,2.1,ml,4.0,153.22,0.482,0.1653,nn,nn00466897,2018-06-29T23:19:49.705Z,"41 km E of Fort Bidwell, California",earthquake,,7.3,0.07,2,reviewed,nn,nn
+2014-11-08T13:45:11.987Z,41.8733,-119.6175,0.0,2.4,ml,4.0,146.13,0.511,0.0851,nn,nn00466899,2018-06-29T23:19:49.812Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.14,2,reviewed,nn,nn
+2014-11-08T13:53:27.541Z,41.9283,-119.6132,0.3,2.3,ml,4.0,237.37,0.514,0.1349,nn,nn00466913,2018-06-29T23:19:49.919Z,"45 km E of Fort Bidwell, California",earthquake,,7.4,0.2,2,reviewed,nn,nn
+2014-11-08T14:45:24.588Z,41.8994,-119.6249,0.0,2.9,ml,4.0,145.45,0.505,0.159,nn,nn00466907,2018-06-29T23:19:51.697Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.29,4,reviewed,nn,nn
+2014-11-08T14:48:32.240Z,41.9022,-119.6239,0.0,2.5,ml,4.0,146.91,0.506,0.11,nn,nn00466908,2018-06-29T23:19:51.816Z,"44 km E of Fort Bidwell, California",earthquake,,3.1,0.3,4,reviewed,nn,nn
+2014-11-08T16:25:30.701Z,41.8957,-119.6124,0.0,3.3,ml,4.0,128.11,0.514,0.153,nn,nn00466929,2022-06-21T03:52:46.786Z,"44 km E of Fort Bidwell, California",earthquake,,5.6,0.08,2,reviewed,nn,nn
+2014-11-08T17:32:16.727Z,41.9025,-119.6164,0.0,2.2,ml,4.0,240.62,0.511,0.0415,nn,nn00466941,2018-06-29T23:19:50.593Z,"44 km E of Fort Bidwell, California",earthquake,,4.7,0.0,1,reviewed,nn,nn
+2014-11-08T17:46:20.154Z,41.902,-119.596,0.0,2.1,ml,4.0,241.12,0.526,0.1359,nn,nn00466945,2018-06-29T23:19:50.689Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-08T21:17:20.994Z,41.867,-119.639,2.5,2.5,ml,5.0,145.33,0.496,0.1772,nn,nn00466953,2018-06-29T23:19:51.241Z,"42 km E of Fort Bidwell, California",earthquake,,2.9,0.05,3,reviewed,nn,nn
+2014-11-08T21:54:42.738Z,41.8872,-119.6537,0.1,2.1,ml,6.0,144.44,0.484,0.1227,nn,nn00466957,2018-06-29T23:19:51.360Z,"41 km E of Fort Bidwell, California",earthquake,,4.9,0.22,4,reviewed,nn,nn
+2014-11-08T22:36:27.803Z,41.9105,-119.6293,0.2,2.1,ml,4.0,146.54,0.502,0.0832,nn,nn00466960,2018-06-29T23:19:51.921Z,"43 km E of Fort Bidwell, California",earthquake,,4.4,0.42,4,reviewed,nn,nn
+2014-11-09T00:04:28.016Z,41.8824,-119.6313,0.0,2.0,ml,4.0,139.95,0.501,0.1283,nn,nn00466967,2018-06-29T23:19:58.396Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-09T00:11:30.804Z,41.9036,-119.5887,0.0,2.36,ml,3.0,319.24,0.532,0.0759,nn,nn00466972,2014-11-14T20:44:02.362Z,"46 km E of Fort Bidwell, California",earthquake,14.4422,8.6503,0.02,2,reviewed,nn,nn
+2014-11-09T02:01:42.740Z,41.8833,-119.6321,0.4,2.3,ml,4.0,242.81,0.5,0.0694,nn,nn00466973,2018-06-29T23:19:58.511Z,"43 km E of Fort Bidwell, California",earthquake,,6.9,0.13,2,reviewed,nn,nn
+2014-11-09T02:26:44.910Z,36.8271667,-119.216,27.01,2.1,md,23.0,153.0,0.0982,0.2,nc,nc72337780,2017-02-05T02:59:05.654Z,"10 km NNE of Squaw Valley, California",earthquake,1.09,1.01,0.153,22,reviewed,nc,nc
+2014-11-09T03:29:01.198Z,41.9117,-119.6416,0.1,2.1,ml,4.0,238.85,0.492,0.1006,nn,nn00467001,2018-06-29T23:19:58.593Z,"42 km E of Fort Bidwell, California",earthquake,,4.2,0.0,1,reviewed,nn,nn
+2014-11-09T03:38:11.411Z,41.8474,-119.6402,2.2,2.9,ml,5.0,134.09,0.497,0.1516,nn,nn00466974,2022-07-27T07:02:10.517Z,"42 km E of Fort Bidwell, California",earthquake,,5.7,0.16,3,reviewed,nn,nn
+2014-11-09T03:50:50.510Z,37.9128333,-121.9976667,10.916,2.25,md,67.0,51.0,0.05405,0.09,nc,nc72337795,2022-07-27T07:00:25.407Z,"0 km N of North Gate, California",earthquake,0.16,0.29,0.134,64,reviewed,nc,nc
+2014-11-09T04:12:05.507Z,41.8956,-119.6117,0.0,2.6,ml,4.0,146.04,0.515,0.1303,nn,nn00466977,2018-06-29T23:19:58.796Z,"44 km E of Fort Bidwell, California",earthquake,,5.4,0.07,2,reviewed,nn,nn
+2014-11-09T04:29:29.398Z,41.8887,-119.6165,0.0,2.5,ml,3.0,319.8,0.511,0.0478,nn,nn00467003,2018-06-29T23:19:58.883Z,"44 km E of Fort Bidwell, California",earthquake,,5.5,0.06,2,reviewed,nn,nn
+2014-11-09T05:21:17.248Z,41.8779,-119.6311,0.0,2.8,ml,5.0,145.5,0.501,0.1095,nn,nn00466984,2022-07-27T07:03:07.311Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.46,3,reviewed,nn,nn
+2014-11-09T06:12:41.520Z,40.6413333,-124.7708333,3.609,2.33,md,43.0,247.0,0.3694,0.07,nc,nc72337840,2017-02-05T03:00:02.386Z,near the coast of Northern California,earthquake,0.83,0.88,0.226,33,reviewed,nc,nc
+2014-11-09T09:55:57.100Z,41.8679,-119.6384,1.6,2.0,ml,4.0,244.73,0.496,0.1664,nn,nn00467004,2018-06-29T23:19:59.067Z,"42 km E of Fort Bidwell, California",earthquake,,4.1,0.0,1,reviewed,nn,nn
+2014-11-09T10:40:07.424Z,41.8913,-119.6225,0.2,2.2,ml,4.0,241.95,0.507,0.0559,nn,nn00467005,2018-06-29T23:19:59.152Z,"44 km E of Fort Bidwell, California",earthquake,,6.7,0.0,1,reviewed,nn,nn
+2014-11-09T11:24:31.240Z,36.2283333,-118.3176667,3.156,2.01,ml,31.0,125.0,0.07619,0.19,ci,ci37286504,2016-03-11T13:22:25.343Z,"29km WSW of Olancha, CA",earthquake,0.33,0.81,0.171,18,reviewed,ci,ci
+2014-11-09T13:40:47.369Z,41.8718,-119.6069,0.0,3.6,ml,4.0,132.75,0.519,0.0929,nn,nn00466998,2022-08-07T03:47:16.247Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.21,2,reviewed,nn,nn
+2014-11-09T15:22:44.304Z,41.9017,-119.6171,0.0,3.1,ml,4.0,145.73,0.511,0.1116,nn,nn00467018,2018-06-29T23:19:59.745Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.06,2,reviewed,nn,nn
+2014-11-09T17:38:41.780Z,36.6656667,-121.2888333,5.526,2.22,md,58.0,40.0,0.05856,0.04,nc,nc72338060,2017-02-05T03:03:34.620Z,"14 km SSE of Tres Pinos, California",earthquake,0.11,0.44,0.181,79,reviewed,nc,nc
+2014-11-09T17:42:37.880Z,37.473,-118.7816667,5.498,2.02,md,43.0,123.0,0.1189,0.05,nc,nc72338065,2017-02-05T03:03:44.350Z,"10 km SSW of Aspen Springs, California",earthquake,0.24,0.92,0.212,38,reviewed,nc,nc
+2014-11-09T19:06:17.210Z,37.4728333,-118.7821667,5.388,2.09,md,39.0,123.0,0.1189,0.04,nc,nc72338100,2017-02-05T03:04:34.220Z,"10 km SW of Aspen Springs, California",earthquake,0.23,0.79,0.212,36,reviewed,nc,nc
+2014-11-09T19:32:27.453Z,41.909,-119.6588,2.7,3.3,ml,6.0,126.37,0.48,0.3244,nn,nn00467032,2018-06-29T23:19:59.849Z,"41 km E of Fort Bidwell, California",earthquake,,6.9,0.2,4,reviewed,nn,nn
+2014-11-09T19:51:32.950Z,41.9015,-119.6533,1.6,2.4,ml,4.0,239.96,0.484,0.2043,nn,nn00467037,2018-06-29T23:19:59.957Z,"41 km E of Fort Bidwell, California",earthquake,,5.1,0.08,2,reviewed,nn,nn
+2014-11-09T21:25:54.146Z,41.9069,-119.6165,0.0,2.7,ml,3.0,240.04,0.511,0.0491,nn,nn00467044,2018-06-29T23:20:00.042Z,"44 km E of Fort Bidwell, California",earthquake,,11.2,0.03,2,reviewed,nn,nn
+2014-11-09T21:54:26.744Z,41.8451,-119.5851,2.1,2.3,ml,3.0,323.63,0.538,0.1857,nn,nn00467050,2018-06-29T23:20:00.211Z,"47 km E of Fort Bidwell, California",earthquake,,22.2,0.0,1,reviewed,nn,nn
+2014-11-09T23:11:47.298Z,41.9069,-119.6257,0.0,2.7,ml,3.0,223.62,0.504,0.0532,nn,nn00467054,2018-06-29T23:20:00.474Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.05,2,reviewed,nn,nn
+2014-11-09T23:39:46.226Z,41.8923,-119.6145,2.2,3.2,ml,4.0,155.97,0.513,0.0663,nn,nn00467055,2018-06-29T23:20:00.575Z,"44 km E of Fort Bidwell, California",earthquake,,3.5,0.43,3,reviewed,nn,nn
+2014-11-10T01:19:29.744Z,41.9148,-119.6483,0.6,3.2,ml,5.0,78.71,0.488,0.148,nn,nn00467057,2022-08-07T03:49:47.402Z,"42 km E of Fort Bidwell, California",earthquake,,3.9,0.23,3,reviewed,nn,nn
+2014-11-10T02:43:13.549Z,41.9171,-119.6386,0.0,3.6,ml,7.0,78.84,0.495,0.1228,nn,nn00467065,2018-06-29T23:20:05.286Z,"43 km E of Fort Bidwell, California",earthquake,,5.3,0.28,5,reviewed,nn,nn
+2014-11-10T02:57:06.542Z,41.8175,-119.6098,0.8,2.0,ml,3.0,325.43,0.523,0.1584,nn,nn00467069,2018-06-29T23:20:05.435Z,"45 km E of Fort Bidwell, California",earthquake,,5.1,0.0,1,reviewed,nn,nn
+2014-11-10T03:16:04.968Z,41.9062,-119.615,1.4,2.1,ml,3.0,318.46,0.512,0.1433,nn,nn00467072,2018-06-29T23:20:05.518Z,"44 km E of Fort Bidwell, California",earthquake,,8.9,0.0,1,reviewed,nn,nn
+2014-11-10T03:45:51.020Z,40.4085,-121.4828333,5.148,2.15,md,13.0,129.0,0.04685,0.12,nc,nc72338425,2017-02-05T03:08:42.746Z,"11 km NE of Mineral, California",earthquake,0.93,1.53,0.163,18,reviewed,nc,nc
+2014-11-10T04:20:24.100Z,40.4038333,-121.4891667,3.818,2.44,md,14.0,118.0,0.05045,0.1,nc,nc72338460,2022-07-27T07:06:52.739Z,"10 km NE of Mineral, California",earthquake,0.61,1.26,0.167,32,reviewed,nc,nc
+2014-11-10T05:44:52.573Z,41.9211,-119.633,0.0,2.0,ml,3.0,316.85,0.499,0.06,nn,nn00473369,2018-06-29T23:20:08.526Z,"43 km E of Fort Bidwell, California",earthquake,,4.0,0.34,3,reviewed,nn,nn
+2014-11-10T06:00:57.570Z,40.4065,-121.4885,4.138,2.16,md,14.0,122.0,0.05045,0.13,nc,nc72338540,2022-07-27T07:08:48.533Z,"11 km NE of Mineral, California",earthquake,0.82,1.64,0.233,17,reviewed,nc,nc
+2014-11-10T06:45:34.716Z,41.8948,-119.6327,0.0,2.2,ml,3.0,318.97,0.499,0.0451,nn,nn00467107,2018-06-29T23:20:05.684Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-10T07:04:57.785Z,41.917,-119.6346,1.1,2.3,ml,3.0,317.14,0.498,0.0178,nn,nn00467108,2018-06-29T23:20:05.768Z,"43 km E of Fort Bidwell, California",earthquake,,4.9,0.0,1,reviewed,nn,nn
+2014-11-10T08:21:52.320Z,33.7071667,-117.985,10.251,2.45,ml,64.0,131.0,0.02901,0.27,ci,ci37286704,2017-04-05T15:24:41.714Z,"2km NE of Huntington Beach, CA",earthquake,0.35,0.7,0.168,115,reviewed,ci,ci
+2014-11-10T08:40:14.050Z,32.8556667,-118.5988333,9.25,3.44,ml,13.0,238.0,0.1313,0.16,ci,ci37286712,2026-11-25T13:57:04.287Z,"20km S of San Clemente Is. (NW tip), CA",earthquake,0.72,0.26,0.116,207,reviewed,ci,ci
+2014-11-10T08:42:42.850Z,32.8666667,-118.6535,5.12,4.11,mw,10.0,237.0,0.1441,0.18,ci,ci37286720,2026-11-25T14:04:04.499Z,"19km SSW of San Clemente Is. (NW tip), CA",earthquake,0.86,1.88,,6,reviewed,ci,ci
+2014-11-10T09:13:57.460Z,40.4055,-121.4881667,3.958,2.12,md,11.0,120.0,0.05045,0.11,nc,nc72338670,2022-07-27T07:09:48.411Z,"11 km NE of Mineral, California",earthquake,0.79,1.88,0.175,24,reviewed,nc,nc
+2014-11-10T09:49:22.399Z,41.8819,-119.621,1.5,2.2,ml,3.0,320.24,0.508,0.109,nn,nn00473380,2018-06-29T23:20:09.169Z,"44 km E of Fort Bidwell, California",earthquake,,4.8,0.35,3,reviewed,nn,nn
+2014-11-10T10:42:39.927Z,41.9118,-119.6345,0.0,2.0,ml,3.0,317.56,0.498,0.0334,nn,nn00473382,2018-06-29T23:20:09.260Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.42,3,reviewed,nn,nn
+2014-11-10T11:41:39.430Z,40.4203333,-121.464,7.038,2.79,md,14.0,121.0,0.03964,0.09,nc,nc72338755,2022-07-27T07:10:53.940Z,"13 km NE of Mineral, California",earthquake,0.68,0.77,0.201,25,reviewed,nc,nc
+2014-11-10T11:41:52.000Z,40.3933333,-121.5031667,-1.091,2.73,md,13.0,83.0,0.06126,0.19,nc,nc71087894,2017-02-05T03:14:48.810Z,"9 km ENE of Mineral, California",earthquake,0.54,1.47,0.122,26,reviewed,nc,nc
+2014-11-10T12:20:58.060Z,40.403,-121.4943333,2.228,2.06,md,14.0,96.0,0.05495,0.11,nc,nc72338785,2017-02-05T03:15:20.926Z,"10 km NE of Mineral, California",earthquake,0.69,2.02,0.152,17,reviewed,nc,nc
+2014-11-10T12:38:02.345Z,41.8715,-119.6373,0.3,2.2,ml,4.0,244.26,0.497,0.047,nn,nn00468284,2018-06-29T23:20:07.078Z,"42 km E of Fort Bidwell, California",earthquake,,6.6,0.51,4,reviewed,nn,nn
+2014-11-10T14:11:12.854Z,41.8628,-119.6066,2.3,3.5,ml,5.0,128.61,0.52,0.1764,nn,nn00467103,2018-06-29T23:20:05.868Z,"45 km E of Fort Bidwell, California",earthquake,,6.8,0.59,3,reviewed,nn,nn
+2014-11-10T14:22:35.267Z,41.8687,-119.6735,5.4,2.3,ml,3.0,244.09,0.47,0.2699,nn,nn00467111,2018-06-29T23:20:05.968Z,"39 km E of Fort Bidwell, California",earthquake,,9.6,0.11,2,reviewed,nn,nn
+2014-11-10T14:47:20.760Z,37.1731667,-114.0208333,11.25,2.95,ml,19.0,118.0,0.08122,0.27,uu,uu60091342,2018-06-29T23:20:06.159Z,"30 km W of Ivins, Utah",earthquake,0.68,0.93,0.228,8,reviewed,uu,uu
+2014-11-10T14:53:27.275Z,41.8987,-119.6942,0.0,2.4,ml,3.0,317.27,0.453,0.0729,nn,nn00467112,2018-06-29T23:20:06.053Z,"38 km E of Fort Bidwell, California",earthquake,,0.0,0.09,2,reviewed,nn,nn
+2014-11-10T14:54:13.085Z,41.9027,-119.6277,0.0,2.2,ml,4.0,240.34,0.503,0.052,nn,nn00473390,2018-06-29T23:20:09.966Z,"43 km E of Fort Bidwell, California",earthquake,,3.6,0.36,4,reviewed,nn,nn
+2014-11-10T15:26:59.640Z,40.3658333,-124.4275,23.011,2.54,md,18.0,249.0,0.118,0.12,nc,nc72338925,2022-07-27T07:15:48.843Z,"27 km SSW of Ferndale, California",earthquake,0.65,0.32,0.194,33,reviewed,nc,nc
+2014-11-10T16:18:17.825Z,41.9014,-119.6215,0.0,3.1,ml,4.0,147.03,0.507,0.0831,nn,nn00467117,2018-06-29T23:20:06.411Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.11,2,reviewed,nn,nn
+2014-11-10T16:19:53.960Z,40.3685,-124.4168333,21.501,2.14,md,12.0,255.0,0.1117,0.12,nc,nc72338970,2017-02-05T03:18:09.763Z,"26 km SSW of Ferndale, California",earthquake,1.18,0.67,0.349,14,reviewed,nc,nc
+2014-11-10T17:08:57.950Z,40.4006667,-121.4945,2.188,2.03,md,12.0,109.0,0.05495,0.1,nc,nc72339020,2017-02-05T03:18:52.456Z,"10 km NE of Mineral, California",earthquake,0.67,1.81,0.153,15,reviewed,nc,nc
+2014-11-10T20:10:04.210Z,37.3681667,-118.46,12.861,2.42,md,44.0,70.0,0.06577,0.05,nc,nc72339180,2018-06-29T23:20:07.197Z,"0 km NNW of West Bishop, California",earthquake,0.4,0.7,0.181,42,reviewed,nc,nc
+2014-11-10T20:26:37.149Z,41.9078,-119.5962,0.0,2.7,ml,4.0,240.39,0.526,0.1526,nn,nn00467162,2018-06-29T23:20:06.640Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.05,2,reviewed,nn,nn
+2014-11-10T21:57:33.673Z,39.1176,-115.9706,0.0,2.8,ml,9.0,80.9,0.826,0.3961,nn,nn00467148,2018-06-29T23:20:06.525Z,"43 km S of Eureka, Nevada",earthquake,,0.0,0.41,6,reviewed,nn,nn
+2014-11-10T22:30:24.755Z,41.9211,-119.631,0.0,3.2,ml,4.0,120.08,0.501,0.1069,nn,nn00467153,2018-06-29T23:20:06.736Z,"43 km E of Fort Bidwell, California",earthquake,,12.7,0.03,2,reviewed,nn,nn
+2014-11-10T23:40:46.270Z,40.465,-124.7145,25.069,2.54,md,27.0,280.0,0.2874,0.21,nc,nc72339275,2017-02-05T03:22:40.754Z,"40 km WSW of Ferndale, California",earthquake,1.42,4.07,0.263,27,reviewed,nc,nc
+2014-11-11T01:12:20.961Z,41.838,-119.6322,3.4,2.6,ml,4.0,146.01,0.504,0.2287,nn,nn00467171,2018-06-29T23:20:12.116Z,"43 km E of Fort Bidwell, California",earthquake,,6.2,0.0,2,reviewed,nn,nn
+2014-11-11T03:26:43.870Z,35.645,-120.9351667,4.236,2.32,md,98.0,62.0,0.05405,0.06,nc,nc72339410,2022-07-27T07:21:27.681Z,"10 km SSW of Lake Nacimiento, California",earthquake,0.11,0.27,0.164,96,reviewed,nc,nc
+2014-11-11T06:40:36.800Z,40.4063333,-121.4873333,3.678,2.45,md,17.0,100.0,0.04955,0.11,nc,nc72339470,2017-02-05T03:25:43.680Z,"11 km NE of Mineral, California",earthquake,0.5,1.05,0.177,45,reviewed,nc,nc
+2014-11-11T06:45:13.120Z,40.4001667,-121.4936667,2.298,2.17,md,16.0,92.0,0.05405,0.11,nc,nc72339475,2017-02-05T03:25:55.320Z,"10 km NE of Mineral, California",earthquake,0.63,1.81,0.215,30,reviewed,nc,nc
+2014-11-11T07:24:18.724Z,41.8536,-119.6397,0.2,2.1,ml,4.0,246.57,0.496,0.0524,nn,nn00467212,2018-06-29T23:20:12.315Z,"42 km E of Fort Bidwell, California",earthquake,,5.0,0.01,2,reviewed,nn,nn
+2014-11-11T07:41:55.760Z,40.4001667,-121.4883333,3.768,2.44,md,17.0,92.0,0.04955,0.11,nc,nc72339535,2017-02-05T03:27:02.240Z,"10 km ENE of Mineral, California",earthquake,0.61,1.42,0.162,41,reviewed,nc,nc
+2014-11-11T08:35:25.430Z,40.4015,-121.48,-1.882,2.05,md,19.0,85.0,0.04324,0.2,nc,nc72339595,2021-02-18T21:57:23.134Z,"11 km ENE of Mineral, California",earthquake,0.33,0.99,,1,reviewed,nc,nc
+2014-11-11T08:35:32.340Z,40.4006667,-121.4791667,4.22,3.85,mw,21.0,85.0,0.04324,0.16,nc,nc72339590,2022-08-07T03:54:50.484Z,"11 km ENE of Mineral, California",earthquake,0.29,1.2,,5,reviewed,nc,nc
+2014-11-11T08:36:32.850Z,40.4145,-121.4773333,4.969,2.42,md,7.0,152.0,0.04505,0.01,nc,nc71087854,2017-02-05T03:28:18.381Z,"12 km NE of Mineral, California",earthquake,0.93,1.59,0.183,4,reviewed,nc,nc
+2014-11-11T08:36:53.860Z,40.3936667,-121.4428333,-0.02,2.1,md,4.0,116.0,0.01532,0.0,nc,nc71087859,2017-02-05T03:28:23.330Z,"13 km ENE of Mineral, California",earthquake,2.06,1.95,0.198,7,reviewed,nc,nc
+2014-11-11T08:37:52.390Z,40.3958333,-121.485,4.208,2.04,md,11.0,108.0,0.04685,0.12,nc,nc72339600,2017-02-05T03:28:28.792Z,"10 km ENE of Mineral, California",earthquake,0.62,1.32,0.196,16,reviewed,nc,nc
+2014-11-11T08:41:58.505Z,41.9083,-119.6539,0.0,2.0,ml,4.0,239.02,0.483,0.1175,nn,nn00467213,2018-06-29T23:20:12.397Z,"41 km E of Fort Bidwell, California",earthquake,,6.3,0.0,1,reviewed,nn,nn
+2014-11-11T09:22:47.430Z,41.9053,-119.6725,2.5,2.0,ml,4.0,239.02,0.469,0.0371,nn,nn00467214,2018-06-29T23:20:12.475Z,"40 km E of Fort Bidwell, California",earthquake,,7.2,0.0,1,reviewed,nn,nn
+2014-11-11T09:24:32.890Z,40.4011667,-121.4766667,5.628,2.02,md,12.0,122.0,0.04144,0.11,nc,nc72339705,2017-02-05T03:30:17.867Z,"11 km ENE of Mineral, California",earthquake,0.86,1.65,0.177,14,reviewed,nc,nc
+2014-11-11T10:07:52.055Z,41.9193,-119.6385,0.0,2.0,ml,4.0,151.97,0.495,0.1511,nn,nn00467192,2018-06-29T23:20:12.563Z,"43 km E of Fort Bidwell, California",earthquake,,8.1,0.07,2,reviewed,nn,nn
+2014-11-11T10:28:34.220Z,40.3918333,-121.492,3.188,2.0,md,15.0,102.0,0.05315,0.11,nc,nc72339830,2017-02-05T03:32:37.514Z,"10 km ENE of Mineral, California",earthquake,0.74,2.0,0.149,26,reviewed,nc,nc
+2014-11-11T10:56:13.040Z,40.4025,-121.4886667,3.618,2.66,md,16.0,95.0,0.05045,0.11,nc,nc72339865,2017-02-05T03:33:19.210Z,"10 km NE of Mineral, California",earthquake,0.49,1.13,0.118,65,reviewed,nc,nc
+2014-11-11T11:03:56.800Z,40.3945,-121.4778333,5.948,2.11,md,11.0,111.0,0.04144,0.11,nc,nc72339890,2017-02-05T03:33:45.516Z,"11 km ENE of Mineral, California",earthquake,0.95,1.72,0.178,19,reviewed,nc,nc
+2014-11-11T11:12:57.060Z,40.4028333,-121.487,3.758,2.83,md,19.0,84.0,0.04955,0.11,nc,nc72339910,2017-02-05T03:34:11.740Z,"11 km ENE of Mineral, California",earthquake,0.55,1.06,0.169,65,reviewed,nc,nc
+2014-11-11T11:49:29.960Z,40.3908333,-121.4766667,5.348,2.17,md,15.0,81.0,0.04144,0.1,nc,nc72339990,2017-02-05T03:35:41.000Z,"11 km ENE of Mineral, California",earthquake,0.86,1.65,0.147,29,reviewed,nc,nc
+2014-11-11T12:18:50.740Z,40.3965,-121.4948333,1.578,2.14,md,11.0,96.0,0.05495,0.1,nc,nc72340055,2017-02-05T03:36:47.779Z,"10 km ENE of Mineral, California",earthquake,0.61,1.59,0.139,10,reviewed,nc,nc
+2014-11-11T12:57:10.890Z,41.8921,-119.6203,0.3,3.3,ml,4.0,138.5,0.508,0.0473,nn,nn00467201,2018-06-29T23:20:12.659Z,"44 km E of Fort Bidwell, California",earthquake,,4.3,0.07,2,reviewed,nn,nn
+2014-11-11T13:01:56.300Z,38.8241667,-122.8423333,1.961,2.11,md,80.0,38.0,0.005405,0.03,nc,nc72340130,2017-02-05T03:38:20.460Z,Northern California,earthquake,0.09,0.12,0.187,53,reviewed,nc,nc
+2014-11-11T15:44:04.961Z,41.9102,-119.6063,0.0,2.7,ml,3.0,318.35,0.519,0.2323,nn,nn00467215,2018-06-29T23:20:12.755Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.08,2,reviewed,nn,nn
+2014-11-11T15:48:16.051Z,41.9117,-119.6163,0.4,2.2,ml,3.0,318.0,0.511,0.0708,nn,nn00467217,2018-06-29T23:20:12.834Z,"44 km E of Fort Bidwell, California",earthquake,,5.0,0.07,2,reviewed,nn,nn
+2014-11-11T16:40:32.343Z,41.9033,-119.6346,1.0,2.9,ml,4.0,144.98,0.498,0.1456,nn,nn00467220,2018-06-29T23:20:13.282Z,"43 km E of Fort Bidwell, California",earthquake,,5.6,0.39,4,reviewed,nn,nn
+2014-11-11T17:44:24.250Z,40.4123333,-121.4651667,6.678,2.17,md,16.0,116.0,0.03604,0.07,nc,nc72340435,2017-02-05T03:43:04.464Z,"13 km ENE of Mineral, California",earthquake,0.49,0.65,0.193,23,reviewed,nc,nc
+2014-11-11T18:18:36.530Z,40.3905,-121.5008333,0.398,2.03,md,14.0,100.0,0.05946,0.09,nc,nc72340495,2017-02-05T03:43:57.583Z,"9 km ENE of Mineral, California",earthquake,0.65,1.77,0.18,29,reviewed,nc,nc
+2014-11-11T18:21:25.830Z,41.8974,-119.643,0.4,2.9,ml,4.0,146.12,0.491,0.0906,nn,nn00467232,2022-07-27T07:25:14.422Z,"42 km E of Fort Bidwell, California",earthquake,,7.6,0.01,2,reviewed,nn,nn
+2014-11-11T20:24:58.975Z,41.917,-119.6592,3.1,2.9,ml,4.0,143.78,0.479,0.0974,nn,nn00467251,2018-06-29T23:20:13.611Z,"41 km E of Fort Bidwell, California",earthquake,,9.8,0.28,4,reviewed,nn,nn
+2014-11-11T20:55:51.830Z,40.397,-121.4878333,3.208,2.07,md,14.0,97.0,0.04955,0.11,nc,nc72340650,2017-02-05T03:45:49.922Z,"10 km ENE of Mineral, California",earthquake,0.7,1.89,0.182,22,reviewed,nc,nc
+2014-11-11T23:19:08.829Z,41.9246,-119.667,2.1,2.6,ml,4.0,143.34,0.474,0.0679,nn,nn00467302,2018-06-29T23:20:13.715Z,"40 km E of Fort Bidwell, California",earthquake,,8.1,0.36,4,reviewed,nn,nn
+2014-11-11T23:27:21.110Z,40.411,-121.4691667,6.138,2.03,md,12.0,143.0,0.03784,0.07,nc,nc72340760,2017-02-05T03:47:30.428Z,"12 km ENE of Mineral, California",earthquake,0.79,1.03,0.239,15,reviewed,nc,nc
+2014-11-11T23:57:18.030Z,40.4008333,-121.4848333,3.358,2.51,md,17.0,84.0,0.04685,0.09,nc,nc72340810,2022-07-27T07:27:07.768Z,"11 km ENE of Mineral, California",earthquake,0.38,0.96,0.174,34,reviewed,nc,nc
+2014-11-12T00:57:13.063Z,41.8823,-119.6384,0.0,2.6,ml,4.0,145.14,0.495,0.0776,nn,nn00467324,2018-06-29T23:20:16.579Z,"42 km E of Fort Bidwell, California",earthquake,,8.9,0.05,2,reviewed,nn,nn
+2014-11-12T01:04:52.630Z,41.9016,-119.706,0.0,2.1,ml,3.0,316.73,0.444,0.1128,nn,nn00467377,2018-06-29T23:20:16.786Z,"37 km E of Fort Bidwell, California",earthquake,,0.0,0.03,2,reviewed,nn,nn
+2014-11-12T01:10:12.580Z,40.3971667,-121.4775,5.608,2.15,md,12.0,114.0,0.04144,0.1,nc,nc72340890,2017-02-05T03:49:26.394Z,"11 km ENE of Mineral, California",earthquake,0.62,1.01,0.164,6,reviewed,nc,nc
+2014-11-12T01:17:31.510Z,40.403,-121.484,4.178,2.59,md,15.0,96.0,0.04685,0.1,nc,nc72340900,2017-02-05T03:49:39.970Z,"11 km ENE of Mineral, California",earthquake,0.32,0.66,0.158,48,reviewed,nc,nc
+2014-11-12T03:04:21.890Z,37.3051667,-119.9618333,25.34,2.21,md,4.0,119.0,0.1955,0.24,nc,nc71088159,2017-02-05T03:51:15.694Z,"18 km SE of Catheys Valley, California",earthquake,2.68,3.84,0.187,5,reviewed,nc,nc
+2014-11-12T05:06:50.010Z,40.3981667,-121.5006667,1.688,2.02,md,13.0,93.0,0.05946,0.08,nc,nc72341080,2017-02-05T03:52:55.840Z,"9 km NE of Mineral, California",earthquake,0.38,1.04,0.161,25,reviewed,nc,nc
+2014-11-12T05:36:42.431Z,41.8857,-119.6377,0.5,2.9,ml,4.0,145.12,0.496,0.1209,nn,nn00467417,2022-07-27T07:29:55.393Z,"42 km E of Fort Bidwell, California",earthquake,,6.5,0.01,2,reviewed,nn,nn
+2014-11-12T07:42:41.760Z,40.4155,-121.4631667,7.167,2.02,md,10.0,164.0,0.03604,0.05,nc,nc72341220,2017-02-05T03:55:15.612Z,"13 km NE of Mineral, California",earthquake,1.34,1.49,0.141,28,reviewed,nc,nc
+2014-11-12T07:50:05.315Z,41.8957,-119.6537,1.8,2.4,ml,3.0,318.45,0.483,0.1074,nn,nn00467439,2018-06-29T23:20:16.973Z,"41 km E of Fort Bidwell, California",earthquake,,5.8,0.0,1,reviewed,nn,nn
+2014-11-12T09:15:41.543Z,41.898,-119.592,0.0,2.7,ml,3.0,241.72,0.529,0.0917,nn,nn00467538,2018-06-29T23:20:18.745Z,"46 km E of Fort Bidwell, California",earthquake,,0.0,0.29,3,reviewed,nn,nn
+2014-11-12T09:17:29.150Z,41.9097,-119.6244,0.0,2.9,ml,4.0,145.31,0.505,0.0693,nn,nn00467424,2018-06-29T23:20:17.059Z,"44 km E of Fort Bidwell, California",earthquake,,4.3,0.07,2,reviewed,nn,nn
+2014-11-12T11:21:50.290Z,41.881,-119.615,0.0,2.5,ml,4.0,243.41,0.513,0.1249,nn,nn00467441,2018-06-29T23:20:17.151Z,Nevada,earthquake,,6.1,0.0,1,reviewed,nn,nn
+2014-11-12T12:15:43.040Z,38.823,-122.8453333,2.31,2.05,md,73.0,40.0,0.008108,0.04,nc,nc72341420,2017-02-05T03:58:47.130Z,"10 km W of Cobb, California",earthquake,0.1,0.17,0.204,48,reviewed,nc,nc
+2014-11-12T12:18:06.130Z,37.4821667,-118.7796667,5.435,2.04,md,34.0,62.0,0.04685,0.04,nc,nc72341430,2018-06-29T23:20:19.913Z,"9 km SW of Aspen Springs, California",earthquake,0.26,0.52,0.219,33,reviewed,nc,nc
+2014-11-12T12:59:01.396Z,41.9638,-119.7394,0.0,2.0,ml,4.0,146.53,0.424,0.3732,nn,nn00467583,2018-06-29T23:20:18.995Z,"36 km ENE of Fort Bidwell, California",earthquake,,0.0,0.29,3,reviewed,nn,nn
+2014-11-12T14:03:13.180Z,40.396,-121.4851667,3.768,2.29,md,15.0,98.0,0.04775,0.11,nc,nc72341525,2017-02-05T04:00:58.770Z,"10 km ENE of Mineral, California",earthquake,0.45,1.15,0.177,31,reviewed,nc,nc
+2014-11-12T14:42:55.657Z,41.8812,-119.6545,1.6,4.1,ml,6.0,76.98,0.483,0.1411,nn,nn00467446,2022-06-21T03:53:14.633Z,"41 km E of Fort Bidwell, California",earthquake,,5.3,0.41,4,reviewed,nn,nn
+2014-11-12T14:45:59.897Z,41.8737,-119.6318,0.0,3.0,ml,3.0,320.7,0.501,0.092,nn,nn00469073,2022-09-27T17:33:14.818Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.5,3,reviewed,nn,nn
+2014-11-12T14:50:32.891Z,41.8717,-119.6416,0.0,2.4,ml,5.0,127.32,0.493,0.1138,nn,nn00467447,2018-06-29T23:20:17.350Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.08,3,reviewed,nn,nn
+2014-11-12T14:52:54.388Z,41.873,-119.6363,0.0,3.3,ml,5.0,127.49,0.497,0.0817,nn,nn00467448,2018-06-29T23:20:17.459Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.43,3,reviewed,nn,nn
+2014-11-12T15:01:36.097Z,41.8621,-119.6215,0.0,2.7,ml,3.0,245.72,0.509,0.0796,nn,nn00467452,2018-06-29T23:20:17.556Z,"43 km E of Fort Bidwell, California",earthquake,,6.7,0.03,2,reviewed,nn,nn
+2014-11-12T15:17:51.240Z,41.811,-119.651,2.7,3.3,ml,6.0,77.51,0.494,0.1385,nn,nn00467453,2022-06-16T07:22:19.984Z,"41 km E of Fort Bidwell, California",earthquake,,14.4,0.28,6,reviewed,nn,nn
+2014-11-12T15:19:45.938Z,41.8592,-119.6896,4.1,2.2,ml,3.0,321.0,0.459,0.1491,nn,nn00469075,2018-06-29T23:20:22.530Z,"38 km E of Fort Bidwell, California",earthquake,,123.9,0.45,3,reviewed,nn,nn
+2014-11-12T15:20:25.368Z,41.8662,-119.6583,8.6,2.0,ml,3.0,320.87,0.481,0.0583,nn,nn00469076,2018-06-29T23:20:22.449Z,"40 km E of Fort Bidwell, California",earthquake,,10.0,0.3,2,reviewed,nn,nn
+2014-11-12T15:23:08.537Z,41.891,-119.651,0.0,2.2,ml,4.0,151.91,0.486,0.165,nn,nn00467455,2018-06-29T23:20:17.641Z,"41 km E of Fort Bidwell, California",earthquake,,7.9,0.16,2,reviewed,nn,nn
+2014-11-12T15:28:29.712Z,41.8926,-119.6369,0.0,2.6,ml,5.0,145.05,0.496,0.1265,nn,nn00467456,2018-06-29T23:20:17.737Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.31,3,reviewed,nn,nn
+2014-11-12T15:40:48.510Z,41.9003,-119.6447,0.5,3.0,ml,5.0,126.94,0.49,0.1453,nn,nn00467457,2018-06-29T23:20:17.846Z,"42 km E of Fort Bidwell, California",earthquake,,11.0,0.18,3,reviewed,nn,nn
+2014-11-12T15:46:07.357Z,41.8836,-119.6529,3.5,2.7,ml,5.0,126.82,0.484,0.1714,nn,nn00467459,2018-06-29T23:20:17.949Z,"41 km E of Fort Bidwell, California",earthquake,,5.7,0.17,3,reviewed,nn,nn
+2014-11-12T16:23:40.524Z,41.8625,-119.625,0.0,2.5,ml,3.0,229.72,0.506,0.1402,nn,nn00467465,2018-06-29T23:20:18.045Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,2,reviewed,nn,nn
+2014-11-12T16:34:01.081Z,41.865,-119.6225,0.0,2.1,ml,3.0,321.55,0.508,0.0516,nn,nn00467468,2018-06-29T23:20:18.133Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-12T16:40:36.984Z,41.8748,-119.6746,1.6,2.1,ml,5.0,221.64,0.469,0.0664,nn,nn00469081,2018-06-29T23:20:22.696Z,"39 km E of Fort Bidwell, California",earthquake,,3.1,0.32,5,reviewed,nn,nn
+2014-11-12T17:09:24.609Z,41.8858,-119.63,0.0,2.0,ml,3.0,224.12,0.501,0.0129,nn,nn00467477,2018-06-29T23:20:18.323Z,"43 km E of Fort Bidwell, California",earthquake,,8.3,0.34,3,reviewed,nn,nn
+2014-11-12T17:18:35.637Z,41.8792,-119.6354,0.0,2.6,ml,4.0,145.3,0.498,0.0932,nn,nn00467474,2018-06-29T23:20:18.221Z,"42 km E of Fort Bidwell, California",earthquake,,5.4,0.34,4,reviewed,nn,nn
+2014-11-12T18:26:26.270Z,40.405,-121.489,4.128,2.0,md,16.0,106.0,0.05135,0.12,nc,nc72341765,2017-02-05T04:03:58.840Z,"11 km NE of Mineral, California",earthquake,0.63,1.16,0.193,32,reviewed,nc,nc
+2014-11-12T19:04:18.830Z,40.404,-121.4748333,5.658,2.01,md,16.0,128.0,0.04054,0.12,nc,nc72341800,2017-02-05T04:04:32.532Z,"11 km ENE of Mineral, California",earthquake,0.63,1.02,0.181,18,reviewed,nc,nc
+2014-11-12T20:56:34.307Z,41.8713,-119.6294,0.0,2.0,ml,3.0,320.94,0.503,0.0698,nn,nn00467574,2018-06-29T23:20:18.825Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.28,3,reviewed,nn,nn
+2014-11-12T20:58:43.360Z,33.9148333,-116.7843333,17.117,2.19,ml,81.0,21.0,0.08176,0.17,ci,ci37060487,2022-07-27T07:30:53.915Z,"0km SE of Cabazon, CA",earthquake,0.17,0.39,0.187,79,reviewed,ci,ci
+2014-11-13T01:22:22.369Z,41.8332,-119.6088,0.7,2.3,ml,3.0,147.04,0.522,0.153,nn,nn00467593,2018-06-29T23:20:23.425Z,"45 km E of Fort Bidwell, California",earthquake,,4.9,0.09,2,reviewed,nn,nn
+2014-11-13T02:11:26.830Z,40.4011667,-121.4925,2.807,2.16,md,15.0,92.0,0.05315,0.11,nc,nc72342000,2017-02-05T04:07:29.370Z,"10 km NE of Mineral, California",earthquake,0.56,1.9,0.233,30,reviewed,nc,nc
+2014-11-13T02:28:54.013Z,41.8703,-119.6202,0.0,2.0,ml,3.0,230.2,0.509,0.0852,nn,nn00467598,2018-06-29T23:20:23.668Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-13T03:03:25.165Z,41.8865,-119.6409,0.9,2.6,ml,4.0,242.22,0.493,0.1323,nn,nn00467603,2018-06-29T23:20:23.768Z,"42 km E of Fort Bidwell, California",earthquake,,5.2,0.0,2,reviewed,nn,nn
+2014-11-13T03:25:41.731Z,41.8822,-119.6344,0.0,3.2,ml,5.0,77.89,0.498,0.0932,nn,nn00467600,2018-06-29T23:20:23.539Z,"42 km E of Fort Bidwell, California",earthquake,,4.3,0.26,3,reviewed,nn,nn
+2014-11-13T04:45:06.050Z,40.8746667,-123.2861667,29.043,2.41,md,37.0,54.0,0.2207,0.18,nc,nc72342070,2017-02-05T04:08:37.800Z,"17 km ENE of Burnt Ranch, California",earthquake,0.43,1.13,0.182,31,reviewed,nc,nc
+2014-11-13T05:41:49.085Z,41.8897,-119.6399,0.5,3.1,ml,4.0,77.74,0.494,0.0119,nn,nn00467610,2018-06-29T23:20:23.875Z,"42 km E of Fort Bidwell, California",earthquake,,7.7,0.25,4,reviewed,nn,nn
+2014-11-13T05:43:32.790Z,35.0621667,-118.9208333,6.701,2.09,ml,30.0,88.0,0.09853,0.21,ci,ci37060559,2016-03-11T11:35:59.944Z,"13km N of Grapevine, CA",earthquake,0.35,0.96,0.112,43,reviewed,ci,ci
+2014-11-13T06:02:33.700Z,41.8836,-119.6411,0.5,3.2,ml,3.0,127.23,0.493,0.0,nn,nn00467615,2018-06-29T23:20:24.009Z,"42 km E of Fort Bidwell, California",earthquake,,10.0,0.34,3,reviewed,nn,nn
+2014-11-13T06:15:24.760Z,32.0031667,-115.7448333,-0.629,2.09,ml,12.0,124.0,0.1726,0.26,ci,ci37060591,2016-03-11T04:25:38.983Z,"60km WSW of Alberto Oviedo Mota, B.C., MX",earthquake,1.29,2.0,0.189,22,reviewed,ci,ci
+2014-11-13T06:36:07.489Z,41.9009,-119.6224,0.0,4.6,ml,7.0,80.61,0.507,0.0742,nn,nn00467620,2022-08-07T04:02:29.094Z,"44 km E of Fort Bidwell, California",earthquake,,3.4,0.31,7,reviewed,nn,nn
+2014-11-13T06:47:12.364Z,41.8273,-119.6159,2.3,2.7,ml,5.0,146.83,0.517,0.1366,nn,nn00467623,2018-06-29T23:20:24.544Z,"44 km E of Fort Bidwell, California",earthquake,,6.0,0.14,2,reviewed,nn,nn
+2014-11-13T08:04:05.111Z,41.8746,-119.6323,0.0,2.0,ml,3.0,320.62,0.5,0.08,nn,nn00469377,2018-06-29T23:20:29.340Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.31,3,reviewed,nn,nn
+2014-11-13T08:57:14.068Z,41.9291,-119.6244,1.7,2.5,ml,4.0,154.19,0.506,0.0234,nn,nn00467634,2018-06-29T23:20:27.832Z,"44 km E of Fort Bidwell, California",earthquake,,11.5,0.45,4,reviewed,nn,nn
+2014-11-13T09:15:24.484Z,41.9356,-119.6557,0.2,2.1,ml,3.0,235.26,0.483,0.0866,nn,nn00469389,2018-06-29T23:20:33.733Z,"41 km ENE of Fort Bidwell, California",earthquake,,7.3,0.33,3,reviewed,nn,nn
+2014-11-13T09:23:08.930Z,35.6865,-121.1306667,6.235,2.68,md,82.0,97.0,0.01892,0.07,nc,nc72342210,2017-02-05T04:10:54.730Z,"7 km NE of San Simeon, California",earthquake,0.16,0.29,0.154,87,reviewed,nc,nc
+2014-11-13T09:38:34.401Z,41.9099,-119.6056,0.7,2.0,ml,3.0,153.67,0.519,0.0915,nn,nn00469394,2018-06-29T23:20:30.343Z,"45 km E of Fort Bidwell, California",earthquake,,3.9,0.36,3,reviewed,nn,nn
+2014-11-13T10:21:49.345Z,41.9021,-119.6462,0.4,2.7,ml,6.0,144.53,0.489,0.1275,nn,nn00467636,2018-06-29T23:20:24.660Z,"42 km E of Fort Bidwell, California",earthquake,,4.5,0.18,4,reviewed,nn,nn
+2014-11-13T10:26:19.348Z,41.9164,-119.6379,0.9,2.1,ml,3.0,152.05,0.495,0.0345,nn,nn00467757,2018-06-29T23:20:26.982Z,"43 km E of Fort Bidwell, California",earthquake,,6.2,0.26,3,reviewed,nn,nn
+2014-11-13T10:46:37.833Z,41.8813,-119.6281,0.0,2.1,ml,3.0,320.15,0.503,0.0447,nn,nn00469403,2018-06-29T23:20:30.951Z,"43 km E of Fort Bidwell, California",earthquake,,3.4,0.45,3,reviewed,nn,nn
+2014-11-13T11:21:11.023Z,41.919,-119.6287,0.9,2.6,ml,6.0,144.99,0.502,0.0514,nn,nn00467639,2018-06-29T23:20:24.779Z,"43 km E of Fort Bidwell, California",earthquake,,5.6,0.33,4,reviewed,nn,nn
+2014-11-13T11:47:47.720Z,41.8834,-119.6226,0.0,2.0,ml,3.0,320.08,0.507,0.0692,nn,nn00467646,2018-06-29T23:20:24.887Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-13T11:56:05.024Z,41.8902,-119.6172,0.9,2.0,ml,3.0,319.66,0.511,0.0691,nn,nn00469584,2018-06-29T23:20:31.367Z,"44 km E of Fort Bidwell, California",earthquake,,3.9,0.44,3,reviewed,nn,nn
+2014-11-13T12:06:43.443Z,41.9014,-119.6223,0.4,2.1,ml,4.0,240.63,0.507,0.0875,nn,nn00467758,2018-06-29T23:20:27.087Z,"44 km E of Fort Bidwell, California",earthquake,,5.6,0.28,4,reviewed,nn,nn
+2014-11-13T12:15:09.526Z,41.9414,-119.6415,0.0,2.2,ml,6.0,144.13,0.494,0.1133,nn,nn00467641,2018-06-29T23:20:24.988Z,"43 km ENE of Fort Bidwell, California",earthquake,,0.0,0.16,4,reviewed,nn,nn
+2014-11-13T12:15:50.250Z,41.9231,-119.6357,0.7,2.2,ml,3.0,316.63,0.497,0.0599,nn,nn00469588,2018-06-29T23:20:31.566Z,"43 km E of Fort Bidwell, California",earthquake,,4.0,0.32,3,reviewed,nn,nn
+2014-11-13T13:03:10.529Z,41.902,-119.6275,1.6,2.4,ml,6.0,145.3,0.503,0.0756,nn,nn00467643,2018-06-29T23:20:25.099Z,"43 km E of Fort Bidwell, California",earthquake,,4.0,0.3,3,reviewed,nn,nn
+2014-11-13T14:56:03.280Z,39.7401667,-123.5508333,7.406,2.09,md,24.0,109.0,0.05946,0.09,nc,nc72342360,2017-02-05T04:13:19.370Z,"8 km NW of Laytonville, California",earthquake,0.21,0.45,0.131,28,reviewed,nc,nc
+2014-11-13T16:40:14.810Z,32.6413333,-115.8631667,10.033,2.57,ml,42.0,73.0,0.05024,0.35,ci,ci37060687,2016-03-12T06:22:02.802Z,"16km SE of Ocotillo, CA",earthquake,0.4,0.77,0.191,54,reviewed,ci,ci
+2014-11-13T17:29:30.898Z,41.8596,-119.6326,0.0,3.1,ml,4.0,145.69,0.501,0.1971,nn,nn00467665,2018-06-29T23:20:25.340Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.02,2,reviewed,nn,nn
+2014-11-13T17:36:18.441Z,41.8851,-119.6387,0.0,2.6,ml,5.0,145.09,0.495,0.0685,nn,nn00467667,2018-06-29T23:20:25.449Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.13,3,reviewed,nn,nn
+2014-11-13T18:12:27.581Z,41.8836,-119.6158,0.0,2.3,ml,4.0,243.07,0.512,0.074,nn,nn00467763,2018-06-29T23:20:27.495Z,"44 km E of Fort Bidwell, California",earthquake,,6.5,0.0,1,reviewed,nn,nn
+2014-11-13T18:22:34.420Z,40.395,-121.485,3.888,2.32,md,14.0,99.0,0.04685,0.11,nc,nc72346016,2022-07-27T07:33:48.618Z,"10 km ENE of Mineral, California",earthquake,0.69,1.55,0.17,30,reviewed,nc,nc
+2014-11-13T18:27:29.920Z,33.1595,-115.6445,1.867,2.0,ml,32.0,45.0,0.02989,0.23,ci,ci37060735,2016-03-11T09:50:24.263Z,"13km WNW of Calipatria, CA",earthquake,0.27,0.5,0.176,43,reviewed,ci,ci
+2014-11-13T21:13:59.776Z,41.9068,-119.6239,1.7,2.5,ml,4.0,239.89,0.506,0.0112,nn,nn00467738,2018-06-29T23:20:26.091Z,"44 km E of Fort Bidwell, California",earthquake,,6.2,0.34,4,reviewed,nn,nn
+2014-11-13T21:30:45.878Z,41.908,-119.6203,0.1,2.3,ml,3.0,239.82,0.508,0.0471,nn,nn00467749,2018-06-29T23:20:26.295Z,"44 km E of Fort Bidwell, California",earthquake,,6.5,0.38,3,reviewed,nn,nn
+2014-11-13T22:17:26.041Z,41.8858,-119.6355,0.0,2.5,ml,4.0,146.63,0.497,0.0973,nn,nn00467728,2018-06-29T23:20:25.974Z,"42 km E of Fort Bidwell, California",earthquake,,4.3,0.32,4,reviewed,nn,nn
+2014-11-14T05:29:37.009Z,41.901,-119.6251,0.0,2.3,ml,3.0,240.61,0.505,0.0808,nn,nn00467783,2018-06-29T23:20:35.292Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.4,3,reviewed,nn,nn
+2014-11-14T06:25:33.091Z,41.891,-119.6349,0.0,2.5,ml,4.0,146.58,0.498,0.0656,nn,nn00467784,2018-06-29T23:20:35.379Z,"43 km E of Fort Bidwell, California",earthquake,,5.2,0.45,4,reviewed,nn,nn
+2014-11-14T07:56:46.976Z,41.9044,-119.659,12.0,2.3,ml,4.0,153.17,0.479,0.0378,nn,nn00467776,2018-06-29T23:20:35.485Z,"41 km E of Fort Bidwell, California",earthquake,,6.7,0.33,4,reviewed,nn,nn
+2014-11-14T09:42:45.450Z,37.4673333,-118.8416667,5.217,3.18,ml,41.0,61.0,0.0973,0.04,nc,nc72346396,2022-08-07T04:09:57.813Z,"14 km SW of Aspen Springs, California",earthquake,0.28,0.94,0.193,26,reviewed,nc,nc
+2014-11-14T09:58:16.580Z,37.4693333,-118.8415,5.023,2.96,md,37.0,77.0,0.0973,0.04,nc,nc72346416,2018-06-29T23:20:37.105Z,"14 km SW of Aspen Springs, California",earthquake,0.29,0.91,0.137,81,reviewed,nc,nc
+2014-11-14T12:16:15.310Z,41.9365,-119.6244,0.0,3.6,ml,6.0,79.87,0.506,0.1494,nn,nn00467793,2018-06-29T23:20:35.682Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.49,4,reviewed,nn,nn
+2014-11-14T12:19:15.120Z,37.4673333,-118.8411667,5.13,2.75,md,40.0,77.0,0.1234,0.04,nc,nc72346476,2018-06-29T23:20:37.252Z,"14 km SW of Aspen Springs, California",earthquake,0.26,1.11,0.149,55,reviewed,nc,nc
+2014-11-14T12:49:26.356Z,41.9062,-119.624,0.0,2.6,ml,5.0,145.38,0.506,0.1273,nn,nn00467795,2018-06-29T23:20:35.813Z,"44 km E of Fort Bidwell, California",earthquake,,6.3,0.29,3,reviewed,nn,nn
+2014-11-14T13:01:14.174Z,41.9131,-119.65,0.6,2.1,ml,4.0,238.46,0.486,0.1364,nn,nn00467804,2018-06-29T23:20:35.917Z,"42 km E of Fort Bidwell, California",earthquake,,12.3,0.0,1,reviewed,nn,nn
+2014-11-14T15:22:06.430Z,40.412,-121.4791667,3.938,2.67,md,14.0,109.0,0.04505,0.04,nc,nc72346586,2017-02-05T04:24:45.462Z,"12 km NE of Mineral, California",earthquake,0.65,0.97,0.135,28,reviewed,nc,nc
+2014-11-14T19:03:52.119Z,41.8942,-119.615,0.0,3.0,ml,5.0,145.93,0.512,0.1109,nn,nn00467840,2018-06-29T23:20:36.282Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.37,5,reviewed,nn,nn
+2014-11-14T19:48:12.140Z,41.0788333,-123.6168333,29.908,2.12,md,16.0,81.0,0.2225,0.04,nc,nc72346641,2017-02-05T04:25:35.102Z,"15 km N of Willow Creek, California",earthquake,0.27,0.91,0.124,12,reviewed,nc,nc
+2014-11-14T19:49:54.904Z,41.8863,-119.6547,0.4,2.0,ml,4.0,241.98,0.483,0.1434,nn,nn00469696,2018-06-29T23:20:38.828Z,"41 km E of Fort Bidwell, California",earthquake,,3.5,0.36,4,reviewed,nn,nn
+2014-11-14T20:20:14.768Z,41.9061,-119.6088,0.0,2.9,ml,3.0,318.61,0.517,0.0637,nn,nn00467958,2018-06-29T23:20:36.610Z,"45 km E of Fort Bidwell, California",earthquake,,0.0,0.04,2,reviewed,nn,nn
+2014-11-14T21:40:02.330Z,41.8931,-119.6398,0.0,2.4,ml,4.0,241.36,0.494,0.1056,nn,nn00467960,2018-06-29T23:20:36.692Z,"42 km E of Fort Bidwell, California",earthquake,,0.0,0.03,2,reviewed,nn,nn
+2014-11-15T00:49:46.390Z,41.8917,-119.6326,0.4,2.4,ml,4.0,145.24,0.499,0.0955,nn,nn00467952,2018-06-29T23:20:40.999Z,"43 km E of Fort Bidwell, California",earthquake,,4.3,0.41,4,reviewed,nn,nn
+2014-11-15T03:45:57.410Z,32.1491667,-117.633,14.024,2.64,ml,11.0,300.0,0.6079,0.45,ci,ci37061039,2016-03-12T06:22:08.617Z,"60km WSW of Rosarito, B.C., MX",earthquake,1.98,31.61,0.176,23,reviewed,ci,ci
+2014-11-15T06:42:22.835Z,41.8957,-119.6199,0.0,2.9,ml,5.0,145.71,0.509,0.0757,nn,nn00467977,2015-03-20T01:02:24.629Z,"44 km E of Fort Bidwell, California",earthquake,4.7995,4.4438,0.28,5,reviewed,nn,nn
+2014-11-15T06:58:38.265Z,41.8807,-119.5583,0.0,2.6,ml,3.0,244.5,0.555,0.1331,nn,nn00467991,2018-06-29T23:20:41.505Z,"49 km E of Fort Bidwell, California",earthquake,,0.0,0.39,3,reviewed,nn,nn
+2014-11-15T07:18:48.479Z,41.8873,-119.642,0.0,3.2,ml,8.0,77.7,0.492,0.1391,nn,nn00467984,2018-06-29T23:20:41.273Z,"42 km E of Fort Bidwell, California",earthquake,,8.1,0.2,8,reviewed,nn,nn
+2014-11-15T07:37:54.430Z,32.072,-116.6956667,10.881,2.17,ml,19.0,154.0,0.2052,0.44,ci,ci37061103,2016-03-11T06:15:09.359Z,"19km N of El Sauzal, B.C., MX",earthquake,0.98,2.43,0.103,38,reviewed,ci,ci
+2014-11-15T08:41:57.183Z,41.8735,-119.6378,0.7,2.3,ml,3.0,320.6,0.496,0.0837,nn,nn00473141,2018-06-29T23:20:46.501Z,"42 km E of Fort Bidwell, California",earthquake,,5.9,0.41,3,reviewed,nn,nn
+2014-11-15T09:21:51.290Z,38.8208333,-122.825,0.231,2.04,md,59.0,26.0,0.008108,0.05,nc,nc72347021,2022-07-27T07:40:46.734Z,"8 km W of Cobb, California",earthquake,0.09,0.19,0.203,33,reviewed,nc,nc
+2014-11-15T10:25:54.915Z,41.9191,-119.6718,0.0,2.1,ml,5.0,143.23,0.47,0.2183,nn,nn00467995,2018-06-29T23:20:44.105Z,"40 km E of Fort Bidwell, California",earthquake,,0.0,0.39,5,reviewed,nn,nn
+2014-11-15T11:09:33.227Z,41.8511,-119.6113,0.0,2.2,ml,4.0,247.27,0.518,0.1346,nn,nn00468014,2018-06-29T23:20:42.251Z,"44 km E of Fort Bidwell, California",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-15T12:05:06.814Z,41.878,-119.6291,0.3,2.5,ml,4.0,153.17,0.502,0.0487,nn,nn00467998,2018-06-29T23:20:42.341Z,"43 km E of Fort Bidwell, California",earthquake,,4.8,0.1,2,reviewed,nn,nn
+2014-11-15T13:23:36.422Z,41.8994,-119.6261,1.3,3.0,ml,5.0,135.43,0.504,0.0996,nn,nn00468000,2018-06-29T23:20:42.550Z,"43 km E of Fort Bidwell, California",earthquake,,6.4,0.24,3,reviewed,nn,nn
+2014-11-15T13:33:38.835Z,41.8783,-119.6201,1.8,2.0,ml,4.0,243.66,0.509,0.1136,nn,nn00473149,2018-06-29T23:20:47.157Z,"44 km E of Fort Bidwell, California",earthquake,,4.2,0.45,4,reviewed,nn,nn
+2014-11-15T13:58:38.734Z,41.9241,-119.6444,0.3,3.8,ml,6.0,79.2,0.491,0.0973,nn,nn00468002,2022-06-21T03:54:04.403Z,"42 km E of Fort Bidwell, California",earthquake,,4.5,0.17,4,reviewed,nn,nn
+2014-11-15T14:20:56.977Z,41.8769,-119.6371,4.4,3.1,ml,6.0,133.85,0.497,0.1535,nn,nn00468004,2018-06-29T23:20:41.760Z,"42 km E of Fort Bidwell, California",earthquake,,5.1,0.23,4,reviewed,nn,nn
+2014-11-15T14:25:40.146Z,41.903,-119.6141,0.9,2.0,ml,3.0,231.54,0.513,0.0957,nn,nn00468005,2018-06-29T23:20:41.872Z,"44 km E of Fort Bidwell, California",earthquake,,6.7,0.0,1,reviewed,nn,nn
+2014-11-15T14:29:42.299Z,41.896,-119.6172,0.3,2.3,ml,4.0,166.18,0.511,0.0889,nn,nn00468009,2018-06-29T23:20:41.961Z,"44 km E of Fort Bidwell, California",earthquake,,5.0,0.11,2,reviewed,nn,nn
+2014-11-15T14:43:24.551Z,41.8982,-119.6112,0.0,2.0,ml,4.0,153.63,0.515,0.0447,nn,nn00468007,2018-06-29T23:20:42.444Z,"45 km E of Fort Bidwell, California",earthquake,,8.8,0.03,2,reviewed,nn,nn
+2014-11-15T15:02:16.315Z,41.8851,-119.6099,0.1,2.6,ml,4.0,146.28,0.516,0.1686,nn,nn00468013,2018-06-29T23:20:42.890Z,"45 km E of Fort Bidwell, California",earthquake,,8.5,0.01,2,reviewed,nn,nn
+2014-11-15T16:15:35.081Z,41.8792,-119.6487,0.9,2.5,ml,6.0,144.76,0.488,0.2153,nn,nn00468023,2018-06-29T23:20:43.119Z,"41 km E of Fort Bidwell, California",earthquake,,5.0,0.25,4,reviewed,nn,nn
+2014-11-15T16:21:32.926Z,41.909,-119.6465,0.6,2.4,ml,4.0,139.57,0.489,0.1838,nn,nn00468026,2018-06-29T23:20:42.994Z,"42 km E of Fort Bidwell, California",earthquake,,6.7,0.04,2,reviewed,nn,nn
+2014-11-15T17:23:54.380Z,40.4151667,-121.4753333,5.168,2.28,md,13.0,144.0,0.04414,0.04,nc,nc72347256,2017-02-05T04:34:44.900Z,"12 km NE of Mineral, California",earthquake,0.66,0.91,0.179,29,reviewed,nc,nc
+2014-11-15T18:15:57.890Z,41.9213,-119.6605,0.0,2.9,ml,6.0,126.19,0.479,0.203,nn,nn00468039,2022-07-27T07:42:41.677Z,"41 km E of Fort Bidwell, California",earthquake,,0.0,0.3,4,reviewed,nn,nn
+2014-11-15T19:46:36.535Z,37.2925,-114.8101,8.0,2.6,ml,11.0,97.29,0.223,0.1302,nn,nn00468046,2018-06-29T23:20:43.578Z,"32 km ESE of Alamo, Nevada",earthquake,,7.9,0.25,8,reviewed,nn,nn
+2014-11-15T19:48:58.077Z,41.9,-119.6502,1.4,2.0,ml,4.0,240.23,0.486,0.1958,nn,nn00468053,2018-06-29T23:20:43.708Z,"41 km E of Fort Bidwell, California",earthquake,,6.9,0.13,2,reviewed,nn,nn
+2014-11-15T20:51:18.498Z,41.9085,-119.6186,0.9,2.1,ml,3.0,200.52,0.51,0.0708,nn,nn00468056,2018-06-29T23:20:43.801Z,"44 km E of Fort Bidwell, California",earthquake,,6.8,0.14,2,reviewed,nn,nn
+2014-11-15T21:40:26.020Z,36.0523333,-120.6193333,4.614,2.11,md,71.0,74.0,0.02523,0.08,nc,nc72347351,2017-02-05T04:36:19.570Z,"23 km NW of Parkfield, California",earthquake,0.19,0.24,0.216,62,reviewed,nc,nc
+2014-11-15T23:32:27.584Z,41.8807,-119.6197,1.4,2.3,ml,3.0,320.36,0.509,0.0949,nn,nn00468069,2018-06-29T23:20:43.893Z,"44 km E of Fort Bidwell, California",earthquake,,5.1,0.16,2,reviewed,nn,nn
+2014-11-15T23:40:02.967Z,41.9138,-119.6294,0.0,3.1,ml,5.0,94.05,0.502,0.0531,nn,nn00468066,2018-06-29T23:20:43.994Z,"43 km E of Fort Bidwell, California",earthquake,,15.4,0.31,3,reviewed,nn,nn
+2014-11-16T04:02:30.239Z,41.8851,-119.6202,1.4,2.1,ml,5.0,219.48,0.509,0.1109,nn,nn00468115,2018-06-29T23:20:49.197Z,"44 km E of Fort Bidwell, California",earthquake,,3.7,0.39,5,reviewed,nn,nn
+2014-11-16T05:13:10.930Z,32.6383333,-115.8663333,9.013,2.18,ml,35.0,73.0,0.04807,0.34,ci,ci37061335,2022-07-27T07:44:36.851Z,"16km SE of Ocotillo, CA",earthquake,0.42,0.64,0.248,45,reviewed,ci,ci
+2014-11-16T08:38:57.720Z,37.6393333,-118.945,5.352,2.19,md,32.0,67.0,0.02523,0.04,nc,nc72347671,2018-06-29T23:20:48.938Z,"2 km ESE of Mammoth Lakes, California",earthquake,0.24,0.37,0.176,29,reviewed,nc,nc
+2014-11-16T10:09:52.067Z,41.9074,-119.6208,0.3,2.8,ml,6.0,128.95,0.508,0.0878,nn,nn00468133,2018-06-29T23:20:49.536Z,"44 km E of Fort Bidwell, California",earthquake,,3.6,0.52,4,reviewed,nn,nn
+2014-11-16T13:03:00.940Z,33.9141667,-118.1251667,12.411,2.29,ml,75.0,41.0,0.05341,0.28,ci,ci37061447,2022-07-27T07:47:49.982Z,"3km S of Downey, CA",earthquake,0.27,0.63,0.182,119,reviewed,ci,ci
+2014-11-16T13:39:03.200Z,38.527,-122.4505,10.636,2.42,md,89.0,58.0,0.1171,0.2,nc,nc72347881,2022-07-27T07:49:51.308Z,"1 km ESE of Deer Park, California",earthquake,0.21,0.4,0.132,72,reviewed,nc,nc
+2014-11-16T13:43:44.930Z,36.1126667,-117.362,-0.095,2.69,ml,26.0,81.0,0.1165,0.2,ci,ci37061471,2022-07-27T07:48:53.029Z,"39km N of Searles Valley, CA",earthquake,0.35,31.61,0.113,29,reviewed,ci,ci
+2014-11-16T13:48:58.340Z,36.118,-117.3626667,-0.055,2.23,ml,23.0,82.0,0.1186,0.24,ci,ci37061479,2016-03-11T18:59:29.298Z,"39km N of Searles Valley, CA",earthquake,0.49,1.02,0.077,17,reviewed,ci,ci
+2014-11-16T14:18:58.188Z,41.8903,-119.6313,1.8,2.3,ml,5.0,218.37,0.5,0.1199,nn,nn00468141,2018-06-29T23:20:49.705Z,"43 km E of Fort Bidwell, California",earthquake,,7.4,0.09,3,reviewed,nn,nn
+2014-11-16T16:36:14.840Z,41.9156,-119.6378,0.0,2.2,ml,6.0,120.25,0.495,0.1289,nn,nn00468139,2018-06-29T23:20:49.874Z,"43 km E of Fort Bidwell, California",earthquake,,3.5,0.22,4,reviewed,nn,nn
+2014-11-16T17:35:55.384Z,41.9023,-119.6484,0.0,2.2,ml,6.0,124.91,0.487,0.1491,nn,nn00468145,2018-06-29T23:20:49.968Z,"42 km E of Fort Bidwell, California",earthquake,,4.9,0.23,5,reviewed,nn,nn
+2014-11-16T18:31:45.970Z,41.9482,-119.6805,4.7,2.7,ml,5.0,142.44,0.466,0.1124,nn,nn00468146,2022-07-27T07:51:47.209Z,"40 km ENE of Fort Bidwell, California",earthquake,,7.9,0.06,3,reviewed,nn,nn
+2014-11-16T20:00:27.725Z,41.9058,-119.6324,0.7,2.3,ml,3.0,318.1,0.499,0.0436,nn,nn00468162,2018-06-29T23:20:50.320Z,"43 km E of Fort Bidwell, California",earthquake,,4.9,0.18,2,reviewed,nn,nn
+2014-11-16T20:03:14.490Z,40.8651667,-123.4658333,23.986,2.07,md,24.0,61.0,0.2027,0.09,nc,nc72348066,2017-02-05T04:48:13.450Z,"5 km ESE of Trinity Village, California",earthquake,0.26,1.21,0.15,24,reviewed,nc,nc
+2014-11-16T20:41:52.110Z,35.9993333,-120.5616667,3.693,2.03,md,61.0,56.0,0.02162,0.08,nc,nc72348081,2017-02-05T04:48:38.720Z,"16 km NW of Parkfield, California",earthquake,0.17,0.2,0.275,44,reviewed,nc,nc
+2014-11-16T21:54:16.900Z,38.8288333,-122.7766667,0.337,2.51,md,80.0,21.0,0.005405,0.05,nc,nc72348121,2017-02-05T04:49:32.240Z,"4 km W of Cobb, California",earthquake,0.08,0.11,0.224,65,reviewed,nc,nc
+2014-11-17T02:47:53.777Z,41.7885,-119.5491,0.0,2.1,ml,4.0,235.66,0.573,0.1158,nn,nn00468192,2018-06-29T23:20:52.904Z,"50 km E of Fort Bidwell, California",earthquake,,0.0,0.43,3,reviewed,nn,nn
+2014-11-17T04:13:43.619Z,41.8694,-119.6294,1.3,2.2,ml,5.0,124.3,0.503,0.0522,nn,nn00468194,2018-06-29T23:20:53.065Z,"43 km E of Fort Bidwell, California",earthquake,,2.8,0.29,5,reviewed,nn,nn
+2014-11-17T07:01:54.899Z,41.9076,-119.639,2.1,2.4,ml,5.0,127.99,0.494,0.0423,nn,nn00468218,2018-06-29T23:20:53.408Z,"42 km E of Fort Bidwell, California",earthquake,,4.5,0.41,5,reviewed,nn,nn
+2014-11-17T07:15:10.634Z,41.8984,-119.6482,0.8,2.0,ml,4.0,144.5,0.487,0.1214,nn,nn00468219,2018-06-29T23:20:53.501Z,"41 km E of Fort Bidwell, California",earthquake,,5.1,0.29,4,reviewed,nn,nn
+2014-11-17T08:16:13.500Z,41.9278,-119.6276,1.6,4.0,ml,8.0,79.41,0.503,0.198,nn,nn00468207,2022-09-24T00:32:31.239Z,"44 km E of Fort Bidwell, California",earthquake,,2.8,0.29,6,reviewed,nn,nn
+2014-11-17T09:46:05.084Z,41.9102,-119.6256,0.0,2.1,ml,4.0,215.23,0.504,0.038,nn,nn00468224,2018-06-29T23:20:53.769Z,"43 km E of Fort Bidwell, California",earthquake,,3.7,0.37,4,reviewed,nn,nn
+2014-11-17T14:22:56.286Z,41.8772,-119.624,1.8,2.1,ml,5.0,220.68,0.506,0.12,nn,nn00468244,2018-06-29T23:20:54.363Z,"43 km E of Fort Bidwell, California",earthquake,,5.1,0.15,3,reviewed,nn,nn
+2014-11-17T14:57:52.710Z,32.2136667,-115.2383333,22.634,2.85,ml,17.0,193.0,0.1638,0.3,ci,ci37061799,2022-07-27T07:57:38.392Z,"7km WSW of Alberto Oviedo Mota, B.C., MX",earthquake,0.86,2.11,0.188,24,reviewed,ci,ci
+2014-11-17T15:14:56.466Z,41.9112,-119.6502,1.0,2.3,ml,4.0,214.36,0.486,0.1292,nn,nn00468252,2018-06-29T23:20:54.450Z,"42 km W of Fort Bidwell, CA",earthquake,,8.5,0.08,3,reviewed,nn,nn
+2014-11-17T15:57:31.810Z,38.8175,-122.806,3.109,2.02,md,60.0,26.0,0.006306,0.03,nc,nc72348681,2017-02-05T04:57:58.600Z,"7 km W of Cobb, California",earthquake,0.13,0.19,0.149,31,reviewed,nc,nc
+2014-11-17T17:08:12.820Z,39.8638333,-120.4866667,11.093,2.43,md,22.0,61.0,0.03333,0.06,nc,nc72348741,2018-06-29T23:20:54.559Z,"1 km SW of Lake Davis, CA",earthquake,0.25,0.42,0.117,35,reviewed,nc,nc
+2014-11-17T18:32:44.400Z,41.7203,-124.3633,34.3,2.3,Md,,327.6,0.76356799,0.16,uw,uw60918697,2014-11-17T20:01:20.335Z,"14 km WSW of Crescent City, California",earthquake,13.0,1.8,0.0,5,reviewed,uw,uw
+2014-11-17T18:59:57.820Z,33.7771667,-116.0056667,1.701,2.19,ml,50.0,41.0,0.1224,0.18,ci,ci37061903,2016-03-11T21:04:26.326Z,"19km NE of Coachella, CA",earthquake,0.21,0.82,0.164,64,reviewed,ci,ci
+2014-11-17T20:20:29.490Z,37.9798333,-122.0528333,16.821,2.76,md,90.0,41.0,0.05495,0.11,nc,nc72348841,2022-07-27T07:58:38.916Z,"1 km W of Concord, California",earthquake,0.18,0.23,0.17,145,reviewed,nc,nc
+2014-11-17T22:11:37.913Z,41.9206,-119.6346,1.1,2.0,ml,5.0,121.56,0.498,0.0375,nn,nn00468354,2018-06-29T23:20:55.167Z,"43 km E of Fort Bidwell, California",earthquake,,4.2,0.38,5,reviewed,nn,nn
+2014-11-17T23:04:58.219Z,41.9238,-119.6281,0.0,3.5,ml,8.0,127.28,0.503,0.0816,nn,nn00468331,2022-06-21T03:55:37.529Z,"43 km E of Fort Bidwell, California",earthquake,,0.0,0.14,7,reviewed,nn,nn
+2014-11-17T23:23:51.041Z,41.9067,-119.6319,0.9,2.3,ml,5.0,120.95,0.5,0.0979,nn,nn00468349,2018-06-29T23:20:55.054Z,"43 km E of Fort Bidwell, California",earthquake,,4.1,0.49,5,reviewed,nn,nn
+2014-11-18T00:04:44.720Z,32.3891667,-115.2743333,0.985,2.03,ml,15.0,120.0,0.03985,0.46,ci,ci37061999,2016-03-11T09:50:29.749Z,"8km WNW of Delta, B.C., MX",earthquake,0.84,2.18,0.235,17,reviewed,ci,ci
+2014-11-18T01:01:09.600Z,40.2945,-124.857,10.541,2.53,md,15.0,310.0,0.436,0.17,nc,nc72349021,2017-02-05T05:02:44.613Z,"59 km WSW of Ferndale, California",earthquake,1.11,0.54,0.209,35,reviewed,nc,nc
+2014-11-18T02:42:03.347Z,41.8837,-119.6346,7.2,2.2,ml,4.0,219.37,0.498,0.1114,nn,nn00468387,2018-06-29T23:21:01.146Z,"42 km E of Fort Bidwell, California",earthquake,,20.8,0.35,4,reviewed,nn,nn
+2014-11-18T04:18:44.060Z,33.7788333,-116.0078333,1.3,2.85,ml,61.0,41.0,0.1242,0.21,ci,ci37062063,2022-07-27T08:00:31.940Z,"19km NE of Coachella, CA",earthquake,0.23,0.63,0.15,110,reviewed,ci,ci
+2014-11-18T05:23:35.590Z,38.9673333,-123.1545,2.912,2.04,md,37.0,43.0,0.03964,0.07,nc,nc72349121,2022-07-27T08:01:30.808Z,"3 km W of Hopland, California",earthquake,0.17,0.53,0.185,32,reviewed,nc,nc
+2014-11-18T06:44:00.120Z,40.2688333,-121.2421667,-1.994,2.12,md,17.0,137.0,0.1883,0.09,nc,nc72349161,2017-02-05T05:05:27.267Z,"4 km SSW of Chester, California",earthquake,0.41,1.95,0.19,18,reviewed,nc,nc
+2014-11-18T13:12:07.980Z,41.8537,-119.6082,10.4,2.3,ml,4.0,224.79,0.52,0.1414,nn,nn00468398,2018-06-29T23:21:01.991Z,"45 km E of Fort Bidwell, California",earthquake,,21.4,0.49,4,reviewed,nn,nn
+2014-11-18T13:48:11.924Z,41.8771,-119.6425,3.5,2.1,ml,4.0,220.26,0.492,0.1127,nn,nn00468499,2018-06-29T23:21:02.085Z,"42 km E of Fort Bidwell, California",earthquake,,15.5,0.38,4,reviewed,nn,nn
+2014-11-18T16:26:25.230Z,40.137,-123.8308333,21.009,2.0,md,20.0,79.0,0.1009,0.1,nc,nc72349376,2017-02-05T05:08:24.074Z,"1 km NNW of Redway, California",earthquake,0.3,0.43,0.091,16,reviewed,nc,nc
+2014-11-18T19:15:05.160Z,37.8016667,-122.5951667,9.966,2.06,md,53.0,92.0,0.08919,0.04,nc,nc72349436,2022-07-27T08:04:28.222Z,"6 km S of Muir Beach, California",earthquake,0.18,0.36,0.206,46,reviewed,nc,nc
+2014-11-18T19:33:36.970Z,36.1153333,-117.3638333,0.472,2.93,ml,28.0,47.0,0.1164,0.15,ci,ci37062191,2022-07-27T08:05:23.295Z,"39km N of Searles Valley, CA",earthquake,0.25,0.66,0.114,111,reviewed,ci,ci
+2014-11-18T21:47:08.881Z,41.9033,-119.6799,0.5,2.5,ml,4.0,143.13,0.464,0.1104,nn,nn00468480,2018-06-29T23:21:02.374Z,"39 km E of Fort Bidwell, California",earthquake,,4.0,0.38,4,reviewed,nn,nn
+2014-11-19T03:40:07.290Z,35.335,-118.6663333,1.091,2.01,ml,38.0,49.0,0.1053,0.19,ci,ci37062327,2022-07-27T08:07:24.587Z,"20km NE of Arvin, CA",earthquake,0.24,0.71,0.197,31,reviewed,ci,ci
+2014-11-19T07:02:18.380Z,35.9773333,-119.7565,9.87,2.01,md,70.0,64.0,0.1991,0.17,nc,nc72349681,2017-02-05T05:12:29.440Z,"18 km E of Kettleman City, California",earthquake,0.33,0.75,0.152,43,reviewed,nc,nc
+2014-11-19T07:31:03.370Z,41.8649,-119.6345,7.5,2.3,ml,4.0,130.42,0.149,0.1268,nn,nn00468520,2018-06-29T23:21:05.883Z,"42 km E of Fort Bidwell, California",earthquake,,4.2,0.22,3,reviewed,nn,nn
+2014-11-19T07:32:20.061Z,41.8785,-119.6372,8.8,2.9,ml,4.0,126.56,0.139,0.1182,nn,nn00468521,2018-06-29T23:21:05.988Z,"42 km E of Fort Bidwell, California",earthquake,,5.1,0.21,3,reviewed,nn,nn
+2014-11-19T20:00:37.110Z,36.5803333,-121.1766667,5.657,2.35,md,64.0,35.0,0.01171,0.06,nc,nc72349961,2017-02-05T05:16:10.710Z,"21 km NE of Soledad, California",earthquake,0.1,0.26,0.212,70,reviewed,nc,nc
+2014-11-19T21:33:11.580Z,37.446,-118.3551667,4.694,2.05,md,32.0,140.0,0.06126,0.07,nc,nc72350001,2022-07-27T08:12:14.291Z,"8 km NE of Dixon Lane-Meadow Creek, California",earthquake,0.21,0.59,0.19,24,reviewed,nc,nc
+2014-11-19T22:20:23.320Z,36.5786667,-121.1771667,5.297,2.37,md,69.0,35.0,0.01081,0.06,nc,nc72350016,2017-02-05T05:17:21.880Z,"21 km NE of Soledad, California",earthquake,0.1,0.27,0.209,72,reviewed,nc,nc
+2014-11-19T23:04:00.351Z,41.9106,-119.6594,6.3,2.3,ml,5.0,119.49,0.109,0.223,nn,nn00468615,2018-06-29T23:21:06.838Z,"41 km E of Fort Bidwell, California",earthquake,,3.4,0.24,4,reviewed,nn,nn
+2014-11-20T06:21:27.650Z,36.8076667,-121.5303333,5.608,3.64,mw,76.0,24.0,0.04595,0.09,nc,nc72350151,2022-08-07T04:36:55.261Z,"4 km S of San Juan Bautista, California",earthquake,0.12,0.26,,5,reviewed,nc,nc
+2014-11-20T06:26:49.290Z,36.806,-121.5358333,6.23,4.23,mw,143.0,22.0,0.03694,0.15,nc,nc72350156,2022-08-07T04:37:49.431Z,"4 km S of San Juan Bautista, California",earthquake,0.1,0.22,,6,reviewed,nc,nc
+2014-11-20T10:10:36.940Z,38.1701,-114.9534,0.0,2.2,ml,6.0,100.19,0.528,0.4502,nn,nn00468681,2018-06-29T23:21:08.261Z,"51 km WNW of Pioche, Nevada",earthquake,,0.0,0.0,1,reviewed,nn,nn
+2014-11-20T11:00:45.880Z,36.7986667,-121.5141667,4.866,2.94,md,69.0,29.0,0.05315,0.08,nc,nc72350226,2022-07-27T08:15:06.507Z,"5 km SSE of San Juan Bautista, California",earthquake,0.12,0.27,0.175,178,reviewed,nc,nc
+2014-11-20T11:46:32.790Z,37.9835,-122.0536667,17.081,2.63,md,83.0,32.0,0.05225,0.11,nc,nc72350241,2022-07-27T08:16:02.985Z,"1 km E of Pacheco, California",earthquake,0.16,0.22,0.149,104,reviewed,nc,nc
+2014-11-20T11:48:11.980Z,36.7991667,-121.5168333,4.837,2.05,md,51.0,37.0,0.04685,0.07,nc,nc72350246,2017-02-05T05:22:28.950Z,"5 km SSE of San Juan Bautista, California",earthquake,0.14,0.26,0.15,52,reviewed,nc,nc
+2014-11-20T12:23:03.337Z,41.855,-119.6347,7.8,2.2,ml,4.0,224.05,0.155,0.138,nn,nn00468694,2018-06-29T23:21:12.225Z,"42 km E of Fort Bidwell, California",earthquake,,4.7,0.38,3,reviewed,nn,nn
+2014-11-20T13:59:48.489Z,41.8653,-119.6389,7.2,2.2,ml,5.0,222.28,0.146,0.1206,nn,nn00468703,2018-06-29T23:21:10.619Z,"42 km E of Fort Bidwell, California",earthquake,,4.6,0.44,4,reviewed,nn,nn
+2014-11-20T15:08:23.540Z,32.6396667,-115.763,10.527,2.06,ml,22.0,113.0,0.03236,0.23,ci,ci37062871,2016-03-12T02:38:01.787Z,"18km WNW of Progreso, B.C., MX",earthquake,0.41,0.66,0.171,32,reviewed,ci,ci
+2014-11-20T18:04:32.182Z,41.884,-119.6535,3.5,2.9,ml,5.0,121.03,0.126,0.1476,nn,nn00468718,2018-06-29T23:21:10.819Z,"41 km E of Fort Bidwell, California",earthquake,,5.7,0.32,4,reviewed,nn,nn
+2014-11-20T19:03:02.620Z,38.8328333,-122.8068333,2.004,2.1,md,49.0,26.0,0.00991,0.05,nc,nc72350346,2017-02-05T05:24:27.400Z,"7 km W of Cobb, California",earthquake,0.14,0.24,0.167,21,reviewed,nc,nc
+2014-11-20T20:47:13.960Z,36.5551667,-121.9211667,12.005,2.17,md,46.0,186.0,0.04414,0.08,nc,nc72350391,2022-07-27T08:18:11.265Z,"0 km E of Carmel-by-the-Sea, California",earthquake,0.26,0.22,0.115,52,reviewed,nc,nc
+2014-11-20T21:51:51.600Z,40.3685,-124.4463333,20.151,2.65,md,16.0,264.0,0.1324,0.09,nc,nc72350411,2022-07-27T08:19:11.289Z,"27 km SW of Ferndale, California",earthquake,1.33,0.4,0.169,34,reviewed,nc,nc
+2014-11-20T22:31:03.376Z,41.8995,-119.6303,9.3,3.2,ml,5.0,77.94,0.133,0.1305,nn,nn00468748,2022-06-21T03:56:03.907Z,"43 km E of Fort Bidwell, California",earthquake,,3.9,0.28,4,reviewed,nn,nn
+2014-11-20T22:33:00.833Z,41.8689,-119.6358,4.3,2.2,ml,5.0,221.76,0.146,0.1924,nn,nn00471155,2018-06-29T23:21:11.613Z,"42 km E of Fort Bidwell, California",earthquake,,9.5,0.36,4,reviewed,nn,nn
+2014-11-20T22:33:38.779Z,41.8709,-119.6245,6.8,2.5,ml,5.0,130.65,0.151,0.171,nn,nn00468754,2018-06-29T23:21:11.715Z,"43 km E of Fort Bidwell, California",earthquake,,5.7,0.45,4,reviewed,nn,nn
+2014-11-21T01:47:19.166Z,41.8603,-119.6378,7.6,2.1,ml,4.0,223.12,0.15,0.1203,nn,nn00468784,2018-06-29T23:21:18.951Z,"42 km E of Fort Bidwell, California",earthquake,,5.2,0.22,3,reviewed,nn,nn
+2014-11-21T03:41:27.090Z,36.1416667,-118.0553333,-0.473,2.32,ml,31.0,80.0,0.1641,0.14,ci,ci37062999,2022-07-27T08:20:07.383Z,"14km NW of Coso Junction, CA",earthquake,0.28,31.61,0.148,24,reviewed,ci,ci
+2014-11-21T10:12:28.972Z,41.8898,-119.6232,8.2,3.0,ml,5.0,122.18,0.142,0.1555,nn,nn00468795,2018-06-29T23:21:19.379Z,"43 km E of Fort Bidwell, California",earthquake,,4.8,0.35,4,reviewed,nn,nn
+2014-11-21T12:52:04.082Z,41.891,-119.6301,7.6,2.0,ml,5.0,218.27,0.137,0.1988,nn,nn00468819,2018-06-29T23:21:12.901Z,"43 km E of Fort Bidwell, California",earthquake,,4.5,0.0,1,reviewed,nn,nn
+2014-11-21T12:53:28.660Z,33.9556667,-116.789,10.727,2.0,ml,78.0,30.0,0.04201,0.14,ci,ci37063087,2016-03-11T08:02:28.396Z,"4km N of Cabazon, CA",earthquake,0.15,0.45,0.153,78,reviewed,ci,ci
+2014-11-21T12:53:51.981Z,41.8845,-119.6255,7.3,2.5,ml,5.0,123.8,0.143,0.1737,nn,nn00468807,2018-06-29T23:21:16.571Z,"43 km E of Fort Bidwell, California",earthquake,,4.2,0.45,4,reviewed,nn,nn
+2014-11-21T15:12:40.850Z,41.8964,-119.6399,10.1,2.8,ml,5.0,122.48,0.128,0.1417,nn,nn00468820,2018-06-29T23:21:17.104Z,"42 km E of Fort Bidwell, California",earthquake,,3.0,0.29,4,reviewed,nn,nn
+2014-11-21T15:17:21.530Z,36.812,-121.5333333,5.051,2.44,md,68.0,27.0,0.03604,0.08,nc,nc72350866,2022-07-27T08:23:12.517Z,"3 km S of San Juan Bautista, California",earthquake,0.1,0.21,0.18,110,reviewed,nc,nc
+2014-11-21T15:43:29.620Z,34.2728333,-117.0158333,7.243,2.27,ml,82.0,23.0,0.07944,0.16,ci,ci37063151,2016-03-11T21:04:45.867Z,"10km WNW of Big Bear Lake, CA",earthquake,0.16,0.41,0.137,93,reviewed,ci,ci
+2014-11-21T15:49:41.550Z,39.9711667,-120.7353333,12.194,3.16,ml,29.0,79.0,0.136,0.19,nc,nc72350901,2022-08-07T04:44:16.229Z,"7 km N of Greenhorn, California",earthquake,0.35,0.77,0.147,29,reviewed,nc,nc
+2014-11-21T16:03:52.310Z,35.9505,-117.726,0.527,2.38,ml,27.0,43.0,0.06141,0.19,ci,ci37063159,2016-03-11T15:14:47.613Z,"16km E of Little Lake, CA",earthquake,0.37,31.61,0.097,27,reviewed,ci,ci
+2014-11-21T16:37:28.390Z,37.6625,-118.8798333,3.44,2.39,md,45.0,50.0,0.02162,0.06,nc,nc72350956,2018-06-29T23:21:13.303Z,"8 km E of Mammoth Lakes, California",earthquake,0.19,0.26,0.2,47,reviewed,nc,nc
+2014-11-21T16:42:27.404Z,41.905,-119.6298,8.6,2.6,ml,5.0,128.61,0.131,0.2085,nn,nn00468838,2018-06-29T23:21:13.180Z,"43 km E of Fort Bidwell, California",earthquake,,6.1,0.25,3,reviewed,nn,nn
+2014-11-21T16:57:54.650Z,34.2661667,-117.468,11.618,2.0,ml,54.0,22.0,0.03639,0.18,ci,ci37063215,2016-03-11T04:26:01.954Z,"3km ENE of Lytle Creek, CA",earthquake,0.22,0.41,0.15,73,reviewed,ci,ci
+2014-11-21T17:20:27.763Z,41.8518,-119.6229,11.4,4.0,ml,6.0,75.58,0.164,0.1556,nn,nn00468854,2022-06-21T03:56:38.083Z,"43 km E of Fort Bidwell, California",earthquake,,2.8,0.53,4,reviewed,nn,nn
+2014-11-21T17:37:32.086Z,41.8667,-119.6372,8.2,2.1,ml,5.0,130.19,0.146,0.1482,nn,nn00468859,2018-06-29T23:21:16.893Z,"42 km E of Fort Bidwell, California",earthquake,,6.5,0.54,4,reviewed,nn,nn
+2014-11-21T17:56:27.668Z,41.8712,-119.6242,7.4,2.7,ml,5.0,124.49,0.151,0.1248,nn,nn00468862,2018-06-29T23:21:17.226Z,"43 km E of Fort Bidwell, California",earthquake,,4.6,0.35,4,reviewed,nn,nn
+2014-11-21T18:33:15.020Z,38.7913333,-122.7906667,0.61,2.27,md,72.0,22.0,0.002703,0.05,nc,nc72351131,2017-02-05T05:38:04.290Z,"6 km WSW of Cobb, California",earthquake,0.09,0.17,0.225,47,reviewed,nc,nc
+2014-11-21T19:22:44.030Z,37.6628333,-118.8791667,3.09,2.59,md,42.0,47.0,0.02252,0.06,nc,nc72351151,2018-06-29T23:21:13.458Z,"8 km E of Mammoth Lakes, California",earthquake,0.21,0.28,0.216,44,reviewed,nc,nc
+2014-11-21T19:52:18.340Z,37.6625,-118.8778333,3.24,2.58,md,41.0,47.0,0.02342,0.06,nc,nc72351211,2018-06-29T23:21:13.616Z,"8 km E of Mammoth Lakes, California",earthquake,0.19,0.28,0.195,52,reviewed,nc,nc
+2014-11-21T19:56:51.000Z,37.6625,-118.8778333,3.17,2.26,md,37.0,54.0,0.02342,0.05,nc,nc72351221,2017-02-05T05:40:00.020Z,"8 km E of Mammoth Lakes, California",earthquake,0.18,0.29,0.18,38,reviewed,nc,nc
+2014-11-21T22:52:09.340Z,37.664,-118.8748333,3.498,2.16,md,39.0,43.0,0.02613,0.05,nc,nc72351501,2021-07-13T22:15:12.242Z,"8 km ENE of Mammoth Lakes, California",earthquake,0.16,0.25,0.186,36,reviewed,nc,nc
+2014-11-22T01:05:39.162Z,41.9068,-119.6326,8.4,2.8,ml,5.0,78.31,0.128,0.1723,nn,nn00468956,2018-06-29T23:21:24.239Z,"43 km E of Fort Bidwell, California",earthquake,,5.2,0.35,4,reviewed,nn,nn
+2014-11-22T01:14:45.740Z,32.0585,-116.2361667,6.443,2.4,ml,14.0,204.0,0.2505,0.29,ci,ci37063351,2016-03-12T04:31:31.763Z,"42km ENE of Ensenada, B.C., MX",earthquake,0.72,2.33,0.16,28,reviewed,ci,ci
+2014-11-22T01:28:11.252Z,41.8309,-119.6202,1.4,2.3,ml,5.0,228.16,0.18,0.2835,nn,nn00471041,2021-07-13T22:16:09.729Z,"44 km E of Fort Bidwell, California",earthquake,,3.7,0.34,4,reviewed,nn,nn
+2014-11-22T01:41:27.685Z,41.8733,-119.626,7.8,2.7,ml,5.0,221.27,0.149,0.1162,nn,nn00468970,2018-06-29T23:21:21.372Z,"43 km E of Fort Bidwell, California",earthquake,,4.5,0.29,4,reviewed,nn,nn
+2014-11-22T02:40:22.366Z,41.8876,-119.6282,6.8,3.3,ml,5.0,77.34,0.14,0.1468,nn,nn00468980,2018-06-29T23:21:24.353Z,"43 km E of Fort Bidwell, California",earthquake,,6.8,0.3,4,reviewed,nn,nn
+2014-11-22T04:25:06.730Z,41.8865,-119.624,6.8,2.4,ml,5.0,122.31,0.143,0.1621,nn,nn00468997,2018-06-29T23:21:21.758Z,"43 km E of Fort Bidwell, California",earthquake,,6.4,0.27,4,reviewed,nn,nn
+2014-11-22T06:41:11.625Z,41.894,-119.6147,8.2,3.5,ml,5.0,77.67,0.146,0.1561,nn,nn00469018,2018-06-29T23:21:24.479Z,"44 km E of Fort Bidwell, California",earthquake,,5.1,0.43,4,reviewed,nn,nn
+2014-11-22T07:21:51.730Z,38.904,-116.217,0.0,2.6,ml,6.0,105.67,0.743,0.6251,nn,nn00469023,2018-06-29T23:21:20.031Z,"71 km SSW of Eureka, Nevada",earthquake,,0.0,0.46,4,reviewed,nn,nn
+2014-11-22T09:31:55.290Z,40.3031667,-124.561,17.591,2.53,md,20.0,261.0,0.2126,0.09,nc,nc72351801,2017-02-05T05:51:56.010Z,"39 km SW of Ferndale, California",earthquake,1.07,0.38,0.087,14,reviewed,nc,nc
+2014-11-22T10:12:38.558Z,41.8539,-119.6566,7.8,2.6,ml,5.0,122.27,0.144,0.0863,nn,nn00469027,2018-06-29T23:21:21.962Z,"41 km E of Fort Bidwell, California",earthquake,,4.3,0.43,4,reviewed,nn,nn
+2014-11-22T11:09:07.540Z,37.1813333,-119.7565,19.497,2.05,md,20.0,72.0,0.1279,0.12,nc,nc72351846,2017-02-05T05:52:36.560Z,"1 km SE of Yosemite Lakes, California",earthquake,0.38,0.43,0.161,23,reviewed,nc,nc
+2014-11-22T13:53:54.670Z,37.6288333,-118.875,6.532,2.41,md,37.0,74.0,0.01351,0.03,nc,nc72351916,2018-06-29T23:21:20.160Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.24,0.3,0.249,43,reviewed,nc,nc
+2014-11-22T21:03:35.850Z,37.3973333,-121.7451667,9.591,2.57,md,100.0,33.0,0.03063,0.05,nc,nc72352116,2022-07-27T07:41:47.837Z,"6 km ENE of East Foothills, California",earthquake,0.08,0.2,0.138,125,reviewed,nc,nc
+2014-11-22T21:43:02.360Z,37.3628333,-118.367,8.934,2.06,md,26.0,107.0,0.07027,0.06,nc,nc72352136,2018-06-29T23:21:21.164Z,California-Nevada border region,earthquake,0.24,0.55,0.148,25,reviewed,nc,nc
+2014-11-22T22:16:58.725Z,41.8854,-119.6178,8.5,2.1,ml,5.0,242.79,0.148,0.1619,nn,nn00469111,2018-06-29T23:21:22.643Z,"44 km E of Fort Bidwell, California",earthquake,,5.4,0.37,4,reviewed,nn,nn
+2014-11-22T23:26:32.070Z,35.9488333,-117.7318333,-0.613,2.06,ml,24.0,42.0,0.0661,0.18,ci,ci37063567,2016-03-11T18:59:55.550Z,"16km E of Little Lake, CA",earthquake,0.31,0.58,0.1,18,reviewed,ci,ci
+2014-11-22T23:49:45.580Z,34.0931667,-117.3005,16.234,2.33,ml,80.0,35.0,0.01359,0.15,ci,ci37063575,2022-07-27T08:28:12.615Z,"2km NNE of Colton, CA",earthquake,0.19,0.38,0.175,102,reviewed,ci,ci
+2014-11-23T03:33:43.678Z,37.1502,-114.8498,0.0,2.2,ml,5.0,105.25,0.302,0.1072,nn,nn00469131,2018-06-29T23:21:25.218Z,"36 km SE of Alamo, Nevada",earthquake,,0.0,0.26,2,reviewed,nn,nn
+2014-11-23T05:23:55.880Z,37.2856667,-117.9588333,9.663,2.04,md,28.0,320.0,0.2667,0.06,nc,nc72352421,2018-06-29T23:21:25.352Z,"32 km ENE of Big Pine, California",earthquake,5.98,0.8,0.16,26,reviewed,nc,nc
+2014-11-23T06:09:24.262Z,41.9015,-119.6353,7.8,3.0,ml,5.0,128.51,0.129,0.1021,nn,nn00469138,2018-06-29T23:21:28.615Z,"43 km E of Fort Bidwell, California",earthquake,,4.2,0.41,4,reviewed,nn,nn
+2014-11-23T08:39:33.080Z,38.8125,-122.7918333,2.993,2.03,md,69.0,26.0,0.005405,0.05,nc,nc72352506,2017-02-05T06:02:47.350Z,"6 km W of Cobb, California",earthquake,0.12,0.19,0.145,34,reviewed,nc,nc
+2014-11-23T17:44:38.090Z,36.0118333,-120.5725,3.946,2.58,md,81.0,56.0,0.02883,0.05,nc,nc72352656,2017-02-05T06:04:36.850Z,"17 km NW of Parkfield, California",earthquake,0.11,0.15,0.168,79,reviewed,nc,nc
+2014-11-23T18:06:06.240Z,36.0136667,-120.5736667,3.343,2.17,md,67.0,56.0,0.03063,0.07,nc,nc72352661,2022-07-27T08:32:02.703Z,"17 km NW of Parkfield, California",earthquake,0.14,0.21,0.178,54,reviewed,nc,nc
+2014-11-23T19:15:26.381Z,37.3927,-115.2193,14.8,2.0,ml,9.0,90.83,0.134,0.042,nn,nn00469164,2018-06-29T23:21:26.103Z,"5 km WNW of Alamo, Nevada",earthquake,,2.7,0.29,6,reviewed,nn,nn
+2014-11-23T21:59:40.600Z,41.8765,-119.6456,8.8,3.0,ml,5.0,123.13,0.135,0.115,nn,nn00469176,2018-06-29T23:21:28.416Z,"42 km E of Fort Bidwell, California",earthquake,,3.7,0.31,4,reviewed,nn,nn
+2014-11-24T00:47:21.530Z,38.4216667,-122.7073333,6.559,2.76,md,98.0,46.0,0.01532,0.08,nc,nc72352776,2022-07-27T08:33:46.345Z,"1 km E of Roseland, California",earthquake,0.11,0.14,0.158,92,reviewed,nc,nc
+2014-11-24T06:18:44.870Z,37.42,-122.2278333,3.54,2.23,md,69.0,62.0,0.01802,0.06,nc,nc72352926,2022-07-27T08:34:42.866Z,"2 km ESE of Woodside, California",earthquake,0.08,0.16,0.167,68,reviewed,nc,nc
+2014-11-24T10:41:50.020Z,37.6266667,-118.8728333,6.922,2.21,md,36.0,75.0,0.01081,0.03,nc,nc72353231,2017-02-05T06:17:13.790Z,California-Nevada border region,earthquake,0.25,0.28,0.224,33,reviewed,nc,nc
+2014-11-24T10:44:38.390Z,37.6261667,-118.8731667,6.692,2.29,md,36.0,75.0,0.01081,0.05,nc,nc72353251,2017-02-05T06:17:38.650Z,"9 km ESE of Mammoth Lakes, California",earthquake,0.21,0.29,0.411,23,reviewed,nc,nc
+2014-11-24T10:44:49.600Z,37.6248333,-118.8755,6.582,2.7,md,27.0,88.0,0.01171,0.03,nc,nc72353256,2017-02-05T06:17:47.660Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.24,0.26,0.16,32,reviewed,nc,nc
+2014-11-24T11:33:47.510Z,37.6286667,-118.8746667,6.672,2.51,md,36.0,74.0,0.01351,0.04,nc,nc72353366,2018-06-29T23:21:29.793Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.21,0.29,0.241,50,reviewed,nc,nc
+2014-11-24T14:10:04.740Z,37.6285,-118.8748333,6.872,2.03,md,34.0,74.0,0.01351,0.04,nc,nc72353601,2022-07-27T08:36:33.714Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.21,0.3,0.272,33,reviewed,nc,nc
+2014-11-24T16:50:22.210Z,37.6313333,-118.8728333,6.822,2.55,md,47.0,74.0,0.01441,0.03,nc,nc72353836,2018-06-29T23:21:29.398Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.18,0.24,0.211,55,reviewed,nc,nc
+2014-11-24T20:15:33.530Z,36.1178333,-117.365,1.288,2.6,ml,34.0,68.0,0.1169,0.17,ci,ci37063943,2018-06-29T23:21:30.204Z,"39km N of Searles Valley, CA",earthquake,0.27,1.0,0.103,25,reviewed,ci,ci
+2014-11-24T20:50:50.150Z,37.6306667,-118.8733333,6.902,2.03,md,45.0,74.0,0.01441,0.03,nc,nc72354101,2018-06-29T23:21:30.455Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.2,0.26,0.294,46,reviewed,nc,nc
+2014-11-25T01:04:54.440Z,36.7278333,-121.3915,6.65,2.11,md,63.0,35.0,0.02703,0.07,nc,nc72354361,2017-02-05T06:38:07.690Z,"9 km SW of Tres Pinos, California",earthquake,0.12,0.26,0.191,75,reviewed,nc,nc
+2014-11-25T02:29:20.660Z,36.964,-121.5991667,6.39,2.34,md,76.0,26.0,0.08198,0.08,nc,nc72354471,2022-07-27T08:41:21.145Z,"5 km SSW of Gilroy, California",earthquake,0.11,0.4,0.145,83,reviewed,nc,nc
+2014-11-25T03:11:29.078Z,41.8818,-119.6435,5.0,2.4,ml,5.0,121.6,0.134,0.1384,nn,nn00469398,2018-06-29T23:21:37.717Z,"42 km E of Fort Bidwell, California",earthquake,,8.7,0.29,4,reviewed,nn,nn
+2014-11-25T03:57:41.140Z,40.3158333,-124.7035,17.571,2.05,md,22.0,279.0,0.3198,0.19,nc,nc72354526,2017-02-05T06:45:03.227Z,"47 km SW of Ferndale, California",earthquake,0.86,0.56,0.145,11,reviewed,nc,nc
+2014-11-25T04:32:44.262Z,41.9278,-119.6464,12.7,3.4,ml,5.0,79.39,0.112,0.1489,nn,nn00469410,2018-06-29T23:21:38.804Z,"42 km E of Fort Bidwell, California",earthquake,,2.4,0.27,4,reviewed,nn,nn
+2014-11-25T04:32:44.700Z,41.8482,-119.6148,2.6,3.3,Ml,,183.6,0.51203971,0.41,uw,uw60923777,2014-12-03T23:25:12.804Z,"44 km E of Fort Bidwell, California",earthquake,1.6,4.2,0.3,27,reviewed,uw,uw
+2014-11-25T04:34:35.155Z,41.8954,-119.6281,9.0,2.8,ml,5.0,217.59,0.136,0.1711,nn,nn00469413,2018-06-29T23:21:38.696Z,"43 km E of Fort Bidwell, California",earthquake,,3.6,0.28,4,reviewed,nn,nn
+2014-11-25T07:31:37.450Z,37.3675,-121.7416667,2.548,2.05,md,87.0,33.0,0.02252,0.07,nc,nc72354696,2017-02-05T06:48:02.500Z,"6 km ESE of East Foothills, California",earthquake,0.08,0.17,0.211,99,reviewed,nc,nc
+2014-11-25T08:26:56.898Z,41.8762,-119.658,7.0,2.6,ml,5.0,220.07,0.128,0.1408,nn,nn00469461,2018-06-29T23:21:37.427Z,"40 km E of Fort Bidwell, California",earthquake,,5.4,0.37,4,reviewed,nn,nn
+2014-11-25T10:38:23.250Z,40.283,-124.3528333,21.48,2.45,md,20.0,229.0,0.06486,0.11,nc,nc72354921,2017-02-05T06:54:00.070Z,"30 km SW of Scotia, California",earthquake,0.66,0.31,0.167,40,reviewed,nc,nc
+2014-11-25T10:42:49.340Z,37.6305,-118.8733333,6.822,2.35,md,35.0,74.0,0.01441,0.04,nc,nc72354926,2022-07-27T08:43:11.905Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.21,0.29,0.284,43,reviewed,nc,nc
+2014-11-25T11:13:11.920Z,37.6316667,-118.876,6.392,2.12,md,36.0,74.0,0.01622,0.03,nc,nc72354996,2017-02-05T06:55:21.280Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.19,0.27,0.184,30,reviewed,nc,nc
+2014-11-25T12:06:30.850Z,37.6288333,-118.8741667,7.052,2.01,md,31.0,75.0,0.01351,0.03,nc,nc72355106,2017-02-05T06:57:25.560Z,"8 km ESE of Mammoth Lakes, California",earthquake,0.2,0.31,0.289,27,reviewed,nc,nc
+2014-11-25T15:28:14.496Z,41.8647,-119.653,5.9,2.0,ml,5.0,222.09,0.139,0.1299,nn,nn00469478,2018-06-29T23:21:37.217Z,"41 km E of Fort Bidwell, California",earthquake,,5.4,0.21,4,reviewed,nn,nn
+2014-11-25T18:05:14.210Z,40.3478333,-124.3621667,16.031,2.07,md,16.0,228.0,0.06486,0.1,nc,nc72355376,2017-02-05T07:01:49.360Z,near the coast of Northern California,earthquake,0.68,0.31,0.136,19,reviewed,nc,nc
+2014-11-25T20:08:32.280Z,33.4915,-116.439,7.998,2.81,ml,86.0,27.0,0.0337,0.15,ci,ci37064207,2022-07-27T08:45:18.724Z,"22km SSW of La Quinta, CA",earthquake,0.15,0.28,0.166,122,reviewed,ci,ci
+2014-11-25T22:49:59.954Z,41.8662,-119.648,9.1,2.1,ml,5.0,221.95,0.141,0.1299,nn,nn00469605,2018-06-29T23:21:37.524Z,"41 km E of Fort Bidwell, California",earthquake,,3.7,0.37,4,reviewed,nn,nn
+2014-11-26T03:00:07.540Z,33.9315,-117.8985,1.862,2.44,ml,67.0,22.0,0.02513,0.25,ci,ci37064367,2022-07-27T08:46:15.091Z,"2km N of Brea, CA",earthquake,0.22,0.5,0.166,142,reviewed,ci,ci
+2014-11-26T07:07:18.006Z,41.8553,-119.6414,7.4,2.6,ml,5.0,122.93,0.152,0.1253,nn,nn00469679,2018-06-29T23:21:40.772Z,"42 km E of Fort Bidwell, California",earthquake,,4.9,0.36,4,reviewed,nn,nn
+2014-11-26T10:58:00.130Z,36.5868333,-121.185,3.437,2.45,md,84.0,32.0,0.01261,0.06,nc,nc72355976,2022-07-27T08:47:08.445Z,"22 km NE of Soledad, California",earthquake,0.08,0.24,0.18,104,reviewed,nc,nc
+2014-11-26T12:12:54.601Z,41.8755,-119.6501,4.9,2.2,ml,5.0,122.95,0.133,0.1136,nn,nn00469734,2018-06-29T23:21:40.877Z,"41 km E of Fort Bidwell, California",earthquake,,7.3,0.33,4,reviewed,nn,nn
+2014-11-26T15:25:07.450Z,38.8135,-122.8001667,2.112,2.14,md,67.0,21.0,0.006306,0.03,nc,nc72356136,2022-07-27T08:49:59.000Z,"6 km W of Cobb, California",earthquake,0.1,0.18,0.219,40,reviewed,nc,nc
+2014-11-27T00:19:49.180Z,36.794,-119.3295,22.245,2.14,md,25.0,146.0,0.06126,0.14,nc,nc72356406,2017-02-05T07:20:15.300Z,"9 km NW of Squaw Valley, California",earthquake,0.43,0.34,0.167,28,reviewed,nc,nc
+2014-11-27T02:22:21.154Z,41.7965,-119.8397,2.3,2.1,ml,5.0,116.99,0.166,0.1422,nn,nn00469814,2018-06-29T23:21:44.445Z,"26 km ESE of Fort Bidwell, California",earthquake,,6.2,0.4,4,reviewed,nn,nn
+2014-11-27T02:59:37.100Z,40.2741667,-124.3041667,21.5,2.52,md,20.0,217.0,0.03423,0.12,nc,nc72356471,2017-02-05T07:21:20.050Z,"28 km SW of Scotia, California",earthquake,0.58,0.24,0.143,41,reviewed,nc,nc
+2014-11-27T07:59:35.480Z,35.7103333,-121.479,8.836,2.0,md,62.0,198.0,0.1685,0.08,nc,nc72356711,2017-02-05T07:23:36.010Z,"27 km WNW of San Simeon, California",earthquake,0.3,0.3,0.153,55,reviewed,nc,nc
+2014-11-27T12:04:28.010Z,36.8968333,-121.4845,9.349,2.81,md,87.0,29.0,0.07117,0.16,nc,nc72356846,2022-07-27T08:50:57.616Z,"7 km NE of San Juan Bautista, California",earthquake,0.15,0.45,0.156,166,reviewed,nc,nc
+2014-11-27T12:12:48.048Z,41.8615,-119.6391,7.8,2.8,ml,5.0,122.75,0.149,0.1438,nn,nn00469835,2022-07-27T08:51:55.905Z,"42 km E of Fort Bidwell, California",earthquake,,5.0,0.4,4,reviewed,nn,nn
+2014-11-27T13:45:33.450Z,41.8056,-119.8466,3.3,2.6,ml,5.0,115.78,0.158,0.1798,nn,nn00469844,2018-06-29T23:21:44.988Z,"26 km ESE of Fort Bidwell, California",earthquake,,6.7,0.36,4,reviewed,nn,nn
+2014-11-27T18:27:18.820Z,38.359,-122.3555,5.0,2.42,md,97.0,52.0,0.08198,0.13,nc,nc72357031,2022-07-27T08:54:50.282Z,"4 km S of Yountville, California",earthquake,0.1,0.32,0.167,87,reviewed,nc,nc
+2014-11-27T20:36:15.520Z,38.351,-122.3671667,4.807,2.95,ml,129.0,51.0,0.05676,0.17,nc,nc72357101,2022-07-27T08:55:46.899Z,"5 km S of Yountville, California",earthquake,0.11,0.34,0.182,61,reviewed,nc,nc
+2014-11-28T06:30:02.617Z,41.7966,-119.8417,2.2,2.1,ml,5.0,233.17,0.166,0.1435,nn,nn00469899,2018-06-29T23:21:50.324Z,"26 km ESE of Fort Bidwell, California",earthquake,,6.2,0.38,4,reviewed,nn,nn
+2014-11-28T18:31:31.985Z,41.8387,-119.6433,2.6,2.0,ml,6.0,226.52,0.162,0.1951,nn,nn00469917,2018-06-29T23:21:49.887Z,"42 km E of Fort Bidwell, California",earthquake,,4.3,0.4,4,reviewed,nn,nn
+2014-11-29T06:27:18.860Z,40.3225,-124.6166667,19.431,2.64,md,37.0,237.0,0.2541,0.25,nc,nc72357656,2017-02-05T07:38:48.277Z,"41 km SW of Ferndale, California",earthquake,0.67,0.32,0.15,37,reviewed,nc,nc
+2014-11-29T11:07:17.420Z,37.6038333,-118.8205,8.441,2.26,md,37.0,53.0,0.01532,0.04,nc,nc72357716,2017-02-05T07:40:00.950Z,"10 km WNW of Aspen Springs, California",earthquake,0.22,0.36,0.293,44,reviewed,nc,nc
+2014-11-29T11:07:59.060Z,37.6068333,-118.8198333,8.761,2.58,md,32.0,53.0,0.01802,0.04,nc,nc72357721,2017-02-05T07:40:16.130Z,"11 km WNW of Aspen Springs, California",earthquake,0.31,0.44,0.203,39,reviewed,nc,nc
+2014-11-29T11:10:37.060Z,37.6068333,-118.82,8.801,2.64,md,34.0,53.0,0.01802,0.04,nc,nc72357731,2017-02-05T07:40:25.590Z,"11 km WNW of Aspen Springs, California",earthquake,0.25,0.41,0.191,52,reviewed,nc,nc
+2014-11-29T11:30:07.682Z,41.9124,-119.6387,10.8,3.2,ml,5.0,78.6,0.122,0.115,nn,nn00469953,2018-06-29T23:21:52.893Z,"42 km E of Fort Bidwell, California",earthquake,,3.8,0.33,5,reviewed,nn,nn
+2014-11-29T16:08:49.507Z,41.8625,-119.6432,8.7,2.1,ml,5.0,222.66,0.146,0.1876,nn,nn00469976,2018-06-29T23:21:52.474Z,"42 km E of Fort Bidwell, California",earthquake,,3.9,0.35,5,reviewed,nn,nn
+2014-11-29T21:19:27.580Z,34.2721667,-117.0148333,7.226,2.2,ml,76.0,49.0,0.07854,0.14,ci,ci37065103,2016-03-11T06:15:59.002Z,"10km WNW of Big Bear Lake, CA",earthquake,0.18,0.45,0.192,96,reviewed,ci,ci
+2014-11-30T00:35:14.560Z,38.799,-122.7998333,2.628,2.7,md,86.0,22.0,0.00991,0.06,nc,nc72358056,2017-02-05T07:46:19.200Z,"7 km WSW of Cobb, California",earthquake,0.09,0.18,0.229,89,reviewed,nc,nc
+2014-11-30T01:56:46.120Z,41.8544,-119.643,7.6,2.1,ml,5.0,122.89,0.151,0.1206,nn,nn00469993,2018-06-29T23:21:56.294Z,"42 km E of Fort Bidwell, California",earthquake,,4.4,0.44,5,reviewed,nn,nn
+2014-11-30T10:50:30.270Z,38.5266667,-122.2865,5.954,2.34,md,80.0,76.0,0.09099,0.15,nc,nc72358246,2017-02-05T07:49:33.420Z,"12 km NW of Moskowite Corner, California",earthquake,0.13,0.61,0.124,65,reviewed,nc,nc
+2014-11-30T16:40:50.600Z,37.913,-121.864,10.635,2.47,md,55.0,70.0,0.04144,0.12,nc,nc72358356,2022-07-27T09:13:11.676Z,"7 km ESE of Clayton, California",earthquake,0.19,0.4,0.143,74,reviewed,nc,nc
+2014-11-30T18:08:51.420Z,40.178,-121.0778333,9.185,2.09,md,26.0,60.0,0.04775,0.26,nc,nc72358381,2017-02-05T07:51:06.765Z,"0 km NNW of Canyondam, California",earthquake,0.47,0.61,0.176,29,reviewed,nc,nc
+2014-11-30T18:53:01.460Z,40.1886667,-121.0773333,11.215,2.34,md,36.0,62.0,0.03694,0.2,nc,nc72358391,2022-07-27T09:14:08.131Z,"1 km NNW of Canyondam, California",earthquake,0.32,0.56,0.164,32,reviewed,nc,nc
+2014-11-30T20:42:21.910Z,40.4771667,-124.1975,25.092,2.91,md,21.0,100.0,0.08378,0.08,nc,nc72358421,2022-07-27T09:15:05.333Z,"8 km WSW of Rio Dell, California",earthquake,0.35,0.52,0.159,63,reviewed,nc,nc
+2014-11-30T21:39:51.510Z,33.821,-115.5646667,3.645,2.26,ml,40.0,49.0,0.1291,0.2,ci,ci37065287,2016-03-12T02:38:25.252Z,"19km NW of Desert Center, CA",earthquake,0.3,1.06,0.156,52,reviewed,ci,ci
+2014-11-30T22:01:53.090Z,38.409,-122.6221667,4.976,2.13,md,59.0,50.0,0.03784,0.08,nc,nc72358436,2017-02-05T07:52:25.670Z,"6 km W of Kenwood, California",earthquake,0.11,0.24,0.176,53,reviewed,nc,nc

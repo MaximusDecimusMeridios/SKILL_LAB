@@ -1,0 +1,21 @@
+Loaded 14,966 sequence events; Mc=2.50; horizons=(2.0, 3.0, 7.0)
+Train b-value: 0.837 (95% CI 0.821-0.854)
+Windows: train=336, val=72, test=72
+Fitted Omori/RJ: a=-1.551, c=0.0371, p=0.737 (success=True)
+Temporal ETAS: mu=0.3950, K=0.0463, alpha=0.332, c=0.0090, p=1.312 (success=True)
+Count ML model: xgboost
+  OOF fold 1/5 done (Omori + ETAS)
+  OOF fold 2/5 done (Omori + ETAS)
+  OOF fold 3/5 done (Omori + ETAS)
+  OOF fold 4/5 done (Omori + ETAS)
+  OOF fold 5/5 done (Omori + ETAS)
+Hybrid: using out-of-fold physics predictions.
+Multiplicative hybrid prior selected on validation: pred_omori (Omori LL=-408.67, ETAS LL=-1156.58)
+Multiplicative hybrid validation calibration scale: 2.049
+Stacked hybrid model: xgboost
+Saved count predictions: data\model_predictions.csv (480 rows)
+Building spatial forecasts ...
+Saved spatial forecasts: data\spatial_predictions.csv (80,460 rows)
+Building magnitude forecasts ...
+Saved magnitude forecasts: data\magnitude_predictions.csv (48,960 rows)
+Saved model parameters: data\model_params.json

@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-04T12:41:59.166729+00:00",
+  "catalog": "data/california_catalog.csv",
+  "n_catalog": 102595,
+  "n_modeling": 35928,
+  "mc": 2.5,
+  "mc_maxc": 2.2,
+  "mc_ci_low": 2.2,
+  "mc_ci_high": 2.2,
+  "mc_mle": 2.0,
+  "mc_mle_b": 0.8654959309853058,
+  "mc_mle_R": 0.9639645340268839,
+  "b_global": 0.9267137640237495,
+  "min_mainshock_mag": 4.5,
+  "min_events": 1,
+  "embargo_days": 7.0,
+  "horizons_days": [
+    2.0,
+    3.0,
+    7.0
+  ],
+  "early_window_days": 1.0,
+  "n_sequences": 160,
+  "splits": {
+    "train": 112,
+    "val": 24,
+    "test": 24
+  },
+  "events_per_split": {
+    "train": 8710,
+    "val": 4834,
+    "test": 1422
+  },
+  "date_range": {
+    "first": "2000-01-01 00:20:00.020000+00:00",
+    "last": "2024-12-31 21:55:00.224000+00:00"
+  },
+  "split_cut_indices": {
+    "train_end": 112,
+    "val_end": 136
+  }
+}

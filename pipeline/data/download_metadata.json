@@ -1,0 +1,29 @@
+{
+  "downloaded_at_utc": "2026-12-04T12:41:29.008865+00:00",
+  "start_year": 2000,
+  "end_year": 2024,
+  "min_magnitude": 2.0,
+  "bbox": {
+    "minlatitude": 32.0,
+    "maxlatitude": 42.0,
+    "minlongitude": -125.0,
+    "maxlongitude": -114.0
+  },
+  "eventtype": "earthquake",
+  "review_status": "reviewed",
+  "mag_types": "Ml,Mw,Md,Mc,Mh,Mb,Ms,M",
+  "quality_filters": {
+    "max_depth": 70.0,
+    "min_nst": 0.0,
+    "max_rms": 1.5,
+    "max_horizontal_error": 20.0,
+    "max_depth_error": 50.0,
+    "max_mag_error": 0.5,
+    "min_mag_nst": 0.0
+  },
+  "n_raw": 105403,
+  "n_filtered": 103545,
+  "first_event": "2000-01-01 00:20:00.020000+00:00",
+  "last_event": "2024-12-31 21:55:00.224000+00:00",
+  "output": "data\\california_catalog.csv"
+}

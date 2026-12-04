@@ -1,0 +1,12 @@
+Saved outputs\plots\01_model_comparison.png
+Saved outputs\plots\02_observed_vs_predicted.png
+Saved outputs\plots\03_calibration_pr.png
+Saved outputs\plots\04_csep_tests.png
+Saved outputs\plots\05_information_gain.png
+Saved outputs\plots\06_spatial_skill.png
+Saved outputs\plots\07_magnitude_gr.png
+Saved outputs\plots\08_feature_importance.png
+Saved outputs\plots\09_mc_diagnostics.png
+Saved outputs\plots\10_aftershock_decay.png
+
+All figures written to C:\Users\shrih\Documents\aftershock_forecasting_guide\aftershock_project_guide\pipeline\outputs\plots

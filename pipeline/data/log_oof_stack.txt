@@ -1,0 +1,15 @@
+fold 1 done
+fold 2 done
+fold 3 done
+fold 4 done
+fold 5 done
+
+MODE insample best_iter 385
+ h 2 LL -31.3 MAE 1.21 sum 68.5
+ h 3 LL -36.0 MAE 1.56 sum 100.9
+ h 7 LL -59.3 MAE 3.04 sum 208.1
+
+MODE oof best_iter 383
+ h 2 LL -31.7 MAE 1.22 sum 71.9
+ h 3 LL -35.6 MAE 1.53 sum 99.2
+ h 7 LL -65.7 MAE 3.38 sum 217.3

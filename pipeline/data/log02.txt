@@ -1,0 +1,16 @@
+Loaded 102,595 events from data/california_catalog.csv
+Mc: MAXC+0.2=2.20 (95% CI 2.20-2.20), MLE/GOF=2.00 (R=0.964) -> using Mc=2.50
+Modeling catalog (M >= 2.50): 35,928 events
+Global Aki-Utsu b-value: 0.927
+Mc(t) diagnostic: data\mc_t.csv
+
+Extracted 160 sequences (14,966 events)
+       sequences  events
+split                   
+test          24    1422
+train        112    8710
+val           24    4834
+
+Sequences: data\sequences.csv
+Summary:   data\sequence_summary.csv
+Metadata:  data\catalog_metadata.json

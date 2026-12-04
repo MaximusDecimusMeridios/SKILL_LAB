@@ -1,0 +1,3 @@
+Saved outputs\maps\overview.html
+Saved outputs\maps\index.html
+Created 24 per-sequence maps in C:\Users\shrih\Documents\aftershock_forecasting_guide\aftershock_project_guide\pipeline\outputs\maps\sequences

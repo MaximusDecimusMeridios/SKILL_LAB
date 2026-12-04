@@ -1,0 +1,184 @@
+{
+  "generated_at_utc": "2026-12-04T12:56:38.727409+00:00",
+  "seed": 42,
+  "mc": 2.5,
+  "b_global": 0.8373929517531332,
+  "b_global_ci": [
+    0.8211997070212672,
+    0.8543467818471153
+  ],
+  "b_global_n": 8710,
+  "horizons_days": [
+    2.0,
+    3.0,
+    7.0
+  ],
+  "early_window_days": 1.0,
+  "rj_generic": {
+    "a": -1.67,
+    "b": 0.91,
+    "c": 0.05,
+    "p": 1.08
+  },
+  "rj_fitted": {
+    "success": true,
+    "a": -1.5511804281400163,
+    "b": 0.8373929517531332,
+    "c": 0.03711695062565805,
+    "p": 0.7367578134208179,
+    "nll": -12566.344612135534
+  },
+  "etas": {
+    "success": true,
+    "mu": 0.39496534147951745,
+    "K": 0.04633665427531844,
+    "alpha": 0.3324936377725907,
+    "c": 0.009030480890132973,
+    "p": 1.3122681855208136,
+    "nll": -12826.392182029022,
+    "n_sequences": 98
+  },
+  "hybrid": {
+    "model_col": "pred_hybrid",
+    "architecture": "stacked Poisson ML with physics forecasts as features",
+    "model": "xgboost",
+    "features": [
+      "horizon_days",
+      "main_mag",
+      "main_depth",
+      "n_early_1d",
+      "max_early_mag",
+      "mean_early_mag",
+      "n_early_m3",
+      "n_early_m4",
+      "b_local_early",
+      "early_spatial_std_km",
+      "early_radius_km",
+      "regional_rate_50km",
+      "days_since_prev_m4",
+      "pred_poisson",
+      "pred_rj_generic",
+      "pred_omori",
+      "pred_etas"
+    ],
+    "physics_features": [
+      "pred_poisson",
+      "pred_rj_generic",
+      "pred_omori",
+      "pred_etas"
+    ],
+    "calibration_scale": 1.0,
+    "oof_folds": 5
+  },
+  "hybrid_multiplicative": {
+    "model_col": "pred_hybrid_mult",
+    "architecture": "physics prior * exp(ML residual)",
+    "physics_col": "pred_omori",
+    "model": "xgboost",
+    "calibration_scale": 2.0494772382156468,
+    "oof_folds": 5
+  },
+  "count_ml_model": "xgboost",
+  "stack_hybrid_model": "xgboost",
+  "feature_cols": [
+    "horizon_days",
+    "main_mag",
+    "main_depth",
+    "n_early_1d",
+    "max_early_mag",
+    "mean_early_mag",
+    "n_early_m3",
+    "n_early_m4",
+    "b_local_early",
+    "early_spatial_std_km",
+    "early_radius_km",
+    "regional_rate_50km",
+    "days_since_prev_m4"
+  ],
+  "stack_features": [
+    "horizon_days",
+    "main_mag",
+    "main_depth",
+    "n_early_1d",
+    "max_early_mag",
+    "mean_early_mag",
+    "n_early_m3",
+    "n_early_m4",
+    "b_local_early",
+    "early_spatial_std_km",
+    "early_radius_km",
+    "regional_rate_50km",
+    "days_since_prev_m4",
+    "pred_poisson",
+    "pred_rj_generic",
+    "pred_omori",
+    "pred_etas"
+  ],
+  "feature_importance": {
+    "count": {
+      "horizon_days": 15.733650207519531,
+      "main_mag": 73.44711303710938,
+      "main_depth": 7.8139543533325195,
+      "n_early_1d": 322.3714904785156,
+      "max_early_mag": 12.903286933898926,
+      "mean_early_mag": 6.826937198638916,
+      "n_early_m3": 142.153564453125,
+      "n_early_m4": 94.81343841552734,
+      "b_local_early": 35.85776901245117,
+      "early_spatial_std_km": 46.134159088134766,
+      "early_radius_km": 559.8759765625,
+      "regional_rate_50km": 3.2911906242370605,
+      "days_since_prev_m4": 2.721712350845337
+    },
+    "hybrid": {
+      "horizon_days": 5.957655429840088,
+      "main_mag": 31.44786262512207,
+      "main_depth": 5.307192325592041,
+      "n_early_1d": 127.00933837890625,
+      "max_early_mag": 10.179370880126953,
+      "mean_early_mag": 5.524873733520508,
+      "n_early_m3": 29.317882537841797,
+      "n_early_m4": 5.699443817138672,
+      "b_local_early": 19.903118133544922,
+      "early_spatial_std_km": 23.392635345458984,
+      "early_radius_km": 216.12802124023438,
+      "regional_rate_50km": 2.326084852218628,
+      "days_since_prev_m4": 2.4288430213928223,
+      "pred_poisson": 5.974934101104736,
+      "pred_rj_generic": 70.13312530517578,
+      "pred_omori": 17.920242309570312,
+      "pred_etas": 253.28323364257812
+    },
+    "hybrid_multiplicative": {
+      "horizon_days": 2.470703125,
+      "main_mag": 10.757732391357422,
+      "main_depth": 11.278284072875977,
+      "n_early_1d": 22.282751083374023,
+      "max_early_mag": 3.8692626953125,
+      "mean_early_mag": 6.25172233581543,
+      "n_early_m3": 16.931262969970703,
+      "n_early_m4": 5.500398635864258,
+      "b_local_early": 9.555648803710938,
+      "early_spatial_std_km": 4.333343505859375,
+      "early_radius_km": 4.747554302215576,
+      "regional_rate_50km": 4.882845878601074,
+      "days_since_prev_m4": 3.4005279541015625
+    }
+  },
+  "poisson_baseline_means": {
+    "2.0": 5.267857142857143,
+    "3.0": 9.1875,
+    "7.0": 18.0625
+  },
+  "n_windows": {
+    "train": 336,
+    "val": 72,
+    "test": 72
+  },
+  "n_sequences": {
+    "train": 112,
+    "val": 24,
+    "test": 24
+  },
+  "xgboost_available": true
+}

@@ -1,0 +1,8 @@
+Evaluation set: 72 windows from 24 test sequences
+Saved count evaluation: data\evaluation_summary.csv
+Saved CSEP N/L/CL tests: data\evaluation_csep.csv
+Saved spatial evaluation: data\evaluation_spatial.csv
+Saved magnitude evaluation: data\evaluation_magnitude.csv
+
+Hybrid @ 7 d: MAE=10.82, RMSE=25.06, Poisson LL=-192.89, IGPE vs ETAS=-0.5180
+CSEP pass counts across 21 model-horizon pairs: N=5, L=3, CL=13
